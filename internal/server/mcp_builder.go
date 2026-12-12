@@ -674,6 +674,10 @@ func mcpSectionBrief(sec map[string]any) map[string]any {
 	if c, ok := sec["content"].(map[string]any); ok {
 		o["content"] = c
 	}
+	// Local styles (patch 0043) so an agent sees what it set; usually small or absent.
+	if l, ok := sec["local"].(map[string]any); ok && len(l) > 0 {
+		o["local"] = l
+	}
 	var items []any
 	for _, x := range asList(sec["items"]) {
 		it, _ := x.(map[string]any)
@@ -914,7 +918,7 @@ func mcpApplyOp(ctx context.Context, r *webbuilder.ServerRenderer, doc *wbDocJSO
 				return nil, err
 			}
 		}
-		for _, k := range []string{"content", "style", "bg", "grid", "box", "els"} {
+		for _, k := range []string{"content", "style", "bg", "grid", "box", "els", "local"} {
 			patch := argObj(op, k)
 			if patch == nil {
 				continue
@@ -1038,15 +1042,20 @@ func mcpClearIDs(sec map[string]any) {
 			it["parent"] = ren[p]
 		}
 	}
-	if els, ok := sec["els"].(map[string]any); ok {
+	// Element keys of els and local (patch 0043) follow the renamed items.
+	for _, field := range []string{"els", "local"} {
+		m, ok := sec[field].(map[string]any)
+		if !ok {
+			continue
+		}
 		next := map[string]any{}
-		for k, v := range els {
+		for k, v := range m {
 			for old, nid := range ren {
 				k = strings.Replace(k, "items."+old+".", "items."+nid+".", 1)
 			}
 			next[k] = v
 		}
-		sec["els"] = next
+		sec[field] = next
 	}
 }
 
@@ -1232,7 +1241,7 @@ func mcpBuilderTools() []*mcpTool {
 		"status": statusProp, "front_page": flag("Also make this page the site's front page."),
 	})
 	ops := map[string]any{"type": "array", "items": map[string]any{"type": "object"},
-		"description": "Operations in order. {op: add, section: spec | sections: [spec] | html, before?|after?: section id, index?}; {op: update, section_id, content?, items?, item_updates?: [{id, title?, text?, icon?, href?}], style?, bg?, grid?, box?, els?, name?, hidden?, design?} (objects are merged; null removes a key); {op: remove, section_id}; {op: move, section_id, before?|after?|index?}; {op: duplicate, section_id}."}
+		"description": "Operations in order. {op: add, section: spec | sections: [spec] | html, before?|after?: section id, index?}; {op: update, section_id, content?, items?, item_updates?: [{id, title?, text?, icon?, href?}], style?, bg?, grid?, box?, els?, local?, name?, hidden?, design?} (objects are merged; null removes a key; local: per element key of els, {v: [{bp: ''|tablet|mobile, st: ''|hover|focus|focus-visible|active, p: {css-property: value}}]}, raw CSS per device and state, e.g. local: {title: {v: [{bp: 'mobile', st: '', p: {'font-size': '32px'}}]}}); {op: remove, section_id}; {op: move, section_id, before?|after?|index?}; {op: duplicate, section_id}."}
 	run := func(f mcpRun) mcpRun { return f }
 	return []*mcpTool{
 		{Name: "web_builder_catalog", Desc: "What Pursae Web Builder can draw: section kinds with fields and ready-made designs, palettes, fonts, corners, icons, plus a short authoring guide. Read it before building pages; pass kind for one kind's full detail (fields, design extras, defaults).",

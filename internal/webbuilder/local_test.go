@@ -168,8 +168,9 @@ func TestDocLocalValidation(t *testing.T) {
 	if !paths["/sections/0/local/1/v/0/bp"] || !paths["/sections/0/local/1/v/0/p/color"] {
 		t.Errorf("errors: %+v", res.Errors)
 	}
-	if strings.Contains(string(res.JSON), `"local":{"1":{"v":[]}}`) {
-		t.Errorf("local kept on a builder section: %s", res.JSON)
+	// A builder section keeps its local styles (patch 0043; element keys, TestParseDocNativeLocal).
+	if !strings.Contains(string(res.JSON), `"local":{"1":{"v":[]}}`) || paths["/sections/1/local/1"] {
+		t.Errorf("builder section local: %s %+v", res.JSON, res.Errors)
 	}
 }
 

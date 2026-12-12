@@ -195,6 +195,11 @@ type localProblem struct {
 
 // checkLocal validates a local field.
 func checkLocal(l LocalStyles, size int) []localProblem {
+	return checkLocalIDs(l, size, localIDRE)
+}
+
+// checkLocalIDs validates a local field whose keys match idRE.
+func checkLocalIDs(l LocalStyles, size int, idRE *regexp.Regexp) []localProblem {
 	var out []localProblem
 	if size > MaxLocalBytes {
 		return append(out, localProblem{nil, fmt.Sprintf("local styles are larger than %d bytes", MaxLocalBytes)})
@@ -203,7 +208,7 @@ func checkLocal(l LocalStyles, size int) []localProblem {
 		return append(out, localProblem{nil, fmt.Sprintf("more than %d elements", MaxLocalElements)})
 	}
 	for id, e := range l {
-		if !localIDRE.MatchString(id) {
+		if !idRE.MatchString(id) {
 			out = append(out, localProblem{[]any{id}, "bad element id"})
 			continue
 		}
@@ -272,13 +277,38 @@ func LocalSelector(post string) func(id string) string {
 // selector (LocalSelector on publish; the editor uses [data-wbc="…"]). Declarations that are not
 // LocalDeclOK are skipped. Mirrored by local.ts localCSS.
 func LocalCSS(l LocalStyles, bps Breakpoints, sel func(id string) string) string {
+	return localCSS(l, bps, sel, localIDRE, "@media")
+}
+
+// NativeLocalKeyRE is the key of a builder section's local style: an element key of its els
+// ("title", "items.i_x3c7p6o.text"). Mirrored by localStyles.ts NATIVE_KEY_RE.
+var NativeLocalKeyRE = regexp.MustCompile(`^[A-Za-z0-9_][A-Za-z0-9_.-]{0,95}$`)
+
+// NativeLocalSelector is a builder section element's selector on the published page (renderStatic
+// keeps data-wb-el on every element with local styles).
+func NativeLocalSelector(sectionID string) func(key string) string {
+	return func(key string) string {
+		v := strings.NewReplacer(`\`, `\\`, `"`, `\"`).Replace(sectionID + ":" + key)
+		return `[data-wb-el="` + v + `"]`
+	}
+}
+
+// NativeLocalCSS is the stylesheet of a builder section's local styles (every kind but code): keys
+// are element keys, the breakpoints are DefaultBreakpoints and the devices are @container queries
+// (the published page root and the editor canvas are the query containers). renderStatic prints it
+// (upstream localStyles.ts nativeLocalCSS, patch 0043); this mirror runs the shared fixtures.
+func NativeLocalCSS(sectionID string, l LocalStyles) string {
+	return localCSS(l, DefaultBreakpoints, NativeLocalSelector(sectionID), NativeLocalKeyRE, "@container")
+}
+
+func localCSS(l LocalStyles, bps Breakpoints, sel func(id string) string, idRE *regexp.Regexp, at string) string {
 	if len(l) == 0 {
 		return ""
 	}
 	bps = bps.orDefault()
 	ids := make([]string, 0, len(l))
 	for id := range l {
-		if localIDRE.MatchString(id) {
+		if idRE.MatchString(id) {
 			ids = append(ids, id)
 		}
 	}
@@ -329,7 +359,7 @@ func LocalCSS(l LocalStyles, bps Breakpoints, sel func(id string) string) string
 		if bp == "mobile" {
 			px = bps.Mobile
 		}
-		b.WriteString("@media (max-width:" + strconv.Itoa(px) + "px){\n" + strings.Join(lines, "\n") + "\n}\n")
+		b.WriteString(at + " (max-width:" + strconv.Itoa(px) + "px){\n" + strings.Join(lines, "\n") + "\n}\n")
 	}
 	return b.String()
 }

@@ -826,7 +826,7 @@ section id:
   `[A-Za-z0-9_-]{1,64}`; property names `--custom` or `-?[a-z][a-z0-9-]*`; values pass the CSS
   sanitizer's declaration rules (forbidden tokens, URL schemes, balanced) and hold no `;`, `{`, `}`,
   `<`, comment or control character, at most 4096 bytes; at most 2000 elements, 15 variants, 120
-  properties per variant, 512 KB in all. `local` on any other section kind is dropped.
+  properties per variant, 512 KB in all. Other section kinds take `local` too (below).
 - Privileged like `content.html`: the code section is kept whole for users without `unfiltered_html`
   (above), so their edits of `local` are ignored and reported in `stripped`.
 - Publish: `FillCode` adds the class `e{post}-{id}` to every element with a printed declaration
@@ -838,6 +838,24 @@ section id:
   (`wb_design_kits[slug].breakpoints`, suggested from the kit's stylesheets on commit; default
   1023 / 639). A doc without local styles publishes exactly what it published before. The editor's
   TypeScript generator prints the same bytes (shared fixtures `internal/webbuilder/testdata/local`).
+
+**Local styles of builder sections** (`local` on every kind but `code`; patch 0043, upstream
+`src/builder/localStyles.ts`, Go `NativeLocalCSS`). The same shape, keyed by the element key the
+section's `els` uses (`title`, `items.{item id}.text`, `^[A-Za-z0-9_][A-Za-z0-9_.-]{0,95}$`):
+
+- Validation for every author (no `unfiltered_html` needed: the values pass the same declaration rules
+  as code sections and the published stylesheet goes through the CSS sanitizer); 422 `bad_css` at
+  `/sections/i/local/{key}/…`; the same limits. Nested containers (`items[].sub`) carry their own.
+- Publish: `renderStatic` keeps `data-wb-el="{section id}:{key}"` on every element with a printed
+  declaration and appends, after the page's other generated CSS, one rule per device × element × state
+  `[data-wb-el="{section id}:{key}"]:not(#_):not(#_)[:state]{…}`; the devices are
+  `@container (max-width:1023px)` and `@container (max-width:639px)` (the page root `.wb-page` and the
+  editor canvas are the query containers). The editor canvas prints the same rules against `data-el`.
+  A doc without local styles renders exactly what it rendered before.
+- `local` wins over `els` (one id more specificity) but not over the renderer's own `!important`
+  phone rules (free-form nodes' automatic scaling); write `!important` to beat those.
+- MCP: `web_builder_build_page` section specs and `web_builder_edit_page` `update` take `local`
+  (merged per key; `null` removes one); `duplicate` renames item keys; `web_builder_get_page` shows it.
 
 **Content bindings** (`content.binds`, code sections only; `internal/webbuilder/codebind.go`,
 `builder/host/elements/bind.ts`; [Binding to content](web-builder-code-sections.md#binding-to-content)).

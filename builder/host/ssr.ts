@@ -10,7 +10,7 @@
  *   __wbCatalog()             what can be built: section kinds with their fields, item lists, options and designs,
  *                             palettes, font pairs, corners, icons, decors and layout structures.
  *   __wbCreate(spec)          a complete new section from { kind, design?, name?, content?, items?, style?, bg?, grid?,
- *                             box?, els?, hidden? }: the editor's own defaults (createSection / design presets), then the
+ *                             box?, els?, local?, hidden? }: the editor's own defaults (createSection / design presets), then the
  *                             spec on top. Missing ids are generated.
  *   __wbDesign(section, id)   the section in another design of its kind (applyVariant).
  *   __wbStarter(type, id, locale)  a template's first doc, its visitor text in `locale` (dynamic/starters.ts starterDoc): the editor's starter for the
@@ -117,6 +117,8 @@ g.__wbCreate = (specJSON: string): string => {
     if (v && typeof v === 'object') (s as unknown as Obj)[key] = { ...((s as unknown as Obj)[key] as Obj), ...(v as Obj) }
   }
   if (spec.els && typeof spec.els === 'object') s.els = { ...(s.els ?? {}), ...(spec.els as Section['els']) }
+  // Local styles per element key × device × state (patch 0043); the server validates them.
+  if (spec.local && typeof spec.local === 'object' && !Array.isArray(spec.local)) s.local = { ...(s.local ?? {}), ...(spec.local as Section['local']) }
   return JSON.stringify(s)
 }
 

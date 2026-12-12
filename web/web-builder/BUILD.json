@@ -41,7 +41,8 @@
     "0039-carousel.patch": "b06e830337041e95c31a6712ef7a626635afc6347125b482e5095283def90c18",
     "0040-custom-fonts.patch": "2f99a66b68794147b52502c970725ec54832bb892086e1048e7ef0bf0e3fe135",
     "0041-library-designs.patch": "d78a3fc0d2b946ead682e5bea8a73ab19943b72aefccad1387a998cd838f04d1",
-    "0042-restored-draft-publish.patch": "4c5abc0dd031c44833e4069565a0e5e39750b71e565cbd1bafe6752e49bfa776"
+    "0042-restored-draft-publish.patch": "4c5abc0dd031c44833e4069565a0e5e39750b71e565cbd1bafe6752e49bfa776",
+    "0043-native-local-styles.patch": "79946dffe4fc369c93e03c9fa329a25001d1d1dc9ad4408ab24b87ba54ed0e3e"
   },
   "apiVersion": 2,
   "rendererVersion": 1
