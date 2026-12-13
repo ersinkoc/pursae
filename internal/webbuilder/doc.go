@@ -813,6 +813,16 @@ func (v *validator) section(s *Section, path string, depth int) {
 			v.add(ptr(path, append([]any{"local"}, p.path...)...), VErrCSS, p.msg)
 		}
 	}
+	// Global classes of the section's elements (classes.go): element keys and class ids.
+	if s.Cls != nil {
+		if s.Kind == KindCode || s.Kind == KindSlot {
+			v.add(ptr(path, "cls"), VErrEnum, "this section kind takes no classes")
+		} else {
+			for _, p := range checkCls(s.Cls) {
+				v.add(ptr(path, append([]any{"cls"}, p.path...)...), VErrEnum, p.msg)
+			}
+		}
+	}
 	if len(s.Items) > MaxItems {
 		v.add(ptr(path, "items"), VErrTooMany, fmt.Sprintf("more than %d items", MaxItems))
 		return

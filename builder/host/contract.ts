@@ -60,6 +60,8 @@ export const routes = {
   templateImport: () => 'web-builder/v2/templates/import',
   navigator: () => 'web-builder/v2/navigator',
   siteSettings: () => 'web-builder/v2/site-settings',
+  /** The site's global classes (GET; PUT {classes} with edit_theme_options): contract §8.1. */
+  classes: () => 'web-builder/v2/classes',
   /** Page tools (page-tools.ts): which plugin tabs the page has, Pursae Multi Language, Pursae SEO. */
   documentPlugins: (id: number) => `web-builder/v2/documents/${id}/plugins`,
   documentLanguages: (id: number) => `web-builder/v2/documents/${id}/languages`,
@@ -1109,6 +1111,10 @@ export interface SiteBoot {
   themeParts: boolean
   /** The published header and footer templates a page may pick (PageSettings.header / footer); only with themeParts. */
   partChoices?: { id: number; title: string; type: 'header' | 'footer' | 'layout' }[]
+  /** The site's global classes (class id → {label, v}: local-style shape), for every editor user. */
+  classes?: Record<string, { label?: string; v: { bp: string; st: string; p: Record<string, string> }[] }>
+  /** The user may change the global classes (edit_theme_options). */
+  classesEditable?: boolean
   postTypes: PostTypeInfo[]
   taxonomies: TaxonomyInfo[]
   /** The site's roles, for the audience rules (user/role/<slug>). */

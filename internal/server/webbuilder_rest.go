@@ -98,6 +98,7 @@ func (s *Server) registerWebBuilderREST() {
 	reg(`/web-builder/v2/prefs`, map[string]restHandler{http.MethodGet: s.wbRESTPrefs, http.MethodPut: s.wbRESTPrefsSave}, true)
 	reg(`/web-builder/v2/fonts/css2`, map[string]restHandler{http.MethodGet: s.wbRESTFontsCSS}, false) // a stylesheet: nonce in ?_wpnonce=
 	reg(`/web-builder/v2/site-settings`, map[string]restHandler{http.MethodGet: s.wbRESTSiteSettings, http.MethodPut: s.wbRESTSiteSettingsSave}, true)
+	reg(`/web-builder/v2/classes`, map[string]restHandler{http.MethodGet: s.wbRESTClasses, http.MethodPut: s.wbRESTClassesSave}, true)
 	reg(`/web-builder/v2/outdated`, map[string]restHandler{http.MethodGet: s.wbRESTOutdated}, true)
 	// Widgets of Wasm plugins (plugins_ui.go)
 	reg(`/web-builder/v2/plugin-widgets`, map[string]restHandler{http.MethodGet: s.wbPluginWidgets}, true)

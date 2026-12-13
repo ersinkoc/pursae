@@ -259,6 +259,7 @@ var wbSitePartTypes = []struct {
 // wbSiteBootParts is wbSiteBoot with Parts for users who may build templates.
 func (s *Server) wbSiteBootParts(c *gin.Context, u *store.User, dyn *webbuilder.DynContext) webbuilder.SiteBoot {
 	out := s.wbSiteBoot(c, dyn)
+	s.wbBootClasses(&out, u)
 	if u != nil && u.Can(webbuilder.TemplateCap, nil) {
 		out.Parts = s.wbSiteParts(c)
 	}

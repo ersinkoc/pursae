@@ -307,6 +307,7 @@ func (s *Server) wbCanvas(c *gin.Context, v *siteView, fp *wbFrontPage, body str
 		// Library fonts its local styles name (Style panel): only those.
 		sb.WriteString(s.wbFontLinks(c, wbLocalFontNeeds(d.Fonts, codeHead[i:])))
 	}
+	sb.WriteString(s.wbClassesStyle(body)) // before the page's own CSS: an element's own styles win
 	sb.WriteString(s.wbPageCSS(c, v.Q.Post, d))
 	sb.WriteString(codeHead)
 	sb.WriteString(s.wbKitOverrideStyles(codeHead))

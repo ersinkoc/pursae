@@ -519,6 +519,9 @@ type Section struct {
 	Bg      *BgSettings        `json:"bg,omitempty"`
 	// Local: a code section's local styles (local.go); privileged like content.html.
 	Local LocalStyles `json:"local,omitempty"`
+	// Cls: the global classes of the section's elements (element key → class ids, classes.go);
+	// builder sections only.
+	Cls map[string][]string `json:"cls,omitempty"`
 }
 
 type SiteSettings struct {
@@ -1995,6 +1998,10 @@ type SiteBoot struct {
 	// PartChoices: the published header and footer templates a page may pick instead of the
 	// conditions' winner (PageSettings.Header / Footer); only while ThemeParts.
 	PartChoices []PartChoice `json:"partChoices,omitempty"`
+	// Classes: the site's global classes (classes.go), for every editor user; ClassesEditable: the
+	// user may change them (edit_theme_options, PUT web-builder/v2/classes).
+	Classes         LocalStyles `json:"classes,omitempty"`
+	ClassesEditable bool        `json:"classesEditable,omitempty"`
 }
 
 // PartChoice is one published header or footer template in the page settings' picker.

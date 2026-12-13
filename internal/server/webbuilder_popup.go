@@ -260,6 +260,13 @@ func (s *Server) wbPopupAssets(c *gin.Context, popups []*wbPopup, haveSiteCSS, h
 		}
 	}
 	h.WriteString(wbTokenCSS(s.wbSiteTokens()))
+	{
+		var markups []string
+		for _, p := range popups {
+			markups = append(markups, p.filled.html)
+		}
+		h.WriteString(s.wbClassesStyle(markups...))
+	}
 	for _, p := range popups {
 		h.WriteString(s.wbPartCSS(c, p.doc, "wb-css-"+itoa64(p.id), func() bool { return !s.wbTemplatePreviewing(c) }))
 		f.WriteString(s.wbPopupHTML(p))

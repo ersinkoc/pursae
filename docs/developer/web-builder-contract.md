@@ -879,6 +879,40 @@ section's `els` uses (`title`, `items.{item id}.text`, `^[A-Za-z0-9_][A-Za-z0-9_
 - MCP: `web_builder_build_page` section specs and `web_builder_edit_page` `update` take `local`
   (merged per key; `null` removes one); `duplicate` renames item keys; `web_builder_get_page` shows it.
 
+**Global classes** (patch 0049; `internal/webbuilder/classes.go`, `internal/server/webbuilder_classes.go`,
+upstream `localStyles.ts` `classesCSS`). Named style sets of the site, applied to builder-section
+elements by id; a class edit shows on every page at once, without publishing them again.
+
+- Storage: option `web_builder_classes`, JSON in the shape of local styles keyed by class id
+  (`^c_[a-z0-9]{4,24}$`): `{"c_btn01": {"label": "Button", "v": [{bp, st, p}]}}`. `label` is the
+  class's name (required, 1…80 bytes, no `<>"`). At most 500 classes, 512 KB; variants and values
+  follow the local-style rules above.
+- A section names its elements' classes in **`cls`** (element key → class ids, at most 8 per element,
+  every kind but `code` and `slot`; 422 at `/sections/i/cls/…`). Copies and deletions carry `cls`
+  like `local`. `renderStatic` prints `data-wb-cls="<id> <id>"` (valid ids, unique, byte order) on
+  the element; the snapshot holds no class CSS.
+- The server prints `<style id="wb-classes">` (`ClassesCSS`, through the CSS sanitizer, cached per
+  option value) on a page whose markup (the page, its theme parts or its popups) has a `data-wb-cls`
+  attribute, before the page's own CSS: one rule per device × class × state
+  `[data-wb-cls~="<id>"]:not(#_):not(#_)[:state]{…}`, every declaration `!important`, devices
+  `@container` 1023 / 639. An element's own local styles have the same specificity and come later, so
+  they win over its classes; between classes the later id wins.
+- REST `GET web-builder/v2/classes` (`edit_posts`) → `{classes}`; `PUT` `{classes}` replaces them all
+  (`edit_theme_options`; 422 `wb_bad_classes` with `problems`, or when the sanitizer would change the
+  stylesheet), purges the page cache.
+- Boot: `site.classes` for every editor user, `site.classesEditable` with `edit_theme_options`.
+- Editor (Studio mode, the element's "Device and state styles" panel): chips of the element's
+  classes (click edits the class, × removes it), a picker of the site's other classes, *New class* /
+  *Class from these styles* (moves the element's own local styles into the new class). While a class
+  is edited the rows write the class; its name and *Delete* are above them. The editor keeps its edits
+  in `doc.wbClasses`, a working copy the host never saves with the page; publishing the page sends it
+  with `PUT classes` when it differs from the stored classes. Without `edit_theme_options` classes can
+  only be applied and removed.
+- MCP: `web_builder_catalog` lists the classes (`classes: [{id, name}]`); build specs and the
+  `update` op take `cls` (merged per key, `null` removes one); `duplicate` renames item keys;
+  `web_builder_get_page` shows it.
+- Not yet: a class's font-family loads no web font.
+
 **Content bindings** (`content.binds`, code sections only; `internal/webbuilder/codebind.go`,
 `builder/host/elements/bind.ts`; [Binding to content](web-builder-code-sections.md#binding-to-content)).
 JSON `{"<data-wbc>": CodeBind}` (ids `^[0-9]{1,9}$`, at most 200):

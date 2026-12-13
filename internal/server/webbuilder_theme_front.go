@@ -429,6 +429,13 @@ func (s *Server) wbRenderTheme(c *gin.Context, v *siteView, status int) bool {
 		}
 	}
 	head.WriteString(wbTokenCSS(s.wbSiteTokens()))
+	{
+		var markups []string
+		for _, p := range tp.parts {
+			markups = append(markups, p.filled.html)
+		}
+		head.WriteString(s.wbClassesStyle(markups...))
+	}
 	if tp.view.HeaderClass != "" || strings.Contains(" "+tp.bodyClass+" ", " wb-foot-bottom ") {
 		head.WriteString(wbRegionCSS)
 	}

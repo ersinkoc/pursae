@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"net/http"
+	"sort"
 	"strconv"
 	"strings"
 	"time"
@@ -666,6 +667,20 @@ func mcpWBCatalog(s *Server, c *gin.Context, args map[string]any) (any, error) {
 	cat["kinds"] = brief
 	cat["icons"] = fmt.Sprintf("%d icon names; featureIcons are the usual card icons", len(asList(cat["icons"])))
 	cat["guide"] = mcpBuilderGuide
+	// The site's global classes (patch 0049), applied per element with cls on update.
+	var classes []any
+	siteClasses := s.wbSiteClasses()
+	classIDs := make([]string, 0, len(siteClasses))
+	for id := range siteClasses {
+		classIDs = append(classIDs, id)
+	}
+	sort.Strings(classIDs)
+	for _, id := range classIDs {
+		classes = append(classes, map[string]any{"id": id, "name": siteClasses[id].Label})
+	}
+	if len(classes) > 0 {
+		cat["classes"] = classes
+	}
 	return cat, nil
 }
 
@@ -719,6 +734,10 @@ func mcpSectionBrief(sec map[string]any) map[string]any {
 	// Local styles (patch 0043) so an agent sees what it set; usually small or absent.
 	if l, ok := sec["local"].(map[string]any); ok && len(l) > 0 {
 		o["local"] = l
+	}
+	// Global classes of the elements (patch 0049): class ids per element key.
+	if l, ok := sec["cls"].(map[string]any); ok && len(l) > 0 {
+		o["cls"] = l
 	}
 	var items []any
 	for _, x := range asList(sec["items"]) {
@@ -965,7 +984,7 @@ func mcpApplyOp(ctx context.Context, r *webbuilder.ServerRenderer, doc *wbDocJSO
 				return nil, err
 			}
 		}
-		for _, k := range []string{"content", "style", "bg", "grid", "box", "els", "local"} {
+		for _, k := range []string{"content", "style", "bg", "grid", "box", "els", "local", "cls"} {
 			patch := argObj(op, k)
 			if patch == nil {
 				continue
@@ -1143,8 +1162,8 @@ func mcpClearIDs(sec map[string]any) {
 			it["parent"] = ren[p]
 		}
 	}
-	// Element keys of els and local (patch 0043) follow the renamed items.
-	for _, field := range []string{"els", "local"} {
+	// Element keys of els, local (patch 0043) and cls (patch 0049) follow the renamed items.
+	for _, field := range []string{"els", "local", "cls"} {
 		m, ok := sec[field].(map[string]any)
 		if !ok {
 			continue
@@ -1342,7 +1361,7 @@ func mcpBuilderTools() []*mcpTool {
 		"status": statusProp, "front_page": flag("Also make this page the site's front page."),
 	})
 	ops := map[string]any{"type": "array", "items": map[string]any{"type": "object"},
-		"description": "Operations in order. {op: add, section: spec | sections: [spec] | html, before?|after?: section id, index?}; {op: update, section_id, content?, items?, item_updates?: [{id, title?, text?, icon?, href?}], style?, bg?, grid?, box?, els?, local?, name?, hidden?, design?} (objects are merged; null removes a key; local: per element key of els, {v: [{bp: ''|tablet|mobile, st: ''|hover|focus|focus-visible|active, p: {css-property: value}}]}, raw CSS per device and state, e.g. local: {title: {v: [{bp: 'mobile', st: '', p: {'font-size': '32px'}}]}}); {op: remove, section_id}; {op: move, section_id, before?|after?|index?}; {op: duplicate, section_id}; {op: nest, section_id: a container (layout), item_id: one of its empty cells, section: spec} puts a ready-made section (hero, features, steps, media, quote, faq, cta, text, image, form) or an inner layout in that cell. update and remove reach sections in cells too (get_page lists them under items[].sub); move and duplicate are for top-level sections."}
+		"description": "Operations in order. {op: add, section: spec | sections: [spec] | html, before?|after?: section id, index?}; {op: update, section_id, content?, items?, item_updates?: [{id, title?, text?, icon?, href?}], style?, bg?, grid?, box?, els?, local?, name?, hidden?, design?} (objects are merged; null removes a key; local: per element key of els, {v: [{bp: ''|tablet|mobile, st: ''|hover|focus|focus-visible|active, p: {css-property: value}}]}, raw CSS per device and state, e.g. local: {title: {v: [{bp: 'mobile', st: '', p: {'font-size': '32px'}}]}}; cls: per element key the site's global class ids, e.g. cls: {title: ['c_btn01']}, from web_builder_catalog classes); {op: remove, section_id}; {op: move, section_id, before?|after?|index?}; {op: duplicate, section_id}; {op: nest, section_id: a container (layout), item_id: one of its empty cells, section: spec} puts a ready-made section (hero, features, steps, media, quote, faq, cta, text, image, form) or an inner layout in that cell. update and remove reach sections in cells too (get_page lists them under items[].sub); move and duplicate are for top-level sections."}
 	run := func(f mcpRun) mcpRun { return f }
 	return []*mcpTool{
 		{Name: "web_builder_catalog", Desc: "What Pursae Web Builder can draw: section kinds with fields and ready-made designs, palettes, fonts, corners, icons, plus a short authoring guide. Read it before building pages; pass kind for one kind's full detail (fields, design extras, defaults).",
