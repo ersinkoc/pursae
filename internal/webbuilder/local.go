@@ -277,7 +277,7 @@ func LocalSelector(post string) func(id string) string {
 // selector (LocalSelector on publish; the editor uses [data-wbc="…"]). Declarations that are not
 // LocalDeclOK are skipped. Mirrored by local.ts localCSS.
 func LocalCSS(l LocalStyles, bps Breakpoints, sel func(id string) string) string {
-	return localCSS(l, bps, sel, localIDRE, "@media")
+	return localCSS(l, bps, sel, localIDRE, "@media", false)
 }
 
 // NativeLocalKeyRE is the key of a builder section's local style: an element key of its els
@@ -297,11 +297,15 @@ func NativeLocalSelector(sectionID string) func(key string) string {
 // are element keys, the breakpoints are DefaultBreakpoints and the devices are @container queries
 // (the published page root and the editor canvas are the query containers). renderStatic prints it
 // (upstream localStyles.ts nativeLocalCSS, patch 0043); this mirror runs the shared fixtures.
+// Every declaration is !important (patch 0044): the renderers set some properties in the element's
+// style attribute, which no rule beats otherwise; among local rules the cascade is unchanged.
 func NativeLocalCSS(sectionID string, l LocalStyles) string {
-	return localCSS(l, DefaultBreakpoints, NativeLocalSelector(sectionID), NativeLocalKeyRE, "@container")
+	return localCSS(l, DefaultBreakpoints, NativeLocalSelector(sectionID), NativeLocalKeyRE, "@container", true)
 }
 
-func localCSS(l LocalStyles, bps Breakpoints, sel func(id string) string, idRE *regexp.Regexp, at string) string {
+var localImportantRE = regexp.MustCompile(`(?i)!\s*important$`)
+
+func localCSS(l LocalStyles, bps Breakpoints, sel func(id string) string, idRE *regexp.Regexp, at string, important bool) string {
 	if len(l) == 0 {
 		return ""
 	}
@@ -339,7 +343,11 @@ func localCSS(l LocalStyles, bps Breakpoints, sel func(id string) string, idRE *
 				sort.Strings(keys)
 				decls := make([]string, len(keys))
 				for i, k := range keys {
-					decls[i] = k + ":" + localTrim(p[k])
+					v := localTrim(p[k])
+					if important && !localImportantRE.MatchString(v) {
+						v += " !important"
+					}
+					decls[i] = k + ":" + v
 				}
 				s := sel(id) + ":not(#_):not(#_)"
 				if st != "" {

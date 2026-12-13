@@ -28,60 +28,9 @@ export const classSel = (post: string) => (id: string) => `.e${post}-${id}`
 /** Frame selector: the element's data-wbc (an attribute selector weighs what a class does). */
 export const attrSel = (prefix = '') => (id: string) => `[data-wbc="${(prefix + id).replace(/["\\]/g, '\\$&')}"]`
 
-/* ---------- Reading and writing ---------- */
+/* ---------- Reading and writing (shared: upstream localStyles.ts) ---------- */
 
-/** Declarations of one variant (merged when the list repeats it). */
-export function variantOf(local: LocalStyles | undefined, id: string, bp: Device, st: State): Record<string, string> {
-  const p: Record<string, string> = {}
-  for (const v of local?.[id]?.v ?? []) if (v.bp === bp && v.st === st) Object.assign(p, v.p)
-  return p
-}
-
-/** The devices a device inherits from, nearest first (desktop first: mobile ← tablet ← desktop). */
-export const deviceChain = (bp: Device): Device[] => (bp === 'mobile' ? ['mobile', 'tablet', ''] : bp === 'tablet' ? ['tablet', ''] : [''])
-
-/**
- * The local value that applies to prop at device bp and state st, and where it is set: the
- * state's own variants (nearest device first), then the normal state's.
- */
-export function localValue(local: LocalStyles | undefined, id: string, bp: Device, st: State, prop: string): { value: string; bp: Device; st: State } | null {
-  const states: State[] = st ? [st, ''] : ['']
-  for (const s of states) {
-    for (const d of deviceChain(bp)) {
-      const v = variantOf(local, id, d, s)[prop]
-      if (v !== undefined && trimCss(v) !== '') return { value: v, bp: d, st: s }
-    }
-  }
-  return null
-}
-
-/** Sets (value) or removes (null / '') declarations of one variant; returns the new styles (pruned). */
-export function setDecls(local: LocalStyles | undefined, id: string, bp: Device, st: State, decls: Record<string, string | null>): LocalStyles {
-  const next: LocalStyles = { ...(local ?? {}) }
-  const entry: LocalEntry = next[id] ? { ...next[id], v: [...next[id].v] } : { v: [] }
-  const merged = variantOf(local, id, bp, st)
-  for (const [k, v] of Object.entries(decls)) {
-    if (v === null || trimCss(v) === '') delete merged[k]
-    else merged[k] = v
-  }
-  const others = entry.v.filter((v) => !(v.bp === bp && v.st === st))
-  entry.v = Object.keys(merged).length ? [...others, { bp, st, p: merged }] : others
-  // Canonical order: device, then state (stable JSON, the same edits give the same doc).
-  entry.v.sort((a, b) => DEVICES.indexOf(a.bp) - DEVICES.indexOf(b.bp) || STATES.indexOf(a.st) - STATES.indexOf(b.st))
-  if (entry.v.length) next[id] = entry
-  else delete next[id]
-  return next
-}
-
-/** Which device × state variants of the element hold declarations ("device|state"). */
-export function overrides(local: LocalStyles | undefined, id: string): Set<string> {
-  const out = new Set<string>()
-  for (const v of local?.[id]?.v ?? []) if (Object.keys(v.p).length) out.add(`${v.bp}|${v.st}`)
-  return out
-}
-
-/** The element's whole local style (copy style), or null. */
-export const entryOf = (local: LocalStyles | undefined, id: string): LocalEntry | null => (local?.[id]?.v.length ? JSON.parse(JSON.stringify(local[id])) : null)
+export { deviceChain, entryOf, localValue, overrides, setDecls, variantOf } from '@/builder/localStyles'
 
 /* ---------- Inline style attributes ---------- */
 

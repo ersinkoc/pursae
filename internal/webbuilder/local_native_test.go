@@ -42,14 +42,15 @@ func TestNativeLocalCSSMatchesRenderStatic(t *testing.T) {
 
 func TestNativeLocalCSS(t *testing.T) {
 	l := LocalStyles{
-		"title":            {V: []LocalVariant{{BP: "mobile", St: "", P: map[string]string{"font-size": "28px"}}, {BP: "", St: "focus-visible", P: map[string]string{"outline": "2px solid red"}}}},
+		"title":            {V: []LocalVariant{{BP: "mobile", St: "", P: map[string]string{"font-size": "28px", "color": "blue!IMPORTANT"}}, {BP: "", St: "focus-visible", P: map[string]string{"outline": "2px solid red"}}}},
 		"items.i_1.text":   {V: []LocalVariant{{BP: "", St: "", P: map[string]string{"color": " red "}}}},
 		".dot":             {V: []LocalVariant{{BP: "", St: "", P: map[string]string{"color": "red"}}}},
 		`x"]{}*{color:red`: {V: []LocalVariant{{BP: "", St: "", P: map[string]string{"color": "red"}}}},
 	}
-	want := `[data-wb-el="s1:items.i_1.text"]:not(#_):not(#_){color:red}` + "\n" +
-		`[data-wb-el="s1:title"]:not(#_):not(#_):focus-visible{outline:2px solid red}` + "\n" +
-		"@container (max-width:639px){\n" + `[data-wb-el="s1:title"]:not(#_):not(#_){font-size:28px}` + "\n}\n"
+	// Every declaration important (renderers set some in the style attribute); one already so is kept.
+	want := `[data-wb-el="s1:items.i_1.text"]:not(#_):not(#_){color:red !important}` + "\n" +
+		`[data-wb-el="s1:title"]:not(#_):not(#_):focus-visible{outline:2px solid red !important}` + "\n" +
+		"@container (max-width:639px){\n" + `[data-wb-el="s1:title"]:not(#_):not(#_){color:blue!IMPORTANT;font-size:28px !important}` + "\n}\n"
 	if got := NativeLocalCSS("s1", l); got != want {
 		t.Errorf("got:\n%s\nwant:\n%s", got, want)
 	}

@@ -64,11 +64,11 @@ func TestMCPWebBuilderLocalStyles(t *testing.T) {
 	for _, want := range []string{
 		`data-wb-el="` + heroID + `:title"`,
 		// The published stylesheet is the sanitizer's serialization (declarations end with ;).
-		`[data-wb-el="` + heroID + `:title"]:not(#_):not(#_){letter-spacing:-0.03em;}`,
-		`[data-wb-el="` + heroID + `:title"]:not(#_):not(#_):hover{color:#2f4bd8;}`,
-		`@container (max-width:1023px){[data-wb-el="` + heroID + `:body"]:not(#_):not(#_){max-width:42ch;}`,
-		`@container (max-width:639px){[data-wb-el="` + heroID + `:title"]:not(#_):not(#_){font-size:30px;}`,
-		`[data-wb-el="` + featID + `:items.` + itemID + `.title"]:not(#_):not(#_){text-transform:uppercase;}`,
+		`[data-wb-el="` + heroID + `:title"]:not(#_):not(#_){letter-spacing:-0.03em !important;}`,
+		`[data-wb-el="` + heroID + `:title"]:not(#_):not(#_):hover{color:#2f4bd8 !important;}`,
+		`@container (max-width:1023px){[data-wb-el="` + heroID + `:body"]:not(#_):not(#_){max-width:42ch !important;}`,
+		`@container (max-width:639px){[data-wb-el="` + heroID + `:title"]:not(#_):not(#_){font-size:30px !important;}`,
+		`[data-wb-el="` + featID + `:items.` + itemID + `.title"]:not(#_):not(#_){text-transform:uppercase !important;}`,
 	} {
 		if !strings.Contains(css, want) {
 			t.Errorf("published page lacks %s", want)

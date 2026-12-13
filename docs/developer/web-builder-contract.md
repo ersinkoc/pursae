@@ -852,8 +852,16 @@ section's `els` uses (`title`, `items.{item id}.text`, `^[A-Za-z0-9_][A-Za-z0-9_
   `@container (max-width:1023px)` and `@container (max-width:639px)` (the page root `.wb-page` and the
   editor canvas are the query containers). The editor canvas prints the same rules against `data-el`.
   A doc without local styles renders exactly what it rendered before.
-- `local` wins over `els` (one id more specificity) but not over the renderer's own `!important`
-  phone rules (free-form nodes' automatic scaling); write `!important` to beat those.
+- Every printed declaration is `!important` (patch 0044; a value already ending in `!important` is
+  kept as written): the renderers set some properties in the element's `style` attribute (a hero
+  highlight's colour, a heading's size), which no rule beats otherwise. Among local rules the cascade
+  is unchanged (all important: specificity, then order — device, then state).
+- Editor (patch 0044): Studio mode, an element's or a layout cell's Advanced tab, panel "Device and
+  state styles". The device is the editor's own (top bar), the state a tab (normal, hover, focus,
+  pressed); the state being edited is shown on the canvas without the pointer. Values are raw CSS, saved
+  when valid; inherited values (wider device, normal state) are listed. Duplicating a section, a
+  container, an item, a node or a cell copies its keys onto the new item ids (els and local); deleting a
+  free-form node drops them.
 - MCP: `web_builder_build_page` section specs and `web_builder_edit_page` `update` take `local`
   (merged per key; `null` removes one); `duplicate` renames item keys; `web_builder_get_page` shows it.
 
