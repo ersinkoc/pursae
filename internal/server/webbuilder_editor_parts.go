@@ -46,8 +46,8 @@ func (s *Server) wbEditorCodeParts(c *gin.Context, p *store.Post, u *store.User,
 	}
 	lb := s.links(c)
 	keepBinds := u != nil && u.Can("edit_theme_options", nil)
-	part := func(loc string) *webbuilder.CodeTemplate {
-		d, id := s.wbPickTemplate(c, loc, q)
+	part := func(loc, choice string) *webbuilder.CodeTemplate {
+		d, id, _ := s.wbPagePart(c, loc, q, choice)
 		if d == nil {
 			return nil
 		}
@@ -61,7 +61,7 @@ func (s *Server) wbEditorCodeParts(c *gin.Context, p *store.Post, u *store.User,
 		}
 		return &webbuilder.CodeTemplate{ID: id, Title: title, EditURL: lb.HomeURL(wbEditURL(id)), Sections: secs}
 	}
-	out := &webbuilder.CodeParts{Header: part(webbuilder.LocationHeader), Footer: part(webbuilder.LocationFooter)}
+	out := &webbuilder.CodeParts{Header: part(webbuilder.LocationHeader, ps.Header), Footer: part(webbuilder.LocationFooter, ps.Footer)}
 	if out.Header == nil && out.Footer == nil {
 		return nil
 	}

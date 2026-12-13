@@ -45,7 +45,8 @@
     "0043-native-local-styles.patch": "79946dffe4fc369c93e03c9fa329a25001d1d1dc9ad4408ab24b87ba54ed0e3e",
     "0044-local-styles-panel.patch": "e0342b25941b79406d4de3ff8be9fdfe876aa735ee33a4270307f97c9f01bacb",
     "0045-nested-widgets.patch": "c2162db11fc38b857c8bf8b8233c8f48dc58f66c2465b5c97e5bf498d4a96161",
-    "0046-nested-designs.patch": "a73ef453de0ab82e3cdb90c3f8770303d4216525cb553e78dac91333153d9201"
+    "0046-nested-designs.patch": "a73ef453de0ab82e3cdb90c3f8770303d4216525cb553e78dac91333153d9201",
+    "0047-page-header-footer.patch": "64408e812a70093b4ed35a8530d1ce31038e32c30df0287eed096fefdb35a4b5"
   },
   "apiVersion": 2,
   "rendererVersion": 1

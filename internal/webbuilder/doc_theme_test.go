@@ -249,3 +249,11 @@ func TestShopDocInvalid(t *testing.T) {
 		}
 	}
 }
+
+func TestValidPagePart(t *testing.T) {
+	for v, want := range map[string]bool{"": true, "none": true, "12": true, "0": false, "012": false, "-3": false, "12a": false, "Header": false, "1234567890123456789": false} {
+		if got := ValidPagePart(v); got != want {
+			t.Errorf("ValidPagePart(%q) = %v", v, got)
+		}
+	}
+}

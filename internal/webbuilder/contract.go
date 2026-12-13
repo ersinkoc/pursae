@@ -550,6 +550,11 @@ type PageSettings struct {
 	// Layout is PageLayoutSite or PageLayoutCanvas; "" = the default of DefaultPageLayout. It only
 	// matters while Hello Pursae renders the front (§11.6). Templates ignore it.
 	Layout string `json:"layout,omitempty"`
+	// Header and Footer: this page's own choice for the site header / footer while its layout is
+	// site: "" follows the display conditions, PagePartNone shows none, a template id (decimal, a
+	// published template of that location) shows that one; ValidPagePart.
+	Header string `json:"header,omitempty"`
+	Footer string `json:"footer,omitempty"`
 }
 
 // SavedComponent is a library item; ID is the web_builder_library id as a decimal string.
@@ -1337,6 +1342,7 @@ var DefaultPreviews = map[TemplateType]string{
 const (
 	PageLayoutSite   = "site"   // the page shows the header and footer templates around its doc
 	PageLayoutCanvas = "canvas" // the page is the whole document (its own nav/footer sections)
+	PagePartNone     = "none"   // PageSettings.Header / Footer: no header / footer on this page
 )
 
 // DefaultPageLayout is the layout of a page whose PageSettings.Layout is "": canvas when the doc
@@ -1968,6 +1974,16 @@ type SiteBoot struct {
 	// Parts: which site parts (header, footer, single post …) are made, for users who may build
 	// templates (TemplateCap); absent otherwise. The editor shows them as a checklist.
 	Parts []SitePart `json:"parts,omitempty"`
+	// PartChoices: the published header and footer templates a page may pick instead of the
+	// conditions' winner (PageSettings.Header / Footer); only while ThemeParts.
+	PartChoices []PartChoice `json:"partChoices,omitempty"`
+}
+
+// PartChoice is one published header or footer template in the page settings' picker.
+type PartChoice struct {
+	ID    int64        `json:"id"`
+	Title string       `json:"title"`
+	Type  TemplateType `json:"type"` // TemplateHeader or TemplateFooter
 }
 
 // SitePart is one Theme Builder template type as the editor's "Site parts" checklist shows it.

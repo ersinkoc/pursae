@@ -312,6 +312,79 @@ func (s *Server) wbPickTemplate(c *gin.Context, location string, q *siteQuery) (
 	return &cp, id
 }
 
+// wbPagePart is the header or footer (location) of a page whose own settings chose choice
+// (PageSettings.Header / Footer): "" the conditions' winner (wbPickTemplate), PagePartNone none
+// (hide: the theme prints no default either), a template id that published template of this
+// location in the request language, else, when it is gone, the conditions' winner again.
+func (s *Server) wbPagePart(c *gin.Context, location string, q *siteQuery, choice string) (*store.WebBuilderDoc, int64, bool) {
+	if choice == webbuilder.PagePartNone {
+		if q != nil && q.Feed == "" && s.wbOn() {
+			if d, id, ok := s.wbTemplatePreview(c, location); ok {
+				return d, id, false // previewing this location's template shows it anyway
+			}
+			return nil, 0, true
+		}
+		return nil, 0, false
+	}
+	if choice != "" && q != nil && q.Feed == "" && s.wbOn() && !s.wbTemplatePreviewing(c) {
+		if want, err := strconv.ParseInt(choice, 10, 64); err == nil && want > 0 {
+			if d, id := s.wbTemplateByID(c, location, want); d != nil {
+				return d, id, false
+			}
+		}
+	}
+	d, id := s.wbPickTemplate(c, location, q)
+	return d, id, false
+}
+
+// wbTemplateByID is the published template id when it fills location and has a snapshot, mapped to
+// its translation in the request language (a copy of its doc), else nil.
+func (s *Server) wbTemplateByID(c *gin.Context, location string, id int64) (*store.WebBuilderDoc, int64) {
+	ctx := c.Request.Context()
+	idx := s.wbTemplateIndex(ctx)
+	if idx.failed {
+		c.Header(cache.HeaderControl, "no-store")
+		return nil, 0
+	}
+	e := idx.entry(id)
+	if e == nil || !e.HasHTML || webbuilder.TemplateLocation(e.Type) != location {
+		return nil, 0
+	}
+	if l := s.pllCurrent(ctx); l != nil {
+		if t := idx.translation(id, l.Slug); t != id {
+			if te := idx.entry(t); te != nil && te.HasHTML {
+				id = t
+			}
+		}
+	}
+	d := idx.doc(ctx, s, id)
+	if d == nil {
+		return nil, 0
+	}
+	cp := *d
+	return &cp, id
+}
+
+// wbPartChoices are the published header and footer templates with a snapshot, for the page
+// settings' picker (SiteBoot.PartChoices), titles from the posts, at most 100 of each.
+func (s *Server) wbPartChoices(c *gin.Context) []webbuilder.PartChoice {
+	idx := s.wbTemplateIndex(c.Request.Context())
+	var out []webbuilder.PartChoice
+	n := map[webbuilder.TemplateType]int{}
+	for _, e := range idx.entries {
+		if (e.Type != webbuilder.TemplateHeader && e.Type != webbuilder.TemplateFooter) || !e.HasHTML || n[e.Type] >= 100 {
+			continue
+		}
+		p, err := s.store.GetPost(c, e.ID)
+		if err != nil || p.Status != "publish" {
+			continue
+		}
+		n[e.Type]++
+		out = append(out, webbuilder.PartChoice{ID: e.ID, Title: p.Title, Type: e.Type})
+	}
+	return out
+}
+
 // wbTemplatePreview applies ?wb_template_preview=<id>: for a user with edit_theme_options the
 // template (any status but trash, with a snapshot) fills its own location whatever its
 // conditions, and the response is never cached. ok is false when the request does not preview a

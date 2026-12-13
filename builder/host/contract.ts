@@ -1102,6 +1102,8 @@ export interface SiteBoot {
   menus: Record<string, DynMenuItem[]>
   /** Hello Pursae is active: pages may use layout 'site'. */
   themeParts: boolean
+  /** The published header and footer templates a page may pick (PageSettings.header / footer); only with themeParts. */
+  partChoices?: { id: number; title: string; type: 'header' | 'footer' }[]
   postTypes: PostTypeInfo[]
   taxonomies: TaxonomyInfo[]
   /** The site's roles, for the audience rules (user/role/<slug>). */

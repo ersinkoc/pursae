@@ -300,6 +300,17 @@ func wbPage(raw json.RawMessage) (webbuilder.PageSettings, json.RawMessage) {
 	if _, ok := obj["indexable"]; !ok {
 		ps.Indexable = true // a page is indexable unless it says otherwise
 	}
+	// layout, header and footer: unknown values are dropped (the page then follows the defaults).
+	if !webbuilder.ValidPageLayout(ps.Layout) {
+		ps.Layout = ""
+		delete(obj, "layout")
+	}
+	for k, v := range map[string]*string{"header": &ps.Header, "footer": &ps.Footer} {
+		if _, ok := obj[k]; ok && (*v == "" || !webbuilder.ValidPagePart(*v)) {
+			*v = ""
+			delete(obj, k)
+		}
+	}
 	return ps, wbPageMerge(obj, ps)
 }
 

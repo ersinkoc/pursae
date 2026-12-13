@@ -783,6 +783,7 @@ built from them.
 | `kind` | `nav hero banner features media steps quote faq cta footer text image form layout html custom`, and `loop` (§11.4) once its validation lands |
 | `Item.dyn` | DynSettings (§11.4): enums, lengths and ranges of that table; only on a layout cell whose `title` is a dynamic widget |
 | `PageSettings.layout` | `site`, `canvas` or absent |
+| `PageSettings.header`, `footer` | absent, `none` or a template id (`^[1-9][0-9]{0,17}$`) |
 | Strings | ≤ 64 KiB; `content.html` of a `html` section ≤ 256 KiB |
 | Rich text in content strings | upstream rich.ts subset: `b i u s code a(href) br ul ol li`, and `span` whose only style is a color (`style="color: rgb(…)"`, patch 0017) |
 | `href` | `http`, `https`, `mailto`, `tel`, `#…`, relative |
@@ -1284,8 +1285,18 @@ or `canvas` (the page is the whole document). Absent = `canvas` when the doc has
 `nav` or `footer` section (pages built before the Theme Builder, so no page shows two headers),
 else `site` (`DefaultPageLayout`). It only matters while Hello Pursae renders the front; templates
 ignore it. The server keeps unknown PageSettings keys when it merges post fields
-(`wbPageMerge`). While Hello Pursae is active, a new page starts without nav and footer and with
-`layout: 'site'`.
+(`wbPageMerge`) but drops a `layout`, `header` or `footer` it does not know (`wbPage`). While
+Hello Pursae is active, a new page starts without nav and footer and with `layout: 'site'`.
+
+**`PageSettings.header` / `footer`** (patch 0047): the page's own choice while its layout is
+`site`. Absent follows the display conditions (§11.3); `none` shows no header / footer at all
+(Hello Pursae prints no default either: `wbThemePartsView.NoHeader` / `NoFooter`); a template id
+(decimal string, `ValidPagePart`) shows that published template of the same location, in its
+translation for the request language. A gone, unpublished or wrong-location id falls back to the
+conditions' winner; `?wb_template_preview` of that location still wins. The editor lists the
+choices from `Boot.site.partChoices` (published header and footer templates, id, title and type,
+for every editor user: they only name public site parts); the locked code parts of the editor
+(`Boot.codeParts`) follow the same choice.
 
 ### 11.5 Snapshot placeholders
 

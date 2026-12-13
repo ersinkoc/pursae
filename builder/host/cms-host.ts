@@ -857,6 +857,7 @@ export function createCmsHost(boot: Boot, deps: CmsHostDeps = {}): CmsHost {
     onDynamic: (cb) => dyn.subscribe(cb),
     template: () => templateBoot,
     themeParts: !template && !!boot.site?.themeParts,
+    partChoices: template ? undefined : boot.site?.partChoices,
     beforePublish: templates ? () => templates.beforePublish() : undefined,
     currentId: postId,
     navigator: async () => navItems((await rest.request<NavigatorResponse>('GET', routes.navigator())).data),

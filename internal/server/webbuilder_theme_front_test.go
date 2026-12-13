@@ -436,6 +436,24 @@ func TestWBThemeFrontRender(t *testing.T) {
 	_ = canvasPage
 	_ = own
 
+	// --- a page's own header / footer choice (PageSettings.Header / Footer) ------------------------
+	alt := wbtfTemplate(t, srv, webbuilder.TemplateHeader, "Alt header", []string{}, `<header>ALT-HEADER-MARK</header>`, "", "", nil)
+	picked := wbtfPage(t, srv, "page", "Picked Parts", `<section>PICKED-MARK</section>`, "", `{"layout":"site","header":"`+itoa64(alt.ID)+`","footer":"none"}`)
+	_, body = wbtfGet(t, base+"/picked-parts/")
+	wbtfWant(t, "picked parts", body, "PICKED-MARK", "ALT-HEADER-MARK", `<div class="wb-part wb-part-header">`)
+	wbtfBad(t, "picked parts", body, "</nav>HEADER-MARK", "FOOTER-MARK", `id="site-footer"`, "wb-part-footer", `id="site-header"`)
+	// A footer template's id as the header, or a gone id, falls back to the conditions' winner.
+	wrong := wbtfPage(t, srv, "page", "Wrong Part", `<section>WRONG-MARK</section>`, "", `{"layout":"site","header":"`+itoa64(ftr.ID)+`","footer":"999999"}`)
+	_, body = wbtfGet(t, base+"/wrong-part/")
+	wbtfWant(t, "wrong part", body, "WRONG-MARK", "HEADER-MARK", "FOOTER-MARK")
+	wbtfBad(t, "wrong part", body, "ALT-HEADER-MARK")
+	// No header at all: neither a part nor Hello Pursae's default.
+	bare := wbtfPage(t, srv, "page", "Bare Top", `<section>BARE-MARK</section>`, "", `{"layout":"site","header":"none"}`)
+	_, body = wbtfGet(t, base+"/bare-top/")
+	wbtfWant(t, "no header", body, "BARE-MARK", "FOOTER-MARK")
+	wbtfBad(t, "no header", body, "</nav>HEADER-MARK", `id="site-header"`, "wb-part-header")
+	_, _, _ = picked, wrong, bare
+
 	// --- the admin bar ------------------------------------------------------------------------------
 	_, abody, _ := get(t, admin, base+"/"+p1.Slug+"/")
 	wbtfWant(t, "admin bar", abody, "wp-admin-bar-web_builder_edit_header", "wp-admin-bar-web_builder_edit_footer", "wp-admin-bar-web_builder_edit_template",

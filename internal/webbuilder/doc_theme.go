@@ -76,6 +76,22 @@ func IsCellType(cell string) bool {
 // ValidPageLayout: "", PageLayoutSite or PageLayoutCanvas.
 func ValidPageLayout(l string) bool { return l == "" || enums["pageLayout"][l] }
 
+// ValidPagePart: "" (follow the conditions), PagePartNone, or a positive decimal template id.
+func ValidPagePart(v string) bool {
+	if v == "" || v == PagePartNone {
+		return true
+	}
+	if len(v) > 18 || v[0] == '0' {
+		return false
+	}
+	for _, r := range v {
+		if r < '0' || r > '9' {
+			return false
+		}
+	}
+	return true
+}
+
 // EffectivePageLayout is the page's layout: PageSettings.Layout when valid and set, else
 // DefaultPageLayout(doc).
 func EffectivePageLayout(ps PageSettings, d *DocState) string {

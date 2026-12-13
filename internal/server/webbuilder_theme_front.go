@@ -65,6 +65,7 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 	q := v.Q
 	out := &wbThemeParts{view: &wbThemePartsView{}}
 	var main *wbPart
+	var own wbDocPage // the page's own choice of header and footer (its doc's page settings)
 	// A main template previewed by ?wb_template_preview=<id> wins even over the post's own doc
 	// (wbTemplatePreview applies the store gate: a store view only shows a store type).
 	if s.wbTemplatePreviewing(c) {
@@ -76,7 +77,8 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 	if main == nil && q.Post != nil && (v.Template == "page" || v.Template == "single") {
 		if fp := s.wbFrontFor(c, q, q.Post); fp != nil {
 			main = &wbPart{loc: webbuilder.LocationMain, id: q.Post.ID, doc: fp.doc, draftNewer: fp.preview && fp.draftNewer}
-			out.canvas = wbDocCanvas(fp.doc)
+			own = wbDocPageOf(fp.doc)
+			out.canvas = own.canvas
 		}
 	}
 	// Store views take only store types (single-product, product-archive: the store gate of
@@ -97,11 +99,19 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 		}
 	}
 	if !out.canvas {
-		if d, id := s.wbPickTemplate(c, webbuilder.LocationHeader, q); d != nil && header == nil {
-			header = &wbPart{loc: webbuilder.LocationHeader, id: id, template: true, doc: d}
+		if header == nil {
+			d, id, hide := s.wbPagePart(c, webbuilder.LocationHeader, q, own.header)
+			if d != nil {
+				header = &wbPart{loc: webbuilder.LocationHeader, id: id, template: true, doc: d}
+			}
+			out.view.NoHeader = hide
 		}
-		if d, id := s.wbPickTemplate(c, webbuilder.LocationFooter, q); d != nil && footer == nil {
-			footer = &wbPart{loc: webbuilder.LocationFooter, id: id, template: true, doc: d}
+		if footer == nil {
+			d, id, hide := s.wbPagePart(c, webbuilder.LocationFooter, q, own.footer)
+			if d != nil {
+				footer = &wbPart{loc: webbuilder.LocationFooter, id: id, template: true, doc: d}
+			}
+			out.view.NoFooter = hide
 		}
 	}
 	for _, p := range []*wbPart{header, main, footer} {
@@ -156,7 +166,7 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 		out.forumMain = body
 		out.view.Main, out.view.MainCode, out.view.HasMain = template.HTML(body), true, wbHasMainLandmark(body)
 	}
-	if len(out.parts) == 0 && out.forumMain == "" {
+	if len(out.parts) == 0 && out.forumMain == "" && !out.view.NoHeader && !out.view.NoFooter {
 		return nil
 	}
 	s.wbCodeParts(c, out, header, main, footer)
@@ -164,21 +174,31 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 	return out
 }
 
-// wbDocCanvasCache: a stored doc's revision (wbDocKey) → whether its page layout is canvas.
+// wbDocPage is what the front reads of a page's own page settings: the canvas layout (no header
+// and footer part) and its own header / footer choice (PageSettings.Header / Footer).
+type wbDocPage struct {
+	canvas         bool
+	header, footer string
+}
+
+// wbDocPageCache: a stored doc's revision (wbDocKey) → its wbDocPage.
 var (
-	wbDocCanvasCache sync.Map
-	wbDocCanvasN     atomic.Int64
+	wbDocPageCache sync.Map
+	wbDocPageN     atomic.Int64
 )
 
-// wbDocCanvas reports whether a page's own doc has the canvas layout (no header and footer part),
-// read once per stored revision: the doc and its page settings change only with a publish.
-func wbDocCanvas(d *store.WebBuilderDoc) bool {
+// wbDocCanvas reports whether a page's own doc has the canvas layout (no header and footer part).
+func wbDocCanvas(d *store.WebBuilderDoc) bool { return wbDocPageOf(d).canvas }
+
+// wbDocPageOf reads a page's own doc settings once per stored revision: the doc and its page
+// settings change only with a publish.
+func wbDocPageOf(d *store.WebBuilderDoc) wbDocPage {
 	keyed := wbDocKeyed(d)
 	var key string
 	if keyed {
 		key = wbDocKey(d)
-		if v, ok := wbDocCanvasCache.Load(key); ok {
-			return v.(bool)
+		if v, ok := wbDocPageCache.Load(key); ok {
+			return v.(wbDocPage)
 		}
 	}
 	var ds webbuilder.DocState
@@ -189,15 +209,21 @@ func wbDocCanvas(d *store.WebBuilderDoc) bool {
 	if len(d.Page) > 0 {
 		_ = json.Unmarshal(d.Page, &ps)
 	}
-	canvas := webbuilder.EffectivePageLayout(ps, &ds) == webbuilder.PageLayoutCanvas
-	if keyed {
-		if wbDocCanvasN.Add(1) > 512 { // a bound, not an LRU: the next requests fill it again
-			wbDocCanvasCache.Clear()
-			wbDocCanvasN.Store(0)
-		}
-		wbDocCanvasCache.Store(key, canvas)
+	out := wbDocPage{canvas: webbuilder.EffectivePageLayout(ps, &ds) == webbuilder.PageLayoutCanvas}
+	if webbuilder.ValidPagePart(ps.Header) {
+		out.header = ps.Header
 	}
-	return canvas
+	if webbuilder.ValidPagePart(ps.Footer) {
+		out.footer = ps.Footer
+	}
+	if keyed {
+		if wbDocPageN.Add(1) > 512 { // a bound, not an LRU: the next requests fill it again
+			wbDocPageCache.Clear()
+			wbDocPageN.Store(0)
+		}
+		wbDocPageCache.Store(key, out)
+	}
+	return out
 }
 
 // wbHelloCSSRE is Hello Pursae's stylesheet link (theme_hellopursae.go).
