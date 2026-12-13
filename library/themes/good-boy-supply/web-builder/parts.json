@@ -3,9 +3,9 @@
  "version": 1,
  "templates": [
   {
-   "key": "header",
-   "type": "header",
-   "title": "Header",
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
    "conditions": [
     "include/general"
    ],
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_pzzpbe8",
+      "id": "s_1kfkzrm",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -41,13 +41,13 @@
       }
      },
      {
-      "id": "s_3iiyesx",
+      "id": "s_0c5ixnc",
       "kind": "nav",
       "name": "Header",
       "hidden": false,
       "content": {
-       "logo": "P",
-       "brand": "Pursae",
+       "logo": "S",
+       "brand": "Your site",
        "primary": "Shop",
        "menu": "primary",
        "logoSource": "site",
@@ -63,37 +63,30 @@
        "bg": "#FFFFFF",
        "titleColor": "#1C2752"
       }
-     }
-    ]
-   }
-  },
-  {
-   "key": "footer",
-   "type": "footer",
-   "title": "Footer",
-   "conditions": [
-    "include/general"
-   ],
-   "priority": 0,
-   "doc": {
-    "site": {
-     "brand": "#F2643D",
-     "fontPair": "plain",
-     "corners": "round",
-     "headingFont": "Fredoka",
-     "headingWeight": 600,
-     "bodyFont": "Nunito",
-     "bodyWeight": 400
-    },
-    "sections": [
+     },
      {
-      "id": "s_xi1qnrq",
+      "id": "s_zq8cwt1",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_35hvumq",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
       "content": {
-       "logo": "P",
-       "brand": "Pursae",
+       "logo": "S",
+       "brand": "Your site",
        "note": "© Good Boy Supply · Gear and treats for very good pets",
        "menu": "footer",
        "logoSource": "site"
@@ -131,7 +124,7 @@
     },
     "sections": [
      {
-      "id": "s_omrhqdh",
+      "id": "s_khydzw6",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -146,12 +139,12 @@
        "image": "{{media:hero}}",
        "termTitle": "~/site",
        "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
-       "card1Label": "PLUGIN SANDBOX",
-       "card1Value": "Signature verified",
-       "card2Label": "PAGE CACHE",
-       "card2Value": "On",
-       "card2Sub": "hit rate 94%",
-       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <details class=\"try\"><summary><span class=\"off\">Try it</span><span class=\"on\">Clicked ✓</span></summary></details>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  summary{ display: inline-block; list-style: none; font: 600 14px Inter, sans-serif; padding: 10px 16px;\n          border-radius: 8px; background: #5b7cfa; color: #fff; cursor: pointer; }\n  summary::-webkit-details-marker { display: none; }\n  .try[open] .off, .try:not([open]) .on { display: none; }\n</style>",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
        "primaryHref": "/shop/",
        "secondaryHref": "/about/"
       },
@@ -167,7 +160,7 @@
       }
      },
      {
-      "id": "s_td0el1s",
+      "id": "s_lnt2qmd",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -178,28 +171,28 @@
       },
       "items": [
        {
-        "id": "i_h24mecn",
+        "id": "i_vqfjgom",
         "title": "Dogs",
         "text": "Beds, leashes and harnesses.",
         "icon": "shield",
         "href": "/product-category/dogs/"
        },
        {
-        "id": "i_9q8rw2u",
+        "id": "i_rkod4cf",
         "title": "Cats",
         "text": "Trees, scratchers and wands.",
         "icon": "box",
         "href": "/product-category/cats/"
        },
        {
-        "id": "i_w8oerst",
+        "id": "i_pzwb2m7",
         "title": "Toys",
         "text": "Tug, squeak and chase.",
         "icon": "puzzle",
         "href": "/product-category/toys/"
        },
        {
-        "id": "i_60ierrs",
+        "id": "i_ja5idwu",
         "title": "Treats & Care",
         "text": "Snacks and grooming.",
         "icon": "zap",
@@ -217,7 +210,7 @@
       }
      },
      {
-      "id": "s_5hwg5o8",
+      "id": "s_evg5z6x",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -228,25 +221,25 @@
       },
       "items": [
        {
-        "id": "i_ybufiio",
+        "id": "i_10ofgvk",
         "title": "Tested by pets",
         "text": "Real dogs and cats review every new product.",
         "icon": "shield"
        },
        {
-        "id": "i_1qmci61",
+        "id": "i_zfv9yrd",
         "title": "Vet-friendly",
         "text": "Ingredients and materials we are happy to explain.",
         "icon": "box"
        },
        {
-        "id": "i_3l3spj1",
+        "id": "i_6wp5ae7",
         "title": "Fast delivery",
         "text": "Most orders leave the warehouse the same day.",
         "icon": "puzzle"
        },
        {
-        "id": "i_4dh2z2b",
+        "id": "i_9tnbqwd",
         "title": "Easy returns",
         "text": "Not a fit? Send it back within thirty days.",
         "icon": "zap"
@@ -263,7 +256,7 @@
       }
      },
      {
-      "id": "s_2d5rh1o",
+      "id": "s_qjm1m4d",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -288,7 +281,7 @@
       }
      },
      {
-      "id": "s_ykbk987",
+      "id": "s_vymv00z",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -309,7 +302,7 @@
       }
      },
      {
-      "id": "s_c374q5n",
+      "id": "s_fmk1nay",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -355,7 +348,7 @@
     },
     "sections": [
      {
-      "id": "s_j35fab9",
+      "id": "s_1jzt78v",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -365,7 +358,7 @@
       },
       "items": [
        {
-        "id": "c_9bx2jjj",
+        "id": "c_4g6qnsz",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -374,7 +367,7 @@
         }
        },
        {
-        "id": "c_vi1xoz6",
+        "id": "c_9ku8zdy",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -432,7 +425,7 @@
       }
      },
      {
-      "id": "s_chygvao",
+      "id": "s_n8lhdkl",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -442,7 +435,7 @@
       },
       "items": [
        {
-        "id": "c_mrj4r0l",
+        "id": "c_93y7160",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -452,13 +445,13 @@
         }
        },
        {
-        "id": "c_p023w52",
+        "id": "c_qruotxs",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_kyq1wj3",
+        "id": "c_70u1j3m",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -468,19 +461,19 @@
         }
        },
        {
-        "id": "c_p247t87",
+        "id": "c_cls5196",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_sph9sva",
+        "id": "c_6z54qgd",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_jhrvagk",
+        "id": "c_ics71np",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -553,7 +546,7 @@
     },
     "sections": [
      {
-      "id": "s_5iozx33",
+      "id": "s_0a0sl6m",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -563,7 +556,7 @@
       },
       "items": [
        {
-        "id": "c_uwuhlvi",
+        "id": "c_ua5r8j6",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -617,7 +610,7 @@
       }
      },
      {
-      "id": "s_jkmbfpl",
+      "id": "s_2eh63u5",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -627,7 +620,7 @@
       },
       "items": [
        {
-        "id": "c_z7m62yz",
+        "id": "c_bn3x0oj",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -637,13 +630,13 @@
         }
        },
        {
-        "id": "c_7oui3q4",
+        "id": "c_z6tjpmc",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_egmygpk",
+        "id": "c_3dpveoi",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -716,7 +709,7 @@
     },
     "sections": [
      {
-      "id": "s_37qkk3d",
+      "id": "s_v5hrda0",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -726,7 +719,7 @@
       },
       "items": [
        {
-        "id": "c_53pp9eb",
+        "id": "c_59kcfee",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -734,7 +727,7 @@
         }
        },
        {
-        "id": "c_ln3exyw",
+        "id": "c_1ineh77",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -785,7 +778,7 @@
       }
      },
      {
-      "id": "s_dhjh597",
+      "id": "s_n89g8lm",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -804,11 +797,11 @@
       },
       "items": [
        {
-        "id": "c_pdntz1o",
+        "id": "c_xd375pa",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_81axlcw",
+         "id": "s_1vkxvd1",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -818,7 +811,7 @@
          },
          "items": [
           {
-           "id": "c_zrywubb",
+           "id": "c_clz2jn2",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -828,7 +821,7 @@
            }
           },
           {
-           "id": "c_hthe84p",
+           "id": "c_z58iszs",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -839,7 +832,7 @@
            }
           },
           {
-           "id": "c_fj1cklj",
+           "id": "c_dnpkzvh",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -848,7 +841,7 @@
            }
           },
           {
-           "id": "c_vh6rstn",
+           "id": "c_qkfhx9r",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -967,7 +960,7 @@
     },
     "sections": [
      {
-      "id": "s_z1tvnd9",
+      "id": "s_vhzvoql",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -977,7 +970,7 @@
       },
       "items": [
        {
-        "id": "c_qoc8jv1",
+        "id": "c_n78j8pw",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -986,7 +979,7 @@
         }
        },
        {
-        "id": "c_sbg2cj8",
+        "id": "c_y4hg3ru",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -1040,7 +1033,7 @@
       }
      },
      {
-      "id": "s_swpary0",
+      "id": "s_nevqmcr",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1059,11 +1052,11 @@
       },
       "items": [
        {
-        "id": "c_67bf94v",
+        "id": "c_0u18ls8",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_5m9nadq",
+         "id": "s_9rezbad",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1073,7 +1066,7 @@
          },
          "items": [
           {
-           "id": "c_tex1dew",
+           "id": "c_3yaezfh",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1083,7 +1076,7 @@
            }
           },
           {
-           "id": "c_qpd9tcb",
+           "id": "c_iladxtf",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1094,7 +1087,7 @@
            }
           },
           {
-           "id": "c_5981jci",
+           "id": "c_pjzib4w",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1103,7 +1096,7 @@
            }
           },
           {
-           "id": "c_fzbyz3z",
+           "id": "c_8wjrcyf",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1222,7 +1215,7 @@
     },
     "sections": [
      {
-      "id": "s_8d5v1ct",
+      "id": "s_7y5tr68",
       "kind": "text",
       "name": "Text block",
       "hidden": false,
@@ -1242,7 +1235,7 @@
       }
      },
      {
-      "id": "s_67nf5lt",
+      "id": "s_cyjrbqn",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1286,7 +1279,7 @@
     },
     "sections": [
      {
-      "id": "s_yd0frle",
+      "id": "s_qp2s5g3",
       "kind": "text",
       "name": "Text block",
       "hidden": false,
@@ -1306,7 +1299,7 @@
       }
      },
      {
-      "id": "s_3460o6y",
+      "id": "s_4krl6xu",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1317,19 +1310,19 @@
       },
       "items": [
        {
-        "id": "i_5tkmdg4",
+        "id": "i_8pwy784",
         "title": "Honest reviews",
         "text": "If it gets chewed in a day, we do not stock it.",
         "icon": "shield"
        },
        {
-        "id": "i_vjkv063",
+        "id": "i_2141obm",
         "title": "Real homes",
         "text": "Testing happens on couches, not in labs.",
         "icon": "box"
        },
        {
-        "id": "i_zv5rywk",
+        "id": "i_9b0k0kg",
         "title": "Happy tails",
         "text": "Only products with a wag make the cut.",
         "icon": "puzzle"
@@ -1346,7 +1339,7 @@
       }
      },
      {
-      "id": "s_9wfhrub",
+      "id": "s_oba78er",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1370,7 +1363,7 @@
       }
      },
      {
-      "id": "s_s0o3wfp",
+      "id": "s_tnlp0jk",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1415,7 +1408,7 @@
     },
     "sections": [
      {
-      "id": "s_k2rubbj",
+      "id": "s_4ebnmef",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,

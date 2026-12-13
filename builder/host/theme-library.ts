@@ -203,16 +203,28 @@ export class ThemeLibraryController {
   setMode = (mode: ImportMode) => this.set({ mode })
   setPages = (pages: boolean) => this.set({ pages })
 
-  /** Types the theme provides that the site already has published templates for. */
+  /**
+   * Types the theme provides that the site already has published templates for. A theme's site
+   * layout draws the header and the footer, so the site's Header and Footer templates count too
+   * (the server disables them on replace).
+   */
   conflicts(card: ThemeCard | null = this.state.selected): { type: string; label: string; count: number }[] {
     if (!card || !this.state.data) return []
     const seen = new Set<string>()
     const out: { type: string; label: string; count: number }[] = []
+    const add = (type: string, label: string) => {
+      const n = this.state.data?.existing[type] ?? 0
+      if (n > 0 && !seen.has(type)) {
+        seen.add(type)
+        out.push({ type, label, count: n })
+      }
+    }
     for (const p of card.templates) {
-      const n = this.state.data.existing[p.type ?? ''] ?? 0
-      if (p.type && n > 0 && !seen.has(p.type)) {
-        seen.add(p.type)
-        out.push({ type: p.type, label: p.label, count: n })
+      if (!p.type) continue
+      add(p.type, p.label)
+      if (p.type === 'layout') {
+        add('header', 'Header')
+        add('footer', 'Footer')
       }
     }
     return out

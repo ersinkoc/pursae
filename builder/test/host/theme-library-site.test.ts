@@ -32,3 +32,16 @@ it('shows the server’s error when the theme cannot be staged', async () => {
   expect(c.getState().phase).toBe('error')
   expect(c.getState().message).toContain('boom')
 })
+
+// A theme's site layout replaces the site's Header and Footer templates too (the server disables
+// them on replace), so the confirm step lists them among what is published today.
+it('counts the site’s header and footer as conflicts of a theme’s site layout', () => {
+  const rest = { request: async () => ({ data: {} }) } as unknown as RestClient
+  const c = new ThemeLibraryController({ rest, boot })
+  const native: ThemeCard = { ...card, slug: 'fernwood', site: false, templates: [{ key: 'layout', type: 'layout', label: 'Site Layout' }, { key: 'front-page', type: 'front-page', label: 'Front Page' }] }
+  ;(c as unknown as { set: (p: object) => void }).set({ data: { themes: [native], existing: { header: 1, footer: 2, archive: 1 }, source: '', storeOn: false } })
+  expect(c.conflicts(native)).toEqual([
+    { type: 'header', label: 'Header', count: 1 },
+    { type: 'footer', label: 'Footer', count: 2 },
+  ])
+})

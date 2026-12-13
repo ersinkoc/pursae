@@ -3,9 +3,9 @@
  "version": 1,
  "templates": [
   {
-   "key": "header",
-   "type": "header",
-   "title": "Header",
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
    "conditions": [
     "include/general"
    ],
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_yor1rsd",
+      "id": "s_bi7kk4m",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -42,13 +42,13 @@
       }
      },
      {
-      "id": "s_nrtepn7",
+      "id": "s_e4sbrbn",
       "kind": "nav",
       "name": "Header",
       "hidden": false,
       "content": {
-       "logo": "P",
-       "brand": "Pursae",
+       "logo": "S",
+       "brand": "Your site",
        "primary": "Join",
        "menu": "primary",
        "logoSource": "site",
@@ -65,37 +65,30 @@
        "titleColor": "#12313A",
        "css": "body.wp-theme-hello-pursae.pursae-forum{background:#F3FAF8}\nbody.wp-theme-hello-pursae .site-main .entry-title{color:#12313A;font-family:Lexend,Nunito,system-ui,sans-serif}\nbody .pf{--pf-accent:#0F766E;--pf-accent-ink:#FFFFFF;--pf-surface:#FFFFFF;--pf-text:#12313A;--pf-muted:#4F6B73;--pf-border:#D5E7E3;--pf-radius:14px;--pf-font:Nunito,system-ui,sans-serif;--pf-font-heading:Lexend,Nunito,system-ui,sans-serif;--pf-shadow:0 1px 2px rgba(18,49,58,.06),0 8px 24px rgba(18,49,58,.06)}"
       }
-     }
-    ]
-   }
-  },
-  {
-   "key": "footer",
-   "type": "footer",
-   "title": "Footer",
-   "conditions": [
-    "include/general"
-   ],
-   "priority": 0,
-   "doc": {
-    "site": {
-     "brand": "#0F766E",
-     "fontPair": "plain",
-     "corners": "round",
-     "headingFont": "Lexend",
-     "headingWeight": 600,
-     "bodyFont": "Nunito",
-     "bodyWeight": 400
-    },
-    "sections": [
+     },
      {
-      "id": "s_gc64lxi",
+      "id": "s_tmfyf2j",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_btwunby",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
       "content": {
-       "logo": "P",
-       "brand": "Pursae",
+       "logo": "S",
+       "brand": "Your site",
        "note": "© Study Circle · Ask, answer, learn together",
        "menu": "footer",
        "logoSource": "site"
@@ -133,7 +126,7 @@
     },
     "sections": [
      {
-      "id": "s_m0nfv37",
+      "id": "s_a1tief3",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -148,12 +141,12 @@
        "image": "{{media:hero}}",
        "termTitle": "~/site",
        "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
-       "card1Label": "PLUGIN SANDBOX",
-       "card1Value": "Signature verified",
-       "card2Label": "PAGE CACHE",
-       "card2Value": "On",
-       "card2Sub": "hit rate 94%",
-       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <details class=\"try\"><summary><span class=\"off\">Try it</span><span class=\"on\">Clicked ✓</span></summary></details>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  summary{ display: inline-block; list-style: none; font: 600 14px Inter, sans-serif; padding: 10px 16px;\n          border-radius: 8px; background: #5b7cfa; color: #fff; cursor: pointer; }\n  summary::-webkit-details-marker { display: none; }\n  .try[open] .off, .try:not([open]) .on { display: none; }\n</style>",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
        "primaryHref": "/forums/register/",
        "secondaryHref": "/forums/"
       },
@@ -169,7 +162,7 @@
       }
      },
      {
-      "id": "s_htzvgxa",
+      "id": "s_yj8l6x0",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -180,42 +173,42 @@
       },
       "items": [
        {
-        "id": "i_jh3701s",
+        "id": "i_49jk22g",
         "title": "Mathematics",
         "text": "Algebra to calculus, proofs and practice problems.",
         "icon": "shield",
         "href": "/forums/f/mathematics/"
        },
        {
-        "id": "i_24m4wrz",
+        "id": "i_lc00g0l",
         "title": "Sciences",
         "text": "Biology, chemistry and physics questions.",
         "icon": "box",
         "href": "/forums/f/sciences/"
        },
        {
-        "id": "i_tgkwm6b",
+        "id": "i_9m7fiho",
         "title": "Languages",
         "text": "Grammar help, conversation partners and resources.",
         "icon": "puzzle",
         "href": "/forums/f/languages/"
        },
        {
-        "id": "i_pxbgfz1",
+        "id": "i_ld01lrr",
         "title": "Writing and Humanities",
         "text": "Essays, history and literature.",
         "icon": "zap",
         "href": "/forums/f/writing-and-humanities/"
        },
        {
-        "id": "i_3sxab0m",
+        "id": "i_1l02yr6",
         "title": "Exam Prep",
         "text": "Schedules, past papers and last-week nerves.",
         "icon": "timer",
         "href": "/forums/f/exam-prep/"
        },
        {
-        "id": "i_w31ag3x",
+        "id": "i_soip7gc",
         "title": "Study Tips",
         "text": "Notes, focus and memory techniques that work.",
         "icon": "gauge",
@@ -233,7 +226,7 @@
       }
      },
      {
-      "id": "s_arqm2mj",
+      "id": "s_6ugagj1",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -244,25 +237,25 @@
       },
       "items": [
        {
-        "id": "i_5gp9rjk",
+        "id": "i_9xzdcd1",
         "title": "Ask anything",
         "text": "No question is too basic. Show what you tried and get a clear answer.",
         "icon": "shield"
        },
        {
-        "id": "i_l8ta7vz",
+        "id": "i_dw7kcg5",
         "title": "Explain to learn",
         "text": "Answering others is the fastest way to master a topic.",
         "icon": "box"
        },
        {
-        "id": "i_02r8hoz",
+        "id": "i_2k421ap",
         "title": "Friendly tutors",
         "text": "Volunteer tutors and moderators keep threads helpful and correct.",
         "icon": "puzzle"
        },
        {
-        "id": "i_8oniujo",
+        "id": "i_t1ps6aw",
         "title": "Study together",
         "text": "Weekly study threads and exam countdowns keep you on track.",
         "icon": "zap"
@@ -279,7 +272,7 @@
       }
      },
      {
-      "id": "s_x0sp5u8",
+      "id": "s_x12ujmx",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -304,7 +297,7 @@
       }
      },
      {
-      "id": "s_8n831e8",
+      "id": "s_px0oxxl",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -325,7 +318,7 @@
       }
      },
      {
-      "id": "s_jd3408g",
+      "id": "s_lttpq68",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -371,7 +364,7 @@
     },
     "sections": [
      {
-      "id": "s_xvvp59i",
+      "id": "s_4q8urlh",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -381,7 +374,7 @@
       },
       "items": [
        {
-        "id": "c_89phj6y",
+        "id": "c_mhx5aha",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -390,7 +383,7 @@
         }
        },
        {
-        "id": "c_noiiep7",
+        "id": "c_jgbq0so",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -448,7 +441,7 @@
       }
      },
      {
-      "id": "s_w38ujqi",
+      "id": "s_evs5o2f",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -458,7 +451,7 @@
       },
       "items": [
        {
-        "id": "c_ub5w5ax",
+        "id": "c_cfonvgb",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -468,13 +461,13 @@
         }
        },
        {
-        "id": "c_irom5vy",
+        "id": "c_ux10of5",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_g7bs3uy",
+        "id": "c_9tbsuko",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -484,19 +477,19 @@
         }
        },
        {
-        "id": "c_gy7yo8y",
+        "id": "c_tqzh676",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_n8sn1jm",
+        "id": "c_0r6q16p",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_teiywfl",
+        "id": "c_wgjibyo",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -569,7 +562,7 @@
     },
     "sections": [
      {
-      "id": "s_7njira6",
+      "id": "s_ru2fqg9",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -579,7 +572,7 @@
       },
       "items": [
        {
-        "id": "c_q7tj2cm",
+        "id": "c_nh89xr7",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -633,7 +626,7 @@
       }
      },
      {
-      "id": "s_4fqn73q",
+      "id": "s_zj1hg7k",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -643,7 +636,7 @@
       },
       "items": [
        {
-        "id": "c_t5dbkpp",
+        "id": "c_dqp697v",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -653,13 +646,13 @@
         }
        },
        {
-        "id": "c_x3rwyho",
+        "id": "c_9urg127",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_9uoihe6",
+        "id": "c_7tt1v30",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -732,7 +725,7 @@
     },
     "sections": [
      {
-      "id": "s_6g14xdz",
+      "id": "s_xy5h1xw",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -742,7 +735,7 @@
       },
       "items": [
        {
-        "id": "c_16gr75o",
+        "id": "c_93gvn1z",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -750,7 +743,7 @@
         }
        },
        {
-        "id": "c_t1s4o83",
+        "id": "c_oqyhi5i",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -801,7 +794,7 @@
       }
      },
      {
-      "id": "s_lhrr99o",
+      "id": "s_ii8sga4",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -820,11 +813,11 @@
       },
       "items": [
        {
-        "id": "c_1kl7jbt",
+        "id": "c_5n3d86r",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_pziw1pm",
+         "id": "s_yfqw3i8",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -834,7 +827,7 @@
          },
          "items": [
           {
-           "id": "c_t17tr5p",
+           "id": "c_15swwkb",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -844,7 +837,7 @@
            }
           },
           {
-           "id": "c_msuglfq",
+           "id": "c_eq94e9c",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -855,7 +848,7 @@
            }
           },
           {
-           "id": "c_0jutqiv",
+           "id": "c_t4yka79",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -864,7 +857,7 @@
            }
           },
           {
-           "id": "c_pupkykl",
+           "id": "c_aoeage7",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -983,7 +976,7 @@
     },
     "sections": [
      {
-      "id": "s_wif897l",
+      "id": "s_62wngye",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -993,7 +986,7 @@
       },
       "items": [
        {
-        "id": "c_m65mwte",
+        "id": "c_sr3zdfl",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -1002,7 +995,7 @@
         }
        },
        {
-        "id": "c_ojkuonl",
+        "id": "c_q003r4b",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -1056,7 +1049,7 @@
       }
      },
      {
-      "id": "s_ameaen0",
+      "id": "s_1p52htr",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1075,11 +1068,11 @@
       },
       "items": [
        {
-        "id": "c_tvlbw00",
+        "id": "c_1f27ozv",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_qli4fns",
+         "id": "s_n49upwk",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1089,7 +1082,7 @@
          },
          "items": [
           {
-           "id": "c_u1a1fp9",
+           "id": "c_3rx3ikg",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1099,7 +1092,7 @@
            }
           },
           {
-           "id": "c_borozm0",
+           "id": "c_fvlki8o",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1110,7 +1103,7 @@
            }
           },
           {
-           "id": "c_3qc3kmm",
+           "id": "c_xyqfse9",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1119,7 +1112,7 @@
            }
           },
           {
-           "id": "c_r0q89cl",
+           "id": "c_ri3sm8h",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1238,7 +1231,7 @@
     },
     "sections": [
      {
-      "id": "s_eeeztez",
+      "id": "s_3egv0th",
       "kind": "text",
       "name": "Text block",
       "hidden": false,
@@ -1258,7 +1251,7 @@
       }
      },
      {
-      "id": "s_1kw9wj3",
+      "id": "s_dlkvwco",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1302,7 +1295,7 @@
     },
     "sections": [
      {
-      "id": "s_a2kstfb",
+      "id": "s_uxenm4p",
       "kind": "text",
       "name": "Text block",
       "hidden": false,
@@ -1322,7 +1315,7 @@
       }
      },
      {
-      "id": "s_ej5lje1",
+      "id": "s_omyn3mv",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1333,25 +1326,25 @@
       },
       "items": [
        {
-        "id": "i_yrf1gr8",
+        "id": "i_keu7etg",
         "title": "Show your working",
         "text": "Share what you tried so helpers can see where you got stuck.",
         "icon": "shield"
        },
        {
-        "id": "i_ztp2214",
+        "id": "i_l8tw6qh",
         "title": "Explain, do not just answer",
         "text": "Good replies teach the method, not only the result.",
         "icon": "box"
        },
        {
-        "id": "i_4vnfj4b",
+        "id": "i_48n030y",
         "title": "Academic honesty",
         "text": "No answers to live exams or graded work, no paid essay offers.",
         "icon": "puzzle"
        },
        {
-        "id": "i_otkdvwr",
+        "id": "i_3q3732k",
         "title": "Be patient and kind",
         "text": "Everyone was a beginner once. Assume good intent.",
         "icon": "zap"
@@ -1368,7 +1361,7 @@
       }
      },
      {
-      "id": "s_xrn2uzy",
+      "id": "s_ytkirx8",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1392,7 +1385,7 @@
       }
      },
      {
-      "id": "s_xaa1mhs",
+      "id": "s_bpu5pfv",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1437,7 +1430,7 @@
     },
     "sections": [
      {
-      "id": "s_xje032u",
+      "id": "s_vrjs1i3",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,

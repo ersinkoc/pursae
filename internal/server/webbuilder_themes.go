@@ -639,6 +639,10 @@ func (s *Server) wbRESTThemeFinish(c *gin.Context, r *restRequest) {
 				types[t.Type] = true
 			}
 		}
+		// A site layout draws both regions: the site's header and footer templates go with it.
+		if types[string(webbuilder.TemplateLayout)] {
+			types[string(webbuilder.TemplateHeader)], types[string(webbuilder.TemplateFooter)] = true, true
+		}
 		keep := make([]int64, 0, len(tpls))
 		for _, id := range tpls {
 			keep = append(keep, id)

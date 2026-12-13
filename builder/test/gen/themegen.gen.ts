@@ -200,13 +200,14 @@ function build(spec: Spec) {
   nav.items = []
   tone(nav, spec.paper, spec.ink, base)
   if (spec.css) nav.style.css = spec.css
-  const header = doc([banner, nav])
-
   const footer = createSection('footer', { menu: 'footer', logoSource: 'site', note: spec.footerNote })
   footer.name = 'Footer'
   footer.items = []
   tone(footer, spec.deep, spec.ink, 'dark')
-  const footerDoc = doc([footer])
+  // One site layout (patch 0048): the header sections, the page's slot, then the footer.
+  const slot = createSection('slot')
+  slot.name = 'Page content'
+  const layout = doc([banner, nav, slot, footer])
 
   // Front page.
   const hero = createSection('hero', { ...spec.hero, visual: 'image', image: '{{media:hero}}', primaryHref: L.hero[0], secondaryHref: L.hero[1] })
@@ -255,8 +256,7 @@ function build(spec: Spec) {
     format: 'web-builder-theme',
     version: 1,
     templates: [
-      tpl('header', 'header', 'Header', ['include/general'], header),
-      tpl('footer', 'footer', 'Footer', ['include/general'], footerDoc),
+      tpl('layout', 'layout', 'Site layout', ['include/general'], layout),
       tpl('front-page', 'front-page', 'Front page', ['include/singular/front_page'], front),
       tpl('single-post', 'single-post', 'Single post', ['include/singular/post'], doc(star('single', 'single-post'))),
       tpl('single-page', 'single-page', 'Single page', ['include/singular/page'], doc(star('single', 'single-page'))),

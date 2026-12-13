@@ -5,6 +5,7 @@ import (
 	"net/http"
 	"os"
 	"testing"
+	"wpgo/internal/store"
 
 	"wpgo/internal/webbuilder"
 )
@@ -37,7 +38,7 @@ func TestWBThemePacksOfTheLibrary(t *testing.T) {
 				t.Errorf("%s/%s: %v %v", lt.Manifest.Slug, tp.Key, perr, res.Errors)
 			}
 		}
-		for _, want := range []string{"header", "footer", "front-page", "single-post", "single-page", "archive", "search-results", "error-404"} {
+		for _, want := range []string{"layout", "front-page", "single-post", "single-page", "archive", "search-results", "error-404"} {
 			if !types[want] {
 				t.Errorf("%s has no %s template", lt.Manifest.Slug, want)
 			}
@@ -93,7 +94,7 @@ func TestWBThemeImportEndToEnd(t *testing.T) {
 			break
 		}
 	}
-	if len(card["templates"].([]any)) < 8 || card["imported"] != false {
+	if len(card["templates"].([]any)) < 7 || card["imported"] != false {
 		t.Errorf("card %v", card)
 	}
 
@@ -136,7 +137,7 @@ func TestWBThemeImportEndToEnd(t *testing.T) {
 	}
 
 	o, tpl, pg := importIt("replace")
-	if len(tpl) != 8 || len(pg) != 2 || o["media"].(float64) < 10 {
+	if len(tpl) != 7 || len(pg) != 2 || o["media"].(float64) < 10 {
 		t.Fatalf("import: %d templates, %d pages, %v images", len(tpl), len(pg), o["media"])
 	}
 	// Nothing of the theme is live before the editor published it, and the old header still is.
@@ -180,6 +181,12 @@ func TestWBThemeImportEndToEnd(t *testing.T) {
 	}
 	if p, _ := srv.store.GetPost(ctx, old.ID); p.Status != "draft" {
 		t.Errorf("old header is %s after finish", p.Status)
+	}
+	// The theme's site layout draws both regions: no ready header or footer is added beside it.
+	for _, typ := range []webbuilder.TemplateType{webbuilder.TemplateHeader, webbuilder.TemplateFooter} {
+		if list, _ := srv.store.WebBuilder().Templates(ctx, store.WBTemplateFilter{Type: typ, Statuses: []string{"publish"}}); len(list) != 0 {
+			t.Errorf("a live %s beside the theme's layout: %v", typ, list[0].Title)
+		}
 	}
 	// Foreign ids are ignored: only the theme's own posts count.
 	other := wbtTemplate(t, srv, webbuilder.TemplateFooter, "Own footer", []string{"include/general"}, 0, "publish")

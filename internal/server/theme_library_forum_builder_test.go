@@ -225,14 +225,15 @@ func TestForumBuilderThemePackages(t *testing.T) {
 					t.Errorf("%s: %v %v", tp.Key, perr, res.Errors)
 				}
 			}
-			for _, want := range []string{"header", "footer", "front-page", "single-post", "single-page", "archive", "search-results", "error-404"} {
+			// The header and the footer are one site layout (its header sections, the slot, the footer).
+			for _, want := range []string{"layout", "front-page", "single-post", "single-page", "archive", "search-results", "error-404"} {
 				if docs[want] == "" {
 					t.Errorf("no %s template", want)
 				}
 			}
 			for _, want := range []string{`"/forums/login/"`, `"/forums/register/"`, `"menu":"primary"`, "--pf-accent:"} {
-				if !strings.Contains(forumBuilderCompactJSON(docs["header"]), want) {
-					t.Errorf("the header part has no %s", want)
+				if !strings.Contains(forumBuilderCompactJSON(docs["layout"]), want) {
+					t.Errorf("the site layout has no %s", want)
 				}
 			}
 			// The header's custom CSS (the forum tokens under Hello Pursae) survives the sanitizer whole:
@@ -244,7 +245,7 @@ func TestForumBuilderThemePackages(t *testing.T) {
 					} `json:"style"`
 				} `json:"sections"`
 			}
-			if err := json.Unmarshal([]byte(docs["header"]), &headerDoc); err != nil {
+			if err := json.Unmarshal([]byte(docs["layout"]), &headerDoc); err != nil {
 				t.Fatalf("header doc: %v", err)
 			}
 			tokens := false

@@ -4,6 +4,7 @@ import (
 	"log"
 	"net/http"
 	"net/url"
+	"slices"
 	"strconv"
 	"strings"
 
@@ -199,7 +200,7 @@ func (s *Server) wbStartEditorTarget(c *gin.Context) string {
 			return wbEditURL(id)
 		}
 	}
-	for _, typ := range []webbuilder.TemplateType{webbuilder.TemplateFrontPage, webbuilder.TemplateHeader} {
+	for _, typ := range []webbuilder.TemplateType{webbuilder.TemplateFrontPage, webbuilder.TemplateLayout, webbuilder.TemplateHeader} {
 		ts, err := s.store.WebBuilder().Templates(ctx, store.WBTemplateFilter{Type: typ, Statuses: []string{webbuilder.StatusPublish}, Limit: 1})
 		if err == nil && len(ts) > 0 {
 			return wbEditURL(ts[0].ID)
@@ -267,7 +268,8 @@ func (s *Server) wbSiteBootParts(c *gin.Context, u *store.User, dyn *webbuilder.
 }
 
 // wbSiteParts lists the checklist: per type the live template (or the newest draft) and the links
-// that edit it or create a new one from its starter.
+// that edit it or create a new one from its starter. While a site-wide site layout is live it
+// stands for the header and the footer: one ready Site Layout entry takes their place.
 func (s *Server) wbSiteParts(c *gin.Context) []webbuilder.SitePart {
 	all, err := s.store.WebBuilder().Templates(c.Request.Context(), store.WBTemplateFilter{})
 	if err != nil {
@@ -275,9 +277,23 @@ func (s *Server) wbSiteParts(c *gin.Context) []webbuilder.SitePart {
 	}
 	lb := s.links(c)
 	nonce := s.nonce(c, wbTBCreateNonce)
+	var layout *store.WBTemplate
+	for _, t := range all { // newest first
+		if t.Type == webbuilder.TemplateLayout && t.Status == webbuilder.StatusPublish && slices.Contains(t.Conditions, "include/general") {
+			layout = t
+			break
+		}
+	}
 	var out []webbuilder.SitePart
 	for _, pt := range wbSitePartTypes {
 		if !s.wbTemplateTypeOffered(pt.Type) {
+			continue
+		}
+		if layout != nil && (pt.Type == webbuilder.TemplateHeader || pt.Type == webbuilder.TemplateFooter) {
+			if pt.Type == webbuilder.TemplateHeader {
+				out = append(out, webbuilder.SitePart{Type: webbuilder.TemplateLayout, Label: webbuilder.TemplateTypeLabels[webbuilder.TemplateLayout],
+					Status: webbuilder.SitePartReady, ID: layout.ID, Edit: lb.HomeURL(wbEditURL(layout.ID))})
+			}
 			continue
 		}
 		label := webbuilder.TemplateTypeLabels[pt.Type]
