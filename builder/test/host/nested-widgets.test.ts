@@ -8,6 +8,7 @@ import { describe, expect, it } from 'vitest'
 import { KINDS, MAX_DEPTH, WIDGET_KINDS, createLayout, createSection, initialDoc } from '@/builder/data'
 import { renderStatic } from '@/builder/live/renderStatic'
 import { historyReducer, initHistory } from '@/builder/store'
+import { variantDoc, variantsOf } from '@/builder/variants'
 import type { DocState, Section } from '@/builder/types'
 
 const site = initialDoc.site
@@ -46,5 +47,19 @@ describe('nested widgets', () => {
     const d = h.entries[h.cursor]
     expect(d.label).toContain(KINDS.hero.name)
     expect(d.doc.sections[0].items[0].sub?.kind).toBe('hero')
+  })
+
+  it('switches the design of a section in a cell (patch 0046)', () => {
+    const hero = createSection('hero')
+    const outer = inCell(hero)
+    const doc: DocState = { site, sections: [outer] }
+    const v = variantsOf('hero').find((x) => x.id !== (hero.content.variant || 'default'))!
+    const next = variantDoc(doc, hero.id, v.id)
+    expect(next).not.toBeNull()
+    const sub = next!.sections[0].items[0].sub!
+    expect(sub.id).toBe(hero.id)
+    expect(sub.content.variant).toBe(v.id)
+    expect(doc.sections[0].items[0].sub!.content.variant ?? '').not.toBe(v.id)
+    expect(variantDoc(next!, hero.id, v.id)).toBeNull()
   })
 })

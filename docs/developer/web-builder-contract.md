@@ -799,6 +799,10 @@ section renders exactly the markup it renders at the top level, wrapped in
 `<div id="{cssId or id}" class="nf @container" data-section>` with its own palette, background, side
 padding and motion data (the `@container` makes its responsive classes follow the cell's width); a
 nested form posts to its own section id. `DocFonts` reads local font families at every depth.
+Patch 0046: a nested ready-made section switches designs like a top-level one (inspector, context
+menu, design library); MCP `web_builder_edit_page` op `nest` (`section_id` a container, `item_id` an
+empty cell, `section` a spec) puts one in a cell, and `update` / `remove` reach sections at any depth
+(`remove` empties the cell); `move` and `duplicate` stay top-level.
 
 Enum fields with unknown values are a 422 `bad_value`. Fields the Go types do not know are kept
 as sent (the stored doc is the client JSON with privileged fields removed at the JSON level).
