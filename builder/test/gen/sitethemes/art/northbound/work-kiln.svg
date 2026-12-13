@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A221C"/><stop offset="1" stop-color="#15110E"/></linearGradient>
+<linearGradient id="bag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E8E4DC"/><stop offset="1" stop-color="#CFC9BE"/></linearGradient>
+<linearGradient id="bag2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E0561E"/><stop offset="1" stop-color="#B2360C"/></linearGradient>
+<radialGradient id="spot" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#FFD9B8" stop-opacity=".25"/><stop offset="1" stop-color="#FFD9B8" stop-opacity="0"/></radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1600" height="1200" fill="url(#bg)"/><rect width="1600" height="1200" fill="url(#spot)"/>
+<rect x="0" y="900" width="1600" height="40" fill="#4A3A2E"/><rect x="0" y="940" width="1600" height="260" fill="#0E0C0A"/>
+<g><path d="M330 380 h300 l20 520 h-340 z" fill="url(#bag2)"/><path d="M330 380 l30 -60 h240 l30 60 z" fill="#8E2A08"/><circle cx="480" cy="600" r="90" fill="#0E0F12"/><path d="M430 640 l50 -90 l50 90 z" fill="#F4F2EE"/><rect x="400" y="760" width="160" height="16" fill="#0E0F12"/></g>
+<g><path d="M650 300 h320 l22 600 h-364 z" fill="url(#bag)"/><path d="M650 300 l30 -60 h260 l30 60 z" fill="#B9B2A6"/><circle cx="810" cy="560" r="110" fill="#C93D0E"/><path d="M750 610 l60 -110 l60 110 z" fill="#0E0F12"/><rect x="720" y="740" width="180" height="18" fill="#0E0F12"/><rect x="740" y="775" width="140" height="10" fill="#0E0F12" opacity=".6"/></g>
+<g><path d="M1010 420 h270 l18 480 h-306 z" fill="#1E2025"/><path d="M1010 420 l26 -50 h218 l26 50 z" fill="#2E3138"/><circle cx="1145" cy="620" r="80" fill="#F4F2EE"/><path d="M1100 655 l45 -80 l45 80 z" fill="#C93D0E"/><rect x="1075" y="760" width="140" height="14" fill="#F4F2EE"/></g>
+<g fill="#6B4A33"><ellipse cx="260" cy="890" rx="14" ry="9"/><ellipse cx="1360" cy="888" rx="14" ry="9"/><ellipse cx="1390" cy="893" rx="12" ry="8"/></g>
+<rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9E5DC"/><stop offset="1" stop-color="#F3EEE4"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2C9A0"/><stop offset=".55" stop-color="#D98E5E"/><stop offset="1" stop-color="#8C4A2E"/></linearGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9C4B8"/><stop offset="1" stop-color="#B3AEA2"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1600" height="1200" fill="url(#sky)"/>
+<circle cx="1260" cy="260" r="110" fill="#E7B48C" opacity=".55"/>
+<g fill="#5E6A5C"><path d="M120 860 L200 420 L280 860Z"/><path d="M230 860 L290 520 L350 860Z" fill="#6E7A6A"/><path d="M1330 860 L1400 380 L1470 860Z"/><path d="M1430 860 L1490 500 L1550 860Z" fill="#6E7A6A"/></g>
+<rect x="0" y="860" width="1600" height="340" fill="#C7C2B6"/>
+<rect x="0" y="860" width="1600" height="14" fill="#B2AC9F"/>
+<!-- house -->
+<rect x="330" y="610" width="1000" height="250" fill="#DCD8CF"/>
+<rect x="300" y="580" width="1080" height="34" fill="#2A2C30"/>
+<rect x="380" y="640" width="560" height="220" fill="url(#glass)"/>
+<g stroke="#2A2C30" stroke-width="6"><line x1="520" y1="640" x2="520" y2="860"/><line x1="660" y1="640" x2="660" y2="860"/><line x1="800" y1="640" x2="800" y2="860"/></g>
+<rect x="380" y="640" width="560" height="220" fill="none" stroke="#2A2C30" stroke-width="8"/>
+<path d="M430 860 L470 760 L560 760 L560 860Z" fill="#3A3C40" opacity=".35"/>
+<rect x="590" y="770" width="150" height="10" fill="#3A3C40" opacity=".5"/>
+<rect x="980" y="640" width="320" height="220" fill="#8D8A83"/>
+<g fill="#7F7C75"><rect x="980" y="680" width="320" height="6"/><rect x="980" y="730" width="320" height="6"/><rect x="980" y="780" width="320" height="6"/><rect x="980" y="830" width="320" height="6"/></g>
+<rect x="1180" y="700" width="70" height="160" fill="#A8492A"/>
+<rect x="330" y="860" width="1050" height="24" fill="#9F998C"/>
+<path d="M560 884 L1040 884 L1120 1200 L480 1200Z" fill="#D3CEC3"/>
+<rect x="380" y="884" width="560" height="40" fill="#E5B48A" opacity=".35"/>
+<g fill="#7B8775"><circle cx="1420" cy="900" r="60"/><circle cx="210" cy="910" r="70"/></g>
+<rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

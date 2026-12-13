@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5EDDF"/><stop offset="1" stop-color="#E7D9BF"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C6A57A"/><stop offset="1" stop-color="#9F7E58"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9EC"/><stop offset="1" stop-color="#F0E2C4"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#wall)"/>
+  <g fill="url(#win)"><rect x="160" y="140" width="300" height="520" rx="150"/><rect x="650" y="140" width="300" height="520" rx="150"/><rect x="1140" y="140" width="300" height="520" rx="150"/></g>
+  <rect y="760" width="1600" height="440" fill="url(#floor)"/>
+  <g stroke="#B08E64" stroke-width="3" opacity=".6"><path d="M0 840 H1600 M0 950 H1600 M0 1080 H1600"/></g>
+  <!-- shelf with rolled mats -->
+  <rect x="80" y="700" width="560" height="16" rx="6" fill="#6E5236"/>
+  <g><circle cx="140" cy="655" r="45" fill="#A9553A"/><circle cx="140" cy="655" r="18" fill="#7E3D28"/>
+  <circle cx="240" cy="655" r="45" fill="#7D8F62"/><circle cx="240" cy="655" r="18" fill="#5F6B47"/>
+  <circle cx="340" cy="655" r="45" fill="#D9B08C"/><circle cx="340" cy="655" r="18" fill="#B98E69"/>
+  <circle cx="440" cy="655" r="45" fill="#A9553A"/><circle cx="440" cy="655" r="18" fill="#7E3D28"/>
+  <circle cx="540" cy="655" r="45" fill="#7D8F62"/><circle cx="540" cy="655" r="18" fill="#5F6B47"/></g>
+  <!-- mats on floor -->
+  <g><path d="M300 900 L700 900 L680 1140 L220 1140 Z" fill="#A9553A"/><path d="M900 900 L1300 900 L1380 1140 L920 1140 Z" fill="#7D8F62"/></g>
+  <!-- blocks & bolster -->
+  <rect x="1300" y="800" width="130" height="80" rx="12" fill="#B9C3A0"/><rect x="1320" y="750" width="110" height="52" rx="10" fill="#D7DDC4"/>
+  <rect x="1030" y="925" width="220" height="70" rx="35" fill="#3A3527"/>
+  <!-- plant -->
+  <path d="M1460 760 h100 l-15 -110 h-70 z" fill="#A9553A"/>
+  <g fill="#6F8158"><ellipse cx="1490" cy="600" rx="22" ry="70" transform="rotate(-20 1490 600)"/><ellipse cx="1530" cy="590" rx="22" ry="76" transform="rotate(20 1530 590)"/></g>
+  <rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

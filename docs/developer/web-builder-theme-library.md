@@ -126,6 +126,20 @@ Add `"web_builder": "web-builder/parts.json"` to the package's `theme.json` and 
 - The five builder themes (Kite & Crayon, Good Boy Supply, Fernwood, Guild Hall, Study Circle) are generated with the editor's own
   factories: `cd builder && npm run gen:themes` rewrites `library/themes/<slug>/web-builder/parts.json`.
   Bump the theme's `version` when you change the file.
+- The ten site themes (Olive & Ember, Morning Crumb, Harbor & Vale Law, Clearwater Dental, Northbound Studio,
+  Still Frame, Summit Week, Quiet Mat, Atelier Line, Taskline) are written whole from data: one spec per theme in
+  `builder/test/gen/sitethemes/<slug>.ts` (palette, fonts, the design of every section, the copy, the demo
+  pages and menus) and `builder/test/gen/sitethemes.gen.ts` makes the package: `theme.json`, the classic
+  templates and `style.css` with the self-hosted fonts, `demo/demo.json`, `readme.md` and
+  `web-builder/parts.json`. `SITE_THEME=<slug> npm run gen:themes` writes one theme.
+  - The pictures are original SVG drawings in `sitethemes/art/<slug>/<id>.svg`;
+    `node test/gen/sitethemes/render-art.mjs <slug>` renders them to `demo/images/<slug>-<id>.jpg`.
+  - The generator fails when a field still holds the design library's sample (remote photos, placeholder
+    names), when a `{{media:…}}` names no picture of the theme, and when the slug is a theme the repository
+    already has. Fields the chosen design does not show are left out of the package.
+  - `assets/screenshot.png` is the front page after a real import: import the theme on a local site, then
+    `node test/gen/sitethemes/shoot.mjs <slug> <site URL>`.
+  - A new theme is listed in `library/embed.go`.
 
 The package validator checks the manifest key (a `.json` file under `web-builder/`); the parts file is checked
 when the theme is listed in the editor, and a theme whose file is invalid shows its error on its card.

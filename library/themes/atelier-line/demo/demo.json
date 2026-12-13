@@ -1,0 +1,90 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Atelier Line",
+  "blogdescription": "Architecture and interiors"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/atelier-line-hero.jpg",
+   "alt": "A modern house with a flat roof and tall glass walls among pine trees"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/atelier-line-about.jpg",
+   "alt": "A quiet living room where afternoon light falls through a tall window"
+  },
+  {
+   "id": "interior",
+   "file": "demo/images/atelier-line-interior.jpg",
+   "alt": "A long open kitchen and dining space under a skylight"
+  },
+  {
+   "id": "plan",
+   "file": "demo/images/atelier-line-plan.jpg",
+   "alt": "A floor plan and section drawing on a drafting table"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Architecture and interiors</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Calm buildings, drawn with care.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>We design houses, renovations and small commercial spaces where light, proportion and good materials do most of the work.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A modern house with a flat roof and tall glass walls among pine trees\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Six kinds of work, one way of drawing.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">New houses</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Private homes from the first site visit to the handover of the keys.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Renovations and extensions</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Older buildings opened up to light, with their character kept intact.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Interior design</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Joinery, lighting and materials chosen together, down to the door handles.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Small commercial spaces</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Cafés, shops and studios that work hard and still feel quiet.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Furniture and joinery</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Built-in shelves, kitchens and tables drawn for the room they stand in.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Planning and permits</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Drawings, applications and talks with the council, handled for you.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "projects",
+   "title": "Projects",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Selected work</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Projects</h1><!-- /wp:heading --><!-- wp:paragraph --><p>A selection of recent houses, renovations and interiors. Each one began with a site visit and a long conversation.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"A quiet living room where afternoon light falls through a tall window\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Recent projects.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Pine Ridge House · 2025</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A single-storey family home with a flat roof and a glazed courtyard.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Elm Row Extension · 2024</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A rear extension that brought daylight deep into a Victorian terrace.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Foundry Café · 2023</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A forty-seat café in a former workshop, oak counters and polished concrete.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Harbour Loft · 2022</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A warehouse floor turned into a home with sliding timber screens.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "studio",
+   "title": "Studio",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">The studio</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Studio</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Atelier Line is a studio of six architects and designers. We take on a few projects a year so each one gets our full attention.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">The people behind the drawings.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Mara Lind · Founding architect</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Leads new houses and the studio’s work with light and timber.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Jonas Okafor · Partner, renovations</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Specialist in older buildings, planning and careful structural work.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Elif Sarı · Interior designer</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Joinery, lighting and materials, from samples to the final fitting.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "contact",
+   "title": "Contact",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Contact</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Contact</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Tell us about your site, house or space. We answer every enquiry within two working days.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Atelier Line menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Projects",
+     "page": "projects"
+    },
+    {
+     "title": "Studio",
+     "page": "studio"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  },
+  {
+   "name": "Atelier Line footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Projects",
+     "page": "projects"
+    },
+    {
+     "title": "Studio",
+     "page": "studio"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  }
+ ]
+}

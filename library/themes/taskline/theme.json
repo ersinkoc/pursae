@@ -1,0 +1,91 @@
+{
+  "slug": "taskline",
+  "name": "Taskline",
+  "version": "1.0.0",
+  "description": "A product site for a team planner: a \"New\" announcement, a menu with sign-in and trial buttons, a layered product hero, the features as a bento grid, onboarding in progress rings, a customer result and a call strip. Sora and Inter, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/taskline",
+  "tags": [
+    "Startup",
+    "Technology",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "startup",
+  "style": "SaaS product site, white and pale indigo with a violet accent",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "taskline-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/sora.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#16173A"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#5B3FD9"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#33354F"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#F1F0FC"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#16173A"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

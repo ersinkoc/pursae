@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Summit Week",
+  "blogdescription": "Three days of talks and workshops on building better software"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/summit-week-hero.jpg",
+   "alt": "A conference stage with a large screen, spotlights and rows of seats"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/summit-week-about.jpg",
+   "alt": "The glass hall of the venue by the river, with banners and a terrace"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Tickets on sale now</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Summit Week Riverside 2027</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Three days of talks, hands-on workshops and hallway conversations for the people who design, build and ship software.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A conference stage with a large screen, spotlights and rows of seats\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Built for people who make things.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">3 days</h3><!-- /wp:heading --><!-- wp:paragraph --><p>of talks, workshops and evening meetups</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">64</h3><!-- /wp:heading --><!-- wp:paragraph --><p>speakers from product teams and studios</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">18</h3><!-- /wp:heading --><!-- wp:paragraph --><p>hands-on workshops in small groups</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "schedule",
+   "title": "Schedule",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Schedule</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Schedule</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Summit Week runs from 12 to 14 May 2027 at Riverside Hall. Doors open at 8:30 every day; talks start at 9:30 and the last session ends at 18:00.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"The glass hall of the venue by the river, with banners and a terrace\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Three days, three themes.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Day 1 · Tuesday 12 May · Build</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Opening keynote at 9:30, then talks on architecture, performance and developer tools. Welcome drinks on the terrace from 18:30.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Day 2 · Wednesday 13 May · Design</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Design systems, accessibility and product research on the main stage; hands-on workshops in the side rooms all day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Day 3 · Thursday 14 May · Ship</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Talks on launching, measuring and running products, a live demo session and the closing keynote at 17:00.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "speakers",
+   "title": "Speakers",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Speakers</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Speakers</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Sixty-four speakers from product teams, design studios and open-source projects. Here are a few of the people opening each day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Learn from people who ship.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Dana Okafor · Opening keynote</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Principal engineer at Lumen Cloud, on building platforms that stay small as teams grow.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Tomás Reyes</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Design systems lead at Fieldnote, on tokens, themes and one source of truth.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Priya Natarajan</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Accessibility researcher, on testing with real assistive technology.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Jonas Weber</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Maintainer of an open-source build tool, on fast feedback loops.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Aiko Tanaka · Closing keynote</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Head of product at Harbor Apps, on what to measure after launch day.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "tickets",
+   "title": "Tickets",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Tickets</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Tickets</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Choose a one-day pass, the full three days or the full pass with workshops. Student and team discounts are available; write to hello@summit-week.test.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Choose your pass.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Day pass</h3><!-- /wp:heading --><!-- wp:paragraph --><p>$249\nOne day of your choice\nAll talks that day\nLunch and coffee</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Full pass</h3><!-- /wp:heading --><!-- wp:paragraph --><p>$590\nAll three days\nTwo workshops of your choice\nWelcome drinks</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Team of five</h3><!-- /wp:heading --><!-- wp:paragraph --><p>$2,450\nFive full passes\nReserved seats together\nOne invoice</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Summit Week menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Schedule",
+     "page": "schedule"
+    },
+    {
+     "title": "Speakers",
+     "page": "speakers"
+    },
+    {
+     "title": "Tickets",
+     "page": "tickets"
+    }
+   ]
+  },
+  {
+   "name": "Summit Week footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Schedule",
+     "page": "schedule"
+    },
+    {
+     "title": "Speakers",
+     "page": "speakers"
+    },
+    {
+     "title": "Tickets",
+     "page": "tickets"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1541 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_ihgsw2f",
+      "kind": "banner",
+      "name": "Announcement bar",
+      "hidden": false,
+      "content": {
+       "text": "Recurring tasks and calendar sync are here for every plan",
+       "link": "See what is new",
+       "badge": "New",
+       "variant": "new-pill",
+       "linkHref": "/features/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 0,
+       "titleSize": 16,
+       "hideOn": [],
+       "bg": "#16173A"
+      }
+     },
+     {
+      "id": "s_vt09fju",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "T",
+       "brand": "Taskline",
+       "primary": "Start free trial",
+       "login": "Sign in",
+       "variant": "two-cta",
+       "primaryHref": "/pricing/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      }
+     },
+     {
+      "id": "s_t1i8dxk",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_kksju1j",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "T",
+       "brand": "Taskline",
+       "note": "© Taskline · Planning for small teams · hello@taskline.test",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#16173A"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_6z9nyo8",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Task and project planning",
+       "title": "Plan the week, ship the work,",
+       "accent": "keep the whole team in sync.",
+       "body": "Taskline puts boards, timelines and recurring tasks in one calm workspace, so a team of five can run like a team of fifty without the meetings.",
+       "primary": "Start your free trial",
+       "secondary": "Tour the features",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "layered",
+       "primaryHref": "/pricing/",
+       "secondaryHref": "/features/"
+      },
+      "items": [
+       {
+        "id": "i_4gieprx",
+        "title": "14-day free trial",
+        "text": ""
+       },
+       {
+        "id": "i_kn55det",
+        "title": "No card needed",
+        "text": ""
+       },
+       {
+        "id": "i_fgj2p0g",
+        "title": "Free for up to 3 people",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F1F0FC",
+       "titleColor": "#16173A"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_rke2odo",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "One workspace",
+       "title": "Everything your team plans, in one place.",
+       "body": "Switch between a board, a list and a timeline of the same tasks. Nothing to copy, nothing to keep in sync by hand.",
+       "variant": "bento"
+      },
+      "items": [
+       {
+        "id": "i_5oq98en",
+        "title": "Boards that move",
+        "text": "Drag cards from To do to Done, set owners and due dates, and see who is overloaded at a glance.",
+        "icon": "layout"
+       },
+       {
+        "id": "i_lxd167f",
+        "title": "Timelines",
+        "text": "Plan launches week by week and shift a whole project with one drag when dates change.",
+        "icon": "calendar"
+       },
+       {
+        "id": "i_r3p638u",
+        "title": "Recurring tasks",
+        "text": "Weekly reports and monthly invoices create themselves, assigned to the right person.",
+        "icon": "repeat"
+       },
+       {
+        "id": "i_6yxia3t",
+        "title": "Progress reports",
+        "text": "Burn-down charts and workload views, ready for Monday without a spreadsheet.",
+        "icon": "chart"
+       },
+       {
+        "id": "i_tedaz1e",
+        "title": "Integrations",
+        "text": "Connect Slack, Google Calendar, GitHub and email in a few clicks.",
+        "icon": "plug"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      }
+     },
+     {
+      "id": "s_8gum4xt",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Up and running",
+       "title": "Your first project in ten minutes.",
+       "variant": "progress"
+      },
+      "items": [
+       {
+        "id": "i_3mtcr5y",
+        "title": "Import your tasks",
+        "text": "Bring them over from a spreadsheet, Trello or Asana with one upload."
+       },
+       {
+        "id": "i_4w2txrm",
+        "title": "Invite the team",
+        "text": "Add people by email and give each project its own owners."
+       },
+       {
+        "id": "i_5rwkiwm",
+        "title": "Plan the first sprint",
+        "text": "Pick a template, set dates and watch the timeline fill in."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F1F0FC",
+       "titleColor": "#16173A"
+      },
+      "grid": {
+       "gapX": 32,
+       "gapY": 48
+      }
+     },
+     {
+      "id": "s_cwhoxil",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "We used to lose a day a week chasing status updates. With Taskline everyone sees the same board, and our releases go out on the date we promised.",
+       "author": "Maya Ortiz",
+       "role": "Head of product",
+       "metric": "6 h",
+       "metricLabel": "saved per person every week",
+       "company": "Fernhill Studio",
+       "variant": "stats"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_74n5jj7",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Try Taskline free for 14 days.",
+       "body": "",
+       "primary": "Start free trial",
+       "secondary": "",
+       "variant": "strip",
+       "primaryHref": "/pricing/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 48,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#5B3FD9"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_d1k3vhn",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_4cuv2cs",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_908kmkc",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_8d6f0r0",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_3kcuw7o",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_lre6vfw",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_1ijhmrb",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_kft5qaf",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_rcm1w0g",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_x8gz5sh",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_56c8rzf",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_1pkx00i",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_z9a2cx2",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_o6z14am",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_gmkk9sz",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_4mt7ymu",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_mb1z99u",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_s0g0p45",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_mhaay56",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_kwe8nfn",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_5h1r8bw",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_67btlua",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_oq0dzxm",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_r5h9xbn",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_6xg6tpd",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_cgshtvd",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_hdx6w6e",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_oot9ps1",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_6nimzbl",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_12vqxfj",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_bafnbuh",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_guxynsp",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_63toaun",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_rrzp8uq",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_mqsabns",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_ak2agoa",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_7o9vz6j",
+      "kind": "text",
+      "name": "Text block",
+      "hidden": false,
+      "content": {
+       "title": "This task is not on the board",
+       "body": "The page you were looking for has moved or never existed."
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 44,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      }
+     },
+     {
+      "id": "s_g1cfh3z",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Back on track?",
+       "body": "The features and the plans are one click away.",
+       "primary": "See the features",
+       "secondary": "Back to the home page",
+       "primaryHref": "/features/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#5B3FD9"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "features",
+   "slug": "features",
+   "title": "Features",
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_tm4tgdq",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Features",
+       "title": "Built for teams of three to thirty.",
+       "body": "Powerful enough for real projects, simple enough that nobody needs a training day.",
+       "variant": "tabs"
+      },
+      "items": [
+       {
+        "id": "i_fkz81m7",
+        "title": "Boards",
+        "text": "Kanban columns you shape to your own process, with swimlanes per person, labels and WIP limits.",
+        "icon": "layout"
+       },
+       {
+        "id": "i_7xgqj7g",
+        "title": "Timeline",
+        "text": "A Gantt view with dependencies: move one task and everything after it moves with it.",
+        "icon": "calendar"
+       },
+       {
+        "id": "i_2lj02fn",
+        "title": "Recurring tasks",
+        "text": "Daily stand-up notes, weekly reviews, quarterly audits. Set the rule once and forget it.",
+        "icon": "repeat"
+       },
+       {
+        "id": "i_7g5nbqy",
+        "title": "Reports",
+        "text": "Burn-down, cycle time and workload charts that update as the team works.",
+        "icon": "chart-pie"
+       },
+       {
+        "id": "i_svno7uj",
+        "title": "Integrations",
+        "text": "Two-way sync with Google Calendar, task updates in Slack, and GitHub pull requests linked to cards.",
+        "icon": "plug"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      }
+     },
+     {
+      "id": "s_xyh8gb0",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Why we built it",
+       "title": "Made by a small team, for small teams.",
+       "body": "We were six people juggling three tools and a whiteboard. Taskline is the planner we wanted: quick to set up, pleasant to open every morning and honest about who is doing what.",
+       "primary": "See the plans",
+       "image": "{{media:about}}",
+       "imageSide": "left",
+       "primaryHref": "/pricing/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#F1F0FC",
+       "titleColor": "#16173A"
+      }
+     },
+     {
+      "id": "s_cd4pn6w",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "See it with your own tasks.",
+       "body": "",
+       "primary": "Start free trial",
+       "secondary": "",
+       "variant": "strip",
+       "primaryHref": "/pricing/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 48,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#5B3FD9"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "pricing",
+   "slug": "pricing",
+   "title": "Pricing",
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_t8zacm4",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Pricing",
+       "title": "Simple plans that grow with you.",
+       "body": "Start free, upgrade when the team grows. Prices are per person, billed monthly.",
+       "highlight": "Most popular",
+       "planButton": "Start free trial",
+       "variant": "pricing"
+      },
+      "items": [
+       {
+        "id": "i_oc4pe7q",
+        "title": "Free",
+        "text": "$0\nUp to 3 people\nUnlimited boards\nBasic timeline",
+        "icon": "rocket"
+       },
+       {
+        "id": "i_b58jprh",
+        "title": "Team",
+        "text": "$8 / month\nUp to 30 people\nRecurring tasks\nAll integrations",
+        "icon": "users"
+       },
+       {
+        "id": "i_pe9603c",
+        "title": "Business",
+        "text": "$15 / month\nUnlimited people\nAdvanced reports\nPriority support",
+        "icon": "briefcase"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F1F0FC",
+       "titleColor": "#16173A"
+      }
+     },
+     {
+      "id": "s_97mkx53",
+      "kind": "faq",
+      "name": "FAQ",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Questions",
+       "title": "Before you sign up",
+       "variant": "tabs"
+      },
+      "items": [
+       {
+        "id": "i_94855fi",
+        "title": "How does the free trial work?",
+        "text": "Every paid plan starts with 14 days free. You do not need a card, and if you do nothing you simply move to the Free plan."
+       },
+       {
+        "id": "i_86gvas4",
+        "title": "Can I change plans later?",
+        "text": "Yes. Upgrade or downgrade at any time; we work out the difference to the day on your next invoice."
+       },
+       {
+        "id": "i_8rqddgh",
+        "title": "Do you offer discounts?",
+        "text": "Pay yearly and get two months free. Non-profits and schools get 50% off the Team plan."
+       },
+       {
+        "id": "i_5dlprsl",
+        "title": "Where is my data stored?",
+        "text": "In the EU, encrypted at rest and in transit, with daily backups you can export at any time."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#FFFFFF",
+       "titleColor": "#16173A"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "doc": {
+    "site": {
+     "brand": "#5B3FD9",
+     "fontPair": "modern",
+     "corners": "round",
+     "headingFont": "Sora",
+     "headingWeight": 600,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_jt79xry",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Contact",
+       "title": "Talk to the Taskline team.",
+       "body": "Ask about plans, book a 20-minute demo or get help moving your projects over. We reply within one working day.",
+       "primary": "Send message",
+       "nameLabel": "Your name",
+       "emailLabel": "Work email",
+       "messageLabel": "How can we help?",
+       "note": "We only use your details to answer your message.",
+       "variant": "card-center"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#F1F0FC",
+       "titleColor": "#16173A"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

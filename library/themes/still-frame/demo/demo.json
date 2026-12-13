@@ -1,0 +1,90 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Still Frame",
+  "blogdescription": "Weddings, portraits and travel photography"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/still-frame-hero.jpg",
+   "alt": "A lake under hills at golden hour, two trees in silhouette"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/still-frame-about.jpg",
+   "alt": "The photographer in profile, holding a camera in a sunlit studio"
+  },
+  {
+   "id": "wedding",
+   "file": "demo/images/still-frame-wedding.jpg",
+   "alt": "A couple under a flowered arch in a field at sunset"
+  },
+  {
+   "id": "coast",
+   "file": "demo/images/still-frame-coast.jpg",
+   "alt": "A lighthouse on a sea cliff above a quiet bay"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Nora Hale · Photographer</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Quiet pictures of the days that matter.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Weddings, portraits and travel stories, photographed in natural light and with very little fuss.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A lake under hills at golden hour, two trees in silhouette\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Recent work.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Inês &amp; Tomás</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Wedding · Alentejo</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">The northern coast</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Travel story · Galicia</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Lake at dusk</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Landscape · Serra da Estrela</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "portfolio",
+   "title": "Portfolio",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Portfolio</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Portfolio</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Weddings, portraits and travel stories from the last few seasons, photographed in natural light.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"The photographer in profile, holding a camera in a sunlit studio\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Days, faces and places.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Inês &amp; Tomás</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Wedding · Alentejo</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">The northern coast</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Travel story · Galicia</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Studio portraits</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Portraits · Lisbon</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Lake at dusk</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Landscape · Serra da Estrela</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "about",
+   "title": "About",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">About</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">About</h1><!-- /wp:heading --><!-- wp:paragraph --><p>I am Nora Hale, a photographer based in Lisbon. I photograph weddings, portraits and the places in between.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "contact",
+   "title": "Contact",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Contact</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Contact</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Write with your date, place and a few words about what you have in mind. I answer every message within two days.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Still Frame menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Portfolio",
+     "page": "portfolio"
+    },
+    {
+     "title": "About",
+     "page": "about"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  },
+  {
+   "name": "Still Frame footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Portfolio",
+     "page": "portfolio"
+    },
+    {
+     "title": "About",
+     "page": "about"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  }
+ ]
+}

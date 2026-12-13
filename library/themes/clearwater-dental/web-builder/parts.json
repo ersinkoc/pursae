@@ -1,0 +1,1595 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_m9nbw74",
+      "kind": "banner",
+      "name": "Announcement bar",
+      "hidden": false,
+      "content": {
+       "text": "Tooth pain or a broken tooth? Same-day emergency appointments, Monday to Saturday.",
+       "link": "Call +1 555 0127",
+       "variant": "icon-left",
+       "linkHref": "tel:+15550127"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 0,
+       "titleSize": 16,
+       "hideOn": [],
+       "bg": "#E7F4F1",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_v2albxa",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "C",
+       "brand": "Clearwater Dental",
+       "primary": "Book a visit",
+       "primaryHref": "/book/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_hazhm4v",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_hu5k0nz",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "C",
+       "brand": "Clearwater Dental",
+       "note": "© Clearwater Dental · 8 Willow Street · Mon–Fri 8 am to 7 pm, Sat 9 am to 2 pm",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#0F3B3A"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_e63gxju",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Family dentistry on Willow Street",
+       "title": "Calm, gentle care",
+       "accent": "for every smile in the family.",
+       "body": "Check-ups, cleaning, children’s dentistry, whitening and implants in one friendly clinic, with time to explain every step before we start.",
+       "primary": "Book a visit",
+       "secondary": "Our treatments",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "split-right",
+       "primaryHref": "/book/",
+       "secondaryHref": "/treatments/"
+      },
+      "items": [
+       {
+        "id": "i_xqhk3u1",
+        "title": "New patients welcome",
+        "text": ""
+       },
+       {
+        "id": "i_09jbgm3",
+        "title": "Kids from age one",
+        "text": ""
+       },
+       {
+        "id": "i_xehwjwo",
+        "title": "Same-day emergencies",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#E7F4F1",
+       "titleColor": "#0E3433"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_aoh49ui",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Treatments",
+       "title": "Everything your teeth need, under one roof.",
+       "body": "From a child’s first check-up to a new implant, we plan each treatment with you and tell you the price before we begin.",
+       "variant": "gradient-border"
+      },
+      "items": [
+       {
+        "id": "i_oum7xen",
+        "title": "Check-ups and cleaning",
+        "text": "A thorough exam, gentle scaling and polishing, and advice you can actually use at home.",
+        "icon": "stethoscope"
+       },
+       {
+        "id": "i_4u59ntn",
+        "title": "Children’s dentistry",
+        "text": "Short, playful visits that help little ones feel at home in the chair.",
+        "icon": "smile"
+       },
+       {
+        "id": "i_8w7tuu0",
+        "title": "Teeth whitening",
+        "text": "In-clinic or take-home whitening, matched to your enamel and sensitivity.",
+        "icon": "sparkles"
+       },
+       {
+        "id": "i_oy4r0aj",
+        "title": "Dental implants",
+        "text": "A natural-looking, lasting replacement for a missing tooth, planned with 3D scans.",
+        "icon": "shield"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_iuximmg",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "About the clinic",
+       "title": "A dental visit that does not feel like one.",
+       "body": "Dr. Hana Lee opened Clearwater in 2012 with one chair and a simple idea: nobody should dread the dentist. Today our team of six still takes the time to listen, numbs gently and never rushes a nervous patient.",
+       "primary": "Your first visit",
+       "image": "{{media:about}}",
+       "imageSide": "left",
+       "primaryHref": "/first-visit/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#E7F4F1",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_zcde8sg",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "My son used to cry at the very word dentist. After two visits here he asks when he can go back to see the fish tank and Dr. Lee.",
+       "author": "Maria T.",
+       "role": "Patient’s mum, since 2021",
+       "variant": "stars-card"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_f6p6x71",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Due for a check-up?",
+       "body": "Most visits take thirty minutes. Book online in a minute, or call us and we will find a time that suits you.",
+       "primary": "Book a visit",
+       "secondary": "Call the clinic",
+       "primaryHref": "/book/",
+       "secondaryHref": "tel:+15550127"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#0B7A75"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_58am5fv",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_s8pb95x",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_wq7q6q8",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_cxdm3xu",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_jumvtg4",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_623up41",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_x3exl1y",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_8m6wihq",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_gf63lxo",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_83ldfo7",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_o5nfq0b",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_hlbclge",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_8gp5nk6",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_p3qrrl3",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_mx2ptl2",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_pok3pjd",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_97jys14",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_siy13iw",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_zsv9du0",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_0hrwtka",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_lqj7w64",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_45oayrs",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_l22c9rx",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_pt0ih8n",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_y4jlqiw",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_cbyix41",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_yk2vrqd",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_ea6u9k7",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_3tc7cpl",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_gvb6z3p",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_lwf2dmn",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_f0h71mz",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_58ge5tw",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_ndcdd52",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_sifn5fy",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_rxbh167",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_2znjb6e",
+      "kind": "text",
+      "name": "Text block",
+      "hidden": false,
+      "content": {
+       "title": "This page has gone missing",
+       "body": "Like a lost filling, it is not where it should be. Let us get you back on track."
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 44,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_z91vb9q",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Looking for an appointment?",
+       "body": "Our treatments and the booking form are one click away.",
+       "primary": "Book a visit",
+       "secondary": "Back to the home page",
+       "primaryHref": "/book/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#0B7A75"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "treatments",
+   "slug": "treatments",
+   "title": "Treatments",
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_49pktqf",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Treatments",
+       "title": "Clear options,",
+       "accent": "clear prices.",
+       "body": "Every treatment starts with a conversation. You see your X-rays, hear the choices and get a written estimate to take home.",
+       "primary": "Book a consultation",
+       "secondary": "What to expect",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "stat1": "14",
+       "stat1Label": "years in the neighbourhood",
+       "stat2": "6,500+",
+       "stat2Label": "patients in our care",
+       "stat3": "4.9 / 5",
+       "stat3Label": "from 620 patient reviews",
+       "variant": "stats",
+       "primaryHref": "/book/",
+       "secondaryHref": "/first-visit/"
+      },
+      "items": [
+       {
+        "id": "i_aj5vzxu",
+        "title": "Written estimates",
+        "text": ""
+       },
+       {
+        "id": "i_ow9oo0l",
+        "title": "Most insurers accepted",
+        "text": ""
+       },
+       {
+        "id": "i_op4eiar",
+        "title": "Payment plans",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#E7F4F1",
+       "titleColor": "#0E3433"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_9m5yf07",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Prices from",
+       "title": "What we do and what it costs.",
+       "body": "Prices are a guide for adults without insurance; we confirm the exact figure after your exam."
+      },
+      "items": [
+       {
+        "id": "i_o8xps6t",
+        "title": "Check-up and cleaning · $95",
+        "text": "Exam, scale and polish, and two bite-wing X-rays when needed.",
+        "icon": "stethoscope"
+       },
+       {
+        "id": "i_q98igxu",
+        "title": "Children’s check-up · $45",
+        "text": "A gentle look, a fluoride varnish and a sticker for the brave.",
+        "icon": "smile"
+       },
+       {
+        "id": "i_ljbkt02",
+        "title": "White fillings · from $120",
+        "text": "Tooth-coloured composite that blends in with your smile.",
+        "icon": "droplet"
+       },
+       {
+        "id": "i_ig7s8mc",
+        "title": "Whitening · from $290",
+        "text": "Custom trays for home use, or a one-hour session in the clinic.",
+        "icon": "sparkles"
+       },
+       {
+        "id": "i_xyh5q14",
+        "title": "Implants · from $2,400",
+        "text": "Implant, abutment and crown, with a 3D scan and a follow-up plan.",
+        "icon": "shield"
+       },
+       {
+        "id": "i_k8bb7zw",
+        "title": "Emergency visit · $80",
+        "text": "Same-day relief for pain, swelling, a lost filling or a broken tooth.",
+        "icon": "clock"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_iygj7oq",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Not sure which treatment you need?",
+       "body": "Book a check-up and we will look together, with no obligation to start anything.",
+       "primary": "Book a check-up",
+       "secondary": "Call us",
+       "primaryHref": "/book/",
+       "secondaryHref": "tel:+15550127"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#0F3B3A"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "first-visit",
+   "slug": "first-visit",
+   "title": "Your first visit",
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_0ue48iy",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "What to expect",
+       "title": "Your first visit, step by step.",
+       "variant": "timeline-h"
+      },
+      "items": [
+       {
+        "id": "i_j4o9d99",
+        "title": "A short chat",
+        "text": "We ask about your health, your worries and what you would like to change."
+       },
+       {
+        "id": "i_e3m56o3",
+        "title": "A gentle exam",
+        "text": "A careful look at teeth and gums, with low-dose digital X-rays if needed."
+       },
+       {
+        "id": "i_mp71ctq",
+        "title": "Your plan",
+        "text": "We show you what we found and agree on the next steps and their cost."
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": []
+      },
+      "grid": {
+       "gapX": 40,
+       "gapY": 48
+      }
+     },
+     {
+      "id": "s_15rjzkd",
+      "kind": "faq",
+      "name": "FAQ",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Questions",
+       "title": "Good to know before you come.",
+       "ctaTitle": "Still unsure?",
+       "ctaText": "Call our front desk; Anna and Tom are happy to talk you through it.",
+       "primary": "Call +1 555 0127",
+       "variant": "sidebar-cta",
+       "primaryHref": "tel:+15550127"
+      },
+      "items": [
+       {
+        "id": "i_272zqpn",
+        "title": "I am nervous about the dentist. Can you help?",
+        "text": "Yes. Tell us when you book. We go slowly, agree on a stop signal and can offer longer appointments."
+       },
+       {
+        "id": "i_caix0x0",
+        "title": "At what age should my child first come?",
+        "text": "Around their first birthday, or when the first teeth appear. Early visits are short and fun."
+       },
+       {
+        "id": "i_uub8isq",
+        "title": "Do you accept my insurance?",
+        "text": "We work with most major dental insurers and file the claim for you. Bring your card to the first visit."
+       },
+       {
+        "id": "i_pjwxxi1",
+        "title": "What if I need to cancel?",
+        "text": "Let us know 24 hours ahead by phone or email and there is no charge."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#E7F4F1",
+       "titleColor": "#0E3433"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "book",
+   "slug": "book",
+   "title": "Book a visit",
+   "doc": {
+    "site": {
+     "brand": "#0B7A75",
+     "fontPair": "plain",
+     "corners": "round",
+     "headingFont": "Lexend",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_mbc80ur",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Appointments",
+       "title": "Book your visit.",
+       "body": "Pick a day and a time that suit you. We confirm by email within a few working hours.",
+       "primary": "Request appointment",
+       "nameLabel": "Your name",
+       "emailLabel": "Email",
+       "dateLabel": "Preferred date",
+       "timeLabel": "Preferred time",
+       "hours": "Mon–Fri 8 am to 7 pm · Sat 9 am to 2 pm",
+       "phone": "+1 555 0127",
+       "variant": "booking"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#E7F4F1",
+       "titleColor": "#0E3433"
+      }
+     },
+     {
+      "id": "s_kog5qz8",
+      "kind": "faq",
+      "name": "FAQ",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Booking",
+       "title": "Before you book",
+       "variant": "centered"
+      },
+      "items": [
+       {
+        "id": "i_cn265vs",
+        "title": "Can I book for the whole family at once?",
+        "text": "Yes. Add a note with names and ages and we will line up back-to-back appointments."
+       },
+       {
+        "id": "i_a6vi589",
+        "title": "Do you have parking?",
+        "text": "Free parking for patients behind the clinic, with step-free access to every room."
+       },
+       {
+        "id": "i_xb20alm",
+        "title": "What about emergencies?",
+        "text": "Call us from 8 am. We keep slots free every day for pain, swelling and broken teeth."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#FCFEFE",
+       "titleColor": "#0E3433"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

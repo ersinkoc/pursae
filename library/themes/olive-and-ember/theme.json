@@ -1,0 +1,91 @@
+{
+  "slug": "olive-and-ember",
+  "name": "Olive & Ember",
+  "version": "1.0.0",
+  "description": "A wood-fired Mediterranean restaurant: an announcement strip and a centred logo, a warm split hero, the menu highlights as an icon list, the kitchen story in an arch frame, a guest review and a table booking form. Cormorant and Work Sans, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/olive-and-ember",
+  "tags": [
+    "Restaurant",
+    "Food",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "restaurant",
+  "style": "Mediterranean restaurant, olive green and ember orange",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "olive-and-ember-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/cormorant.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#2F3B22"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#C4532D"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#3E4436"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#FBF7F0"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#F1EADB"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#26301D"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

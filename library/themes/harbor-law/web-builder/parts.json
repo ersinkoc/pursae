@@ -1,0 +1,1561 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_hkas4pr",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "H",
+       "brand": "Harbor & Vale Law",
+       "primary": "Book a free call",
+       "phone": "+1 555 0162",
+       "email": "hello@harbor-law.test",
+       "social": "linkedin, facebook",
+       "variant": "double-row",
+       "primaryHref": "/contact/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      }
+     },
+     {
+      "id": "s_ix6qm1i",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_kop0cbo",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "H",
+       "brand": "Harbor & Vale Law",
+       "note": "© Harbor & Vale Law · 8 Wharf Street, Suite 3 · Weekdays 9 am to 6 pm · This site is general information, not legal advice.",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#14223A"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_byd78nd",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "A small firm by the harbour",
+       "title": "Clear legal advice,",
+       "accent": "in plain language.",
+       "body": "We help families, tenants, landlords and employees with the legal moments that matter. The first call is free, and you always know what the next step will cost.",
+       "primary": "Book a free first call",
+       "secondary": "Our practice areas",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "issue": "Family · Property · Employment · Wills",
+       "variant": "editorial",
+       "primaryHref": "/contact/",
+       "secondaryHref": "/practice-areas/"
+      },
+      "items": [
+       {
+        "id": "i_gvjodo7",
+        "title": "Free 20-minute first call",
+        "text": ""
+       },
+       {
+        "id": "i_boo733q",
+        "title": "Fixed fees where possible",
+        "text": ""
+       },
+       {
+        "id": "i_nd81av1",
+        "title": "Replies within one working day",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#EFEAE0",
+       "titleColor": "#15233D"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_rzzt5pt",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "What we do",
+       "title": "Four areas, done carefully.",
+       "body": "We keep the firm small on purpose, so the partner you meet is the one who handles your case.",
+       "primary": "See all practice areas",
+       "variant": "checklist",
+       "primaryHref": "/practice-areas/"
+      },
+      "items": [
+       {
+        "id": "i_xmct4cp",
+        "title": "Family law",
+        "text": "Separation, divorce, child arrangements and agreements made before or during a marriage.",
+        "icon": "heart"
+       },
+       {
+        "id": "i_3eyi7vz",
+        "title": "Property and leases",
+        "text": "Buying and selling homes, residential and shop leases, deposit and repair disputes.",
+        "icon": "home"
+       },
+       {
+        "id": "i_e7lkcxf",
+        "title": "Employment",
+        "text": "Contracts, dismissals, settlement agreements and workplace grievances, for staff and small employers.",
+        "icon": "briefcase"
+       },
+       {
+        "id": "i_jh3xa07",
+        "title": "Wills and estates",
+        "text": "Wills, powers of attorney and guiding families through probate after a loss.",
+        "icon": "file"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "grid": {
+       "gapY": 0
+      }
+     },
+     {
+      "id": "s_0skisbb",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "How a case goes",
+       "title": "No surprises, from the first call on.",
+       "body": "Most matters follow the same calm path. We write down every step and its cost before we take it.",
+       "primary": "Start with a free call",
+       "variant": "split",
+       "primaryHref": "/contact/"
+      },
+      "items": [
+       {
+        "id": "i_n36q14j",
+        "title": "A free first call",
+        "text": "Twenty minutes to hear your situation and tell you honestly whether we can help."
+       },
+       {
+        "id": "i_4i86ue1",
+        "title": "A written plan and quote",
+        "text": "Your options in plain words, with a fixed fee or a clear estimate for each stage."
+       },
+       {
+        "id": "i_ntanqy1",
+        "title": "We act for you",
+        "text": "Letters, negotiation and court work if needed, with an update from us every two weeks."
+       },
+       {
+        "id": "i_g9dsvf1",
+        "title": "Closing the file",
+        "text": "A short summary of what was agreed and what, if anything, you still need to do."
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#14223A"
+      },
+      "grid": {
+       "gapY": 14
+      }
+     },
+     {
+      "id": "s_qbmm7kc",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "Mara explained my lease dispute in ten minutes better than I had understood it in three months. The deposit came back in full, and I always knew what I was paying for.",
+       "author": "Daniel R.",
+       "role": "Tenant, property dispute",
+       "image": "{{media:about}}",
+       "variant": "split-photo"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_em8164a",
+      "kind": "faq",
+      "name": "FAQ",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Questions",
+       "title": "Before you call us.",
+       "variant": "numbered"
+      },
+      "items": [
+       {
+        "id": "i_729usog",
+        "title": "Is the first call really free?",
+        "text": "Yes. Twenty minutes by phone or video, with no obligation and no bill afterwards."
+       },
+       {
+        "id": "i_84vv4l8",
+        "title": "How do you charge?",
+        "text": "Wills, leases and settlement agreements have fixed fees. For disputes we give a written estimate per stage."
+       },
+       {
+        "id": "i_tjgy8lm",
+        "title": "Is what I tell you confidential?",
+        "text": "Always, from the first call, whether or not you go on to instruct us."
+       },
+       {
+        "id": "i_r0b12us",
+        "title": "Can you help if the other side already has a lawyer?",
+        "text": "Yes. Most of our family and employment work starts exactly that way."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#EFEAE0",
+       "titleColor": "#15233D"
+      }
+     },
+     {
+      "id": "s_e6l2ueg",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Talk it through with a partner, free.",
+       "body": "Book a twenty-minute call this week. Bring your questions; we bring plain answers.",
+       "primary": "Book a free call",
+       "secondary": "Call +1 555 0162",
+       "variant": "split",
+       "primaryHref": "/contact/",
+       "secondaryHref": "tel:+15550162"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#8A6A2A"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_oyk4u5i",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_mw2d302",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_hwz5uwd",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_vzvk4ht",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_lpeys1y",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_rub1gdi",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_ws7csby",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_j3q5jp2",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_t39myib",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_i46zsfw",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_m7u3yj2",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_5h1g0cz",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_6396ypm",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_7iwv2as",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_bbg24hb",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_rz75qpe",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_qbmq84v",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_85zd0jk",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_8nv3fz8",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_r12tyxx",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_7n39p82",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_ev00afs",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_0o96sfr",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_1zu0ph4",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_r7bz5dp",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_267dfvx",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_a37lla8",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_4blurtr",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_dqfqs0z",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_fj24099",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_d2bg28n",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_ulkpxrb",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_amug0jf",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_tezppsv",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_mb8xgni",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_3gh31n5",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_qxpudet",
+      "kind": "text",
+      "name": "Text block",
+      "hidden": false,
+      "content": {
+       "title": "This page is not on file",
+       "body": "The page you were looking for has moved or never existed."
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 44,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      }
+     },
+     {
+      "id": "s_pzzgw0f",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Need advice instead?",
+       "body": "Our practice areas and the free first call are one click away.",
+       "primary": "Book a free call",
+       "secondary": "Back to the home page",
+       "primaryHref": "/contact/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#8A6A2A"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "practice-areas",
+   "slug": "practice-areas",
+   "title": "Practice areas",
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_x9wg86r",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Practice areas",
+       "title": "Where we can help.",
+       "body": "Fixed fees are shown where the work allows it. Everything else gets a written estimate before we start.",
+       "variant": "icon-list"
+      },
+      "items": [
+       {
+        "id": "i_7ml47dl",
+        "title": "Separation and divorce",
+        "text": "Financial settlements and child arrangements, by agreement wherever we can.",
+        "icon": "heart"
+       },
+       {
+        "id": "i_6m8hkxt",
+        "title": "Home purchases and sales · from $1,200",
+        "text": "Contracts, searches and completion, handled by one person start to finish.",
+        "icon": "home"
+       },
+       {
+        "id": "i_pcriqny",
+        "title": "Leases and tenancy disputes",
+        "text": "Drafting and reviewing leases, deposits, repairs and notices for tenants and landlords.",
+        "icon": "key"
+       },
+       {
+        "id": "i_7zqvc33",
+        "title": "Dismissal and grievances",
+        "text": "Advice on unfair dismissal, discrimination and workplace complaints.",
+        "icon": "briefcase"
+       },
+       {
+        "id": "i_3ya71q4",
+        "title": "Settlement agreements · from $450",
+        "text": "A clear review of your agreement, often paid for by your employer.",
+        "icon": "handshake"
+       },
+       {
+        "id": "i_p3b5ky0",
+        "title": "Wills and probate · wills from $350",
+        "text": "Simple and complex wills, powers of attorney and estate administration.",
+        "icon": "file"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#EFEAE0",
+       "titleColor": "#15233D"
+      },
+      "grid": {
+       "gapX": 56,
+       "gapY": 0
+      }
+     },
+     {
+      "id": "s_xwv7ssc",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Not sure which area fits?",
+       "body": "Describe your situation in a few lines and we will tell you.",
+       "primary": "Write to us",
+       "secondary": "How a case goes",
+       "variant": "split",
+       "primaryHref": "/contact/",
+       "secondaryHref": "/about/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#14223A"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "about",
+   "slug": "about",
+   "title": "About the firm",
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_x6omkbx",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "The firm",
+       "title": "Two partners, one small team.",
+       "body": "Founded in 2011 above a chandlery on Wharf Street, we still answer our own phones."
+      },
+      "items": [
+       {
+        "id": "i_3xy2d64",
+        "title": "Mara Harbor, partner",
+        "text": "Property and leases, employment. Twenty years of practice and a habit of reading the small print aloud.",
+        "icon": "scale"
+       },
+       {
+        "id": "i_ww9cz58",
+        "title": "Thomas Vale, partner",
+        "text": "Family law, wills and estates. Trained mediator, known for keeping difficult talks calm.",
+        "icon": "users"
+       },
+       {
+        "id": "i_ex9dlui",
+        "title": "Our paralegal team",
+        "text": "Three paralegals who prepare your documents and keep you updated every two weeks.",
+        "icon": "file"
+       },
+       {
+        "id": "i_srs5qwm",
+        "title": "How we work",
+        "text": "Plain language, written quotes and one named person for every file.",
+        "icon": "handshake"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FAF8F3",
+       "titleColor": "#15233D"
+      }
+     },
+     {
+      "id": "s_5e7rjkk",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Our promises",
+       "title": "What you can expect from us.",
+       "body": "These are written into our client care letter.",
+       "primary": "Book a free call",
+       "variant": "split",
+       "primaryHref": "/contact/"
+      },
+      "items": [
+       {
+        "id": "i_8cc0449",
+        "title": "Answers within one working day",
+        "text": "Every call and email, even when the answer is “we are still waiting”."
+       },
+       {
+        "id": "i_66nnhas",
+        "title": "Costs in writing",
+        "text": "No new piece of work starts before you have agreed its price."
+       },
+       {
+        "id": "i_onzxrh7",
+        "title": "Your own lawyer",
+        "text": "The partner you meet first stays on your case to the end."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#EFEAE0",
+       "titleColor": "#15233D"
+      },
+      "grid": {
+       "gapY": 14
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "doc": {
+    "site": {
+     "brand": "#8A6A2A",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Playfair Display",
+     "headingWeight": 600,
+     "bodyFont": "Libre Franklin",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_9dtxytp",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Contact",
+       "title": "Book your free first call.",
+       "body": "Tell us in a few lines what has happened. A partner replies within one working day to arrange a time.",
+       "primary": "Send my request",
+       "nameLabel": "Your name",
+       "emailLabel": "Email",
+       "messageLabel": "What can we help with?",
+       "address": "8 Wharf Street, Suite 3, Harbor Town",
+       "phone": "+1 555 0162",
+       "email": "hello@harbor-law.test",
+       "hours": "Weekdays 9 am to 6 pm",
+       "variant": "contact-list"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#EFEAE0",
+       "titleColor": "#15233D"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

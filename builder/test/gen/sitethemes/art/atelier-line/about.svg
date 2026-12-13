@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6E2D9"/><stop offset="1" stop-color="#D2CDC2"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7DDBF" stop-opacity=".9"/><stop offset="1" stop-color="#F7DDBF" stop-opacity="0"/></linearGradient>
+<linearGradient id="out" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E3CC"/><stop offset="1" stop-color="#DDB28A"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1200" height="1500" fill="url(#wall)"/>
+<rect x="0" y="1060" width="1200" height="440" fill="#B9B3A7"/>
+<rect x="160" y="180" width="380" height="880" fill="url(#out)"/>
+<path d="M160 180 L540 180 L540 1060 L160 1060Z M200 220 L500 220 L500 1020 L200 1020Z" fill="#2A2C30" fill-rule="evenodd"/>
+<line x1="350" y1="220" x2="350" y2="1020" stroke="#2A2C30" stroke-width="10"/>
+<path d="M200 1060 L500 1060 L1100 1400 L560 1400Z" fill="url(#beam)"/>
+<path d="M540 180 L1200 900 L1200 1200 L540 1060Z" fill="#F7DDBF" opacity=".18"/>
+<rect x="640" y="900" width="420" height="40" fill="#8A6A50"/>
+<rect x="640" y="940" width="420" height="120" fill="#A8492A"/>
+<rect x="620" y="840" width="80" height="220" fill="#A8492A"/>
+<rect x="1000" y="840" width="80" height="220" fill="#93401F"/>
+<rect x="660" y="1060" width="16" height="40" fill="#2A2C30"/><rect x="1030" y="1060" width="16" height="40" fill="#2A2C30"/>
+<line x1="1060" y1="0" x2="1060" y2="640" stroke="#2A2C30" stroke-width="4"/>
+<path d="M1000 640 L1120 640 L1090 700 L1030 700Z" fill="#2A2C30"/>
+<rect x="640" y="320" width="300" height="220" fill="#ECE8E0" stroke="#9A968E" stroke-width="4"/>
+<path d="M670 500 L740 400 L800 470 L840 430 L910 500Z" fill="#C9C4B8"/>
+<rect x="250" y="1160" width="620" height="200" fill="#CFC9BD" opacity=".7"/>
+<rect width="1200" height="1500" filter="url(#grain)"/>
+</svg>

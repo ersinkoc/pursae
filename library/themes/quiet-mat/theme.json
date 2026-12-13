@@ -1,0 +1,91 @@
+{
+  "slug": "quiet-mat",
+  "name": "Quiet Mat",
+  "version": "1.0.0",
+  "description": "A calm yoga and pilates studio: a floating announcement capsule, a split hero with a framed photo, the classes in three columns, the studio beside a short list, a big centred review and an intro offer card. Newsreader and Figtree, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/quiet-mat",
+  "tags": [
+    "Fitness",
+    "Health",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "fitness",
+  "style": "Yoga and pilates studio, warm sand, soft sage and clay",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "quiet-mat-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/newsreader.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#3A3323"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#A9553A"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#4A4535"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#F8F2E7"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#E4E8D7"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#3A3527"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

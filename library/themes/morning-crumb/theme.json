@@ -1,0 +1,92 @@
+{
+  "slug": "morning-crumb",
+  "name": "Morning Crumb",
+  "version": "1.0.0",
+  "description": "A neighbourhood bakery and café: a centred bistro header with opening hours, a split hero with a portrait illustration, the daily bakes next to the counter, the bakers’ story on a card over a wide picture, a starred review and a cake order form. Fraunces and Figtree, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/morning-crumb",
+  "tags": [
+    "Food",
+    "Bakery",
+    "Cafe",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "food",
+  "style": "Neighbourhood bakery and café, butter cream, rose and cocoa",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "morning-crumb-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/fraunces.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#3A2620"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#B5523F"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#4A3A33"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#FFFBF2"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#F7EBD3"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#3A2620"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

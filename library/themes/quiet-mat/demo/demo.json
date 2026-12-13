@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Quiet Mat",
+  "blogdescription": "Yoga and pilates for every body"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/quiet-mat-hero.jpg",
+   "alt": "A woman holding a calm seated twist on a mat in a sunlit studio"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/quiet-mat-about.jpg",
+   "alt": "A reformer pilates machine beside a tall window and a potted plant"
+  },
+  {
+   "id": "studio",
+   "file": "demo/images/quiet-mat-studio.jpg",
+   "alt": "The studio room with rolled mats, blocks and bolsters along a wooden floor"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Yoga and pilates studio</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Breathe out, come back to the mat.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Small classes for every body: gentle flows for beginners, strong vinyasa, reformer pilates and prenatal yoga, taught by teachers who know your name.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A woman holding a calm seated twist on a mat in a sunlit studio\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Find the practice that fits today.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Yoga for beginners</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Slow, clear and friendly. Learn the basic shapes and how to breathe through them.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Vinyasa flow</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A steady, moving practice linked to the breath. Expect to warm up.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Reformer pilates</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Small groups on the reformer for core strength, posture and long muscles.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "classes",
+   "title": "Classes",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Classes</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Classes</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Quiet Mat teaches yoga for beginners, vinyasa flow, reformer pilates and prenatal yoga in small groups. Every class can be adapted to how you feel that day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"A reformer pilates machine beside a tall window and a potted plant\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Four ways to practise with us.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Yoga for beginners</h3><!-- /wp:heading --><!-- wp:paragraph --><p>The basics, taught slowly. Perfect if you have never been to a class.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Vinyasa flow</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Breath-led sequences that build heat, balance and focus.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Reformer pilates · 50 min</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Up to six people on the machines for strength and control.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Prenatal yoga</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Gentle movement and breathing for every trimester.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "timetable",
+   "title": "Timetable",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Weekly timetable</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Timetable</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Classes run every day from 7 am. Book online up to two weeks ahead; spaces open at noon each day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">A week at Quiet Mat.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Monday &amp; Wednesday</h3><!-- /wp:heading --><!-- wp:paragraph --><p>7:00 Vinyasa flow · 12:15 Reformer pilates · 18:30 Yoga for beginners</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Tuesday &amp; Thursday</h3><!-- /wp:heading --><!-- wp:paragraph --><p>7:00 Reformer pilates · 17:30 Reformer pilates · 19:00 Vinyasa flow</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Friday</h3><!-- /wp:heading --><!-- wp:paragraph --><p>7:00 Vinyasa flow · 12:15 Yoga for beginners · 18:00 Candlelit slow flow</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Saturday</h3><!-- /wp:heading --><!-- wp:paragraph --><p>9:00 Vinyasa flow · 10:30 Prenatal yoga · 12:00 Reformer pilates</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Sunday</h3><!-- /wp:heading --><!-- wp:paragraph --><p>9:30 Yoga for beginners · 11:00 Slow flow and rest</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "book",
+   "title": "Book",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Book a class</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Book</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Book a single class or start the intro offer: two weeks of unlimited classes for $39. Cancel up to 12 hours before class at no cost.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Quiet Mat menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Classes",
+     "page": "classes"
+    },
+    {
+     "title": "Timetable",
+     "page": "timetable"
+    },
+    {
+     "title": "Book",
+     "page": "book"
+    }
+   ]
+  },
+  {
+   "name": "Quiet Mat footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Classes",
+     "page": "classes"
+    },
+    {
+     "title": "Timetable",
+     "page": "timetable"
+    },
+    {
+     "title": "Book",
+     "page": "book"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "clearwater-dental",
+  "name": "Clearwater Dental",
+  "version": "1.0.0",
+  "description": "A calm family dental clinic: an emergency line strip, a split hero with a portrait illustration, treatments in gradient-framed cards, the clinic story, a starred patient review, a first-visit timeline with questions and an appointment form. Lexend and Figtree, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/clearwater-dental",
+  "tags": [
+    "Health",
+    "Business",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "health",
+  "style": "Family dental clinic, clean white and mint with deep teal",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "clearwater-dental-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/lexend.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#0E3433"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#0B7A75"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#2A4442"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#FCFEFE"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#E7F4F1"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#0F3B3A"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

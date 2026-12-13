@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9C4C6"/><stop offset="1" stop-color="#EFE4D2"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7F9799"/><stop offset="1" stop-color="#3F5A60"/></linearGradient>
+    <linearGradient id="cliff" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B8835E"/><stop offset="1" stop-color="#6E4632"/></linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+  <circle cx="340" cy="360" r="70" fill="#F8EEDC" opacity=".9"/>
+  <g fill="#FFFFFF" opacity=".55"><ellipse cx="760" cy="260" rx="170" ry="28"/><ellipse cx="860" cy="300" rx="120" ry="20"/><ellipse cx="220" cy="520" rx="110" ry="16"/></g>
+  <path d="M0 700 H1200 V1500 H0Z" fill="url(#sea)"/>
+  <path d="M0 700 L120 690 L260 705 V720 H0Z" fill="#8E9C9A"/>
+  <g stroke="#DCE4E0" stroke-width="5" stroke-linecap="round" opacity=".55" fill="none">
+    <path d="M80 800 h140 M300 860 h90 M120 960 h200 M420 1010 h110 M60 1100 h160 M260 1180 h220"/>
+  </g>
+  <path d="M1200 480 L1080 470 L980 520 L900 520 L820 600 L760 700 L700 820 L640 960 L560 1100 L500 1260 L470 1500 H1200Z" fill="url(#cliff)"/>
+  <path d="M1200 480 L1080 470 L980 520 L900 520 L860 560 L960 580 L1080 540 L1200 560Z" fill="#7C8A5A"/>
+  <path d="M820 600 L760 700 L700 820 L640 960 L700 980 L780 820 L860 680Z" fill="#5A3A2B" opacity=".5"/>
+  <g>
+    <rect x="1010" y="380" width="46" height="120" fill="#F4EEE4"/>
+    <rect x="1010" y="420" width="46" height="18" fill="#A4532E"/>
+    <rect x="1000" y="364" width="66" height="18" fill="#2E2B28"/>
+    <path d="M1012 364 L1033 330 L1054 364Z" fill="#A4532E"/>
+  </g>
+  <path d="M470 1500 L500 1260 L560 1100 C520 1180 440 1240 380 1330 C340 1400 300 1460 280 1500Z" fill="#E9EFEA" opacity=".35"/>
+  <path d="M0 1340 C180 1300 300 1360 420 1420 L440 1500 H0Z" fill="#C9B79A"/>
+  <rect width="1200" height="1500" fill="url(#vig)"/>
+  <rect width="1200" height="1500" filter="url(#grain)"/>
+</svg>

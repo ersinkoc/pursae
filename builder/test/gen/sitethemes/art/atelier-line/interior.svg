@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDD9D0"/><stop offset="1" stop-color="#ECE8E0"/></linearGradient>
+<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E6CE" stop-opacity=".85"/><stop offset="1" stop-color="#F7E6CE" stop-opacity="0"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1600" height="1000" fill="url(#w)"/>
+<rect x="0" y="0" width="1600" height="90" fill="#C9C4B8"/>
+<rect x="560" y="0" width="480" height="90" fill="#F4E1C6"/>
+<path d="M560 90 L1040 90 L1220 760 L420 760Z" fill="url(#sk)"/>
+<rect x="0" y="760" width="1600" height="240" fill="#BDB7AB"/>
+<rect x="80" y="300" width="560" height="300" fill="#8D8A83"/>
+<g fill="#7F7C75"><rect x="80" y="400" width="560" height="5"/><rect x="80" y="500" width="560" height="5"/><rect x="266" y="300" width="5" height="300"/><rect x="452" y="300" width="5" height="300"/></g>
+<rect x="80" y="560" width="620" height="200" fill="#2E3034"/>
+<rect x="60" y="540" width="660" height="24" fill="#E3DED4"/>
+<rect x="830" y="580" width="640" height="22" fill="#9A6B48"/>
+<rect x="860" y="602" width="14" height="158" fill="#2A2C30"/><rect x="1426" y="602" width="14" height="158" fill="#2A2C30"/>
+<g fill="#A8492A"><rect x="900" y="560" width="40" height="20" rx="4"/><rect x="1300" y="560" width="40" height="20" rx="4"/></g>
+<g fill="#2A2C30"><rect x="900" y="640" width="60" height="120"/><rect x="1040" y="640" width="60" height="120"/><rect x="1180" y="640" width="60" height="120"/><rect x="1320" y="640" width="60" height="120"/></g>
+<g stroke="#2A2C30" stroke-width="3"><line x1="1000" y1="90" x2="1000" y2="400"/><line x1="1300" y1="90" x2="1300" y2="400"/></g>
+<g fill="#E8B585"><circle cx="1000" cy="420" r="26"/><circle cx="1300" cy="420" r="26"/></g>
+<circle cx="1180" cy="530" r="40" fill="#6E7A6A"/><rect x="1165" y="540" width="30" height="40" fill="#D3CEC3"/>
+<rect width="1600" height="1000" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E3A4A"/><stop offset=".55" stop-color="#B8614A"/><stop offset="1" stop-color="#F0A86A"/></linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE3A3"/><stop offset=".3" stop-color="#FFC56B" stop-opacity=".7"/><stop offset="1" stop-color="#FFC56B" stop-opacity="0"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <!-- hills and cypresses -->
+  <path d="M0 640 Q300 560 620 620 T1260 600 T1600 620 V1000 H0 Z" fill="#4A5636"/>
+  <g fill="#2F3B22"><path d="M180 640 Q200 470 220 640 Z"/><path d="M240 640 Q262 500 284 640 Z"/><path d="M1380 630 Q1402 450 1424 630 Z"/></g>
+  <!-- pergola -->
+  <g fill="#3A2A1E">
+    <rect x="120" y="180" width="26" height="560"/><rect x="1454" y="180" width="26" height="560"/>
+    <rect x="80" y="170" width="1440" height="26"/><rect x="80" y="230" width="1440" height="14" opacity=".8"/>
+  </g>
+  <!-- vines -->
+  <g fill="#5E7A3A" opacity=".9">
+    <ellipse cx="300" cy="200" rx="90" ry="34"/><ellipse cx="520" cy="210" rx="110" ry="36"/><ellipse cx="800" cy="196" rx="120" ry="34"/><ellipse cx="1090" cy="212" rx="110" ry="36"/><ellipse cx="1330" cy="200" rx="100" ry="34"/>
+  </g>
+  <!-- string of lanterns -->
+  <path d="M146 250 Q480 360 800 300 Q1120 360 1454 250" fill="none" stroke="#2A1E16" stroke-width="4"/>
+  <g>
+    <circle cx="330" cy="318" r="80" fill="url(#lamp)"/><circle cx="330" cy="318" r="14" fill="#FFE3A3"/>
+    <circle cx="560" cy="338" r="80" fill="url(#lamp)"/><circle cx="560" cy="338" r="14" fill="#FFE3A3"/>
+    <circle cx="800" cy="300" r="80" fill="url(#lamp)"/><circle cx="800" cy="300" r="14" fill="#FFE3A3"/>
+    <circle cx="1040" cy="338" r="80" fill="url(#lamp)"/><circle cx="1040" cy="338" r="14" fill="#FFE3A3"/>
+    <circle cx="1270" cy="318" r="80" fill="url(#lamp)"/><circle cx="1270" cy="318" r="14" fill="#FFE3A3"/>
+  </g>
+  <!-- the long table -->
+  <path d="M260 700 L1340 700 L1460 860 L140 860 Z" fill="#F4ECDD"/>
+  <rect x="140" y="860" width="1320" height="24" fill="#DED5C2"/>
+  <g fill="#3A2A1E"><rect x="180" y="884" width="22" height="116"/><rect x="1398" y="884" width="22" height="116"/></g>
+  <!-- chairs -->
+  <g fill="#6B4327"><rect x="300" y="620" width="70" height="90" rx="10"/><rect x="520" y="620" width="70" height="90" rx="10"/><rect x="760" y="620" width="70" height="90" rx="10"/><rect x="1000" y="620" width="70" height="90" rx="10"/><rect x="1230" y="620" width="70" height="90" rx="10"/></g>
+  <!-- plates, candles, carafes -->
+  <g fill="#FFFFFF" opacity=".9"><ellipse cx="380" cy="760" rx="60" ry="16"/><ellipse cx="620" cy="770" rx="60" ry="16"/><ellipse cx="880" cy="770" rx="60" ry="16"/><ellipse cx="1140" cy="760" rx="60" ry="16"/></g>
+  <g><rect x="500" y="720" width="14" height="46" fill="#F7F2E8"/><circle cx="507" cy="712" r="10" fill="#FFC56B"/><rect x="1010" y="720" width="14" height="46" fill="#F7F2E8"/><circle cx="1017" cy="712" r="10" fill="#FFC56B"/></g>
+  <g fill="#7B1E2B" opacity=".85"><path d="M740 700 Q730 760 760 776 Q790 760 780 700 Z"/><path d="M1260 706 Q1250 766 1280 782 Q1310 766 1300 706 Z"/></g>
+  <rect width="1600" height="1000" filter="url(#grain)"/>
+</svg>

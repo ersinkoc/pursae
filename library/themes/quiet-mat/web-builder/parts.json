@@ -1,0 +1,1518 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_uy76d7j",
+      "kind": "banner",
+      "name": "Announcement bar",
+      "hidden": false,
+      "content": {
+       "text": "New here? Your first two weeks of unlimited classes are $39.",
+       "link": "Claim the intro offer",
+       "variant": "floating-pill",
+       "linkHref": "/book/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 0,
+       "titleSize": 16,
+       "hideOn": [],
+       "bg": "#3A3527"
+      }
+     },
+     {
+      "id": "s_bphg5hn",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "Q",
+       "brand": "Quiet Mat",
+       "primary": "Book a class",
+       "primaryHref": "/book/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      }
+     },
+     {
+      "id": "s_izuxgc1",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_seuv3g3",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "Q",
+       "brand": "Quiet Mat",
+       "note": "© Quiet Mat Studio · 8 Linden Row · Classes daily from 7 am",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#3A3527"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_ibnfl0l",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Yoga and pilates studio",
+       "title": "Breathe out,",
+       "accent": "come back to the mat.",
+       "body": "Small classes for every body: gentle flows for beginners, strong vinyasa, reformer pilates and prenatal yoga, taught by teachers who know your name.",
+       "primary": "Book your first class",
+       "secondary": "See the timetable",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "split-right",
+       "primaryHref": "/book/",
+       "secondaryHref": "/timetable/"
+      },
+      "items": [
+       {
+        "id": "i_ey1i499",
+        "title": "Classes of 12 or fewer",
+        "text": ""
+       },
+       {
+        "id": "i_j9em1an",
+        "title": "Mats and props provided",
+        "text": ""
+       },
+       {
+        "id": "i_z8vpjcb",
+        "title": "Beginners welcome",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#E4E8D7",
+       "titleColor": "#3A3323"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_y9wxcgp",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Our classes",
+       "title": "Find the practice that fits today.",
+       "body": "Every class can be made softer or stronger. Tell your teacher how you feel and we will meet you there.",
+       "variant": "minimal"
+      },
+      "items": [
+       {
+        "id": "i_nhp2bza",
+        "title": "Yoga for beginners",
+        "text": "Slow, clear and friendly. Learn the basic shapes and how to breathe through them.",
+        "icon": "leaf"
+       },
+       {
+        "id": "i_f62jwaj",
+        "title": "Vinyasa flow",
+        "text": "A steady, moving practice linked to the breath. Expect to warm up.",
+        "icon": "sun"
+       },
+       {
+        "id": "i_1km6gq9",
+        "title": "Reformer pilates",
+        "text": "Small groups on the reformer for core strength, posture and long muscles.",
+        "icon": "activity"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "grid": {
+       "iconSize": 64,
+       "gapX": 40,
+       "gapY": 56
+      }
+     },
+     {
+      "id": "s_u62gha4",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "The studio",
+       "title": "A quiet room in a busy street.",
+       "body": "Warm wooden floors, soft daylight and nothing to bring but yourself.",
+       "image": "{{media:studio}}",
+       "variant": "image-list"
+      },
+      "items": [
+       {
+        "id": "i_9o3m5r5",
+        "title": "Everything provided",
+        "text": "Mats, blocks, straps and bolsters are cleaned after every class.",
+        "icon": "check"
+       },
+       {
+        "id": "i_yi7zjpp",
+        "title": "Prenatal yoga",
+        "text": "A gentle Saturday class for every trimester, led by a trained doula.",
+        "icon": "heart"
+       },
+       {
+        "id": "i_ahzgfjb",
+        "title": "Showers and tea",
+        "text": "Stay a little longer with a cup of ginger tea in the lounge.",
+        "icon": "coffee"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#E4E8D7",
+       "titleColor": "#3A3323"
+      },
+      "grid": {
+       "gapX": 28,
+       "gapY": 28,
+       "iconSize": 36
+      }
+     },
+     {
+      "id": "s_7wd4e6o",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "I came for my back and stayed for the people. Two years on, Tuesday reformer is the best hour of my week.",
+       "author": "Hannah L.",
+       "role": "Member since 2024",
+       "variant": "centered-xl"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_nrwgc3b",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Two weeks of unlimited classes for $39.",
+       "body": "Try every class on the timetable, from beginners to reformer, before you choose a membership.",
+       "primary": "Start the intro offer",
+       "secondary": "See all classes",
+       "variant": "card",
+       "primaryHref": "/book/",
+       "secondaryHref": "/classes/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#E4E8D7",
+       "titleColor": "#3A3323"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_510wpuq",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_i7b9twa",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_nfjy7j2",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_iruqsg9",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_a3d4hyi",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_1sfhy9y",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_84jyx51",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_6p7xehv",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_1yyqyov",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_ot4ldgq",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_s8cljpy",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_jop6rwj",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_qp27llf",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_xf05hh9",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_gypie5r",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_qje197x",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_50spauf",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_fa1j27a",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_l87ju1i",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_ft4gy7g",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_94j6ao8",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_71oy5u2",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_6m79a8y",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_fdvoth3",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_nhhqkp6",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_jsrez01",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_0do9q2r",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_90hc7rz",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_dxcq6vg",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_kmljl8k",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_8qdbtr1",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_bn45gkf",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_ouarxjn",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_zk7vdlk",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_nu91971",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_fapvcmw",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_l9vvuyb",
+      "kind": "text",
+      "name": "Text block",
+      "hidden": false,
+      "content": {
+       "title": "This mat is empty",
+       "body": "The page you were looking for has rolled up and left. Take a breath and try again."
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 44,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      }
+     },
+     {
+      "id": "s_v6k2btv",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Back to practice?",
+       "body": "The timetable and the booking form are one click away.",
+       "primary": "See the timetable",
+       "secondary": "Back to the home page",
+       "primaryHref": "/timetable/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A9553A"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "classes",
+   "slug": "classes",
+   "title": "Classes",
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_ki1nrfa",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Classes",
+       "title": "Four ways to practise with us.",
+       "body": "All classes last 60 minutes unless noted. Drop in for $24 or join with a class pack.",
+       "image": "{{media:about}}",
+       "variant": "image-list"
+      },
+      "items": [
+       {
+        "id": "i_tl2no4b",
+        "title": "Yoga for beginners",
+        "text": "The basics, taught slowly. Perfect if you have never been to a class.",
+        "icon": "leaf"
+       },
+       {
+        "id": "i_se3ws5n",
+        "title": "Vinyasa flow",
+        "text": "Breath-led sequences that build heat, balance and focus.",
+        "icon": "sun"
+       },
+       {
+        "id": "i_prdewws",
+        "title": "Reformer pilates · 50 min",
+        "text": "Up to six people on the machines for strength and control.",
+        "icon": "activity"
+       },
+       {
+        "id": "i_v9kf076",
+        "title": "Prenatal yoga",
+        "text": "Gentle movement and breathing for every trimester.",
+        "icon": "heart"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#E4E8D7",
+       "titleColor": "#3A3323"
+      },
+      "grid": {
+       "gapX": 28,
+       "gapY": 28,
+       "iconSize": 36
+      }
+     },
+     {
+      "id": "s_or226cm",
+      "kind": "faq",
+      "name": "FAQ",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Questions",
+       "title": "Before your first class.",
+       "variant": "bordered"
+      },
+      "items": [
+       {
+        "id": "i_5cv21ho",
+        "title": "Do I need any experience?",
+        "text": "No. Start with Yoga for beginners and your teacher will show you every shape step by step."
+       },
+       {
+        "id": "i_u2djuik",
+        "title": "What should I bring?",
+        "text": "Comfortable clothes and a water bottle. We provide mats, props and towels."
+       },
+       {
+        "id": "i_pz8lg1g",
+        "title": "When should I arrive?",
+        "text": "Ten minutes before class, so we can say hello and set up your space."
+       },
+       {
+        "id": "i_yev29m9",
+        "title": "Is reformer pilates safe with an injury?",
+        "text": "Often yes. Tell us when you book and the teacher will adapt the exercises for you."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#F8F2E7",
+       "titleColor": "#3A3323"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "timetable",
+   "slug": "timetable",
+   "title": "Timetable",
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_hmm4pb4",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Weekly timetable",
+       "title": "A week at Quiet Mat.",
+       "variant": "minimal-list"
+      },
+      "items": [
+       {
+        "id": "i_rsi6waa",
+        "title": "Monday & Wednesday",
+        "text": "7:00 Vinyasa flow · 12:15 Reformer pilates · 18:30 Yoga for beginners"
+       },
+       {
+        "id": "i_uhnbpce",
+        "title": "Tuesday & Thursday",
+        "text": "7:00 Reformer pilates · 17:30 Reformer pilates · 19:00 Vinyasa flow"
+       },
+       {
+        "id": "i_fd3p4m4",
+        "title": "Friday",
+        "text": "7:00 Vinyasa flow · 12:15 Yoga for beginners · 18:00 Candlelit slow flow"
+       },
+       {
+        "id": "i_wdrghpz",
+        "title": "Saturday",
+        "text": "9:00 Vinyasa flow · 10:30 Prenatal yoga · 12:00 Reformer pilates"
+       },
+       {
+        "id": "i_k5tul2r",
+        "title": "Sunday",
+        "text": "9:30 Yoga for beginners · 11:00 Slow flow and rest"
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": []
+      },
+      "grid": {
+       "gapY": 0
+      }
+     },
+     {
+      "id": "s_0p9sx3d",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Found your class?",
+       "body": "Book online in a minute, or call us and we will find you a space.",
+       "primary": "Book a class",
+       "secondary": "Call the studio",
+       "primaryHref": "/book/",
+       "secondaryHref": "tel:+15550162"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A9553A"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "book",
+   "slug": "book",
+   "title": "Book",
+   "doc": {
+    "site": {
+     "brand": "#A9553A",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Newsreader",
+     "headingWeight": 500,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_fvqe469",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Book a class",
+       "title": "Save your spot on the mat.",
+       "body": "Pick a day and a time. New students get two weeks of unlimited classes for $39.",
+       "primary": "Request my spot",
+       "nameLabel": "Your name",
+       "emailLabel": "Email",
+       "dateLabel": "Day",
+       "timeLabel": "Class time",
+       "hours": "Monday to Friday 7 am to 8 pm · weekends 9 am to 1 pm",
+       "phone": "+1 555 0162",
+       "variant": "booking"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#E4E8D7",
+       "titleColor": "#3A3323"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

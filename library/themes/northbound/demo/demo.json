@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Northbound Studio",
+  "blogdescription": "Brand identity, websites and campaigns"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/northbound-hero.jpg",
+   "alt": "Bold orange and white shapes on a dark studio wall, like a poster in progress"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/northbound-about.jpg",
+   "alt": "The studio at night: a long desk, two screens and pinned-up sketches"
+  },
+  {
+   "id": "work-harbour",
+   "file": "demo/images/northbound-work-harbour.jpg",
+   "alt": "Campaign posters for a harbour festival pasted on a city wall"
+  },
+  {
+   "id": "work-kiln",
+   "file": "demo/images/northbound-work-kiln.jpg",
+   "alt": "Coffee packaging with a bold geometric mark on a dark shelf"
+  },
+  {
+   "id": "work-field",
+   "file": "demo/images/northbound-work-field.jpg",
+   "alt": "A website for an outdoor brand on a laptop and a phone"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Independent creative studio</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">We make brands impossible to ignore.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Northbound is a team of nine designers, writers and developers. We build identities, websites and campaigns for companies that would rather be remembered than liked.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"Bold orange and white shapes on a dark studio wall, like a poster in progress\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Three things, done properly.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Brand identity</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Names, logos, type and colour systems, and the guidelines that keep them sharp after we leave.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Websites</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Fast, accessible sites designed and built in-house, with copy that sounds like you on a good day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Campaigns</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Launches, posters and social work built around one idea strong enough to carry it all.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "work",
+   "title": "Work",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Work</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Work</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Selected projects from the last few years: brand identities, websites and campaigns for clients from small roasters to national festivals.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"The studio at night: a long desk, two screens and pinned-up sketches\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Selected projects.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Harbour Lights Festival</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Campaign · Posters · Social</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Kiln Coffee Roasters</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Brand identity · Packaging</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Fieldline Outdoor</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Website · Art direction</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "services",
+   "title": "Services",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Services</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Services</h1><!-- /wp:heading --><!-- wp:paragraph --><p>We do three things: brand identity, websites and campaigns. Projects start from around 12,000 and run six to sixteen weeks.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">How we can help.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Brand identity</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Strategy workshop, naming, logo, type and colour system, and a guideline your team will actually use. From 12,000, six to ten weeks.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Websites</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Design, copy and build in one team, on a CMS you can edit yourself. From 18,000, eight to sixteen weeks.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Campaigns</h3><!-- /wp:heading --><!-- wp:paragraph --><p>One big idea carried across posters, film, social and launch events. Priced per campaign after a first call.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Ongoing design</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A fixed number of studio days each month for the work that keeps coming. From 4,500 a month.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "contact",
+   "title": "Contact",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Contact</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Contact</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Tell us about your project, your timeline and your budget. We reply within two working days.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Northbound Studio menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Work",
+     "page": "work"
+    },
+    {
+     "title": "Services",
+     "page": "services"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  },
+  {
+   "name": "Northbound Studio footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Work",
+     "page": "work"
+    },
+    {
+     "title": "Services",
+     "page": "services"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "atelier-line",
+  "name": "Atelier Line",
+  "version": "1.0.0",
+  "description": "A small architecture and interior design studio: a boxed header, an editorial hero with a house drawing, the services in a divided list, a full-bleed interior, the process in a zigzag, a client quote and a split call to action. Outfit and Inter, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/atelier-line",
+  "tags": [
+    "Architecture",
+    "Portfolio",
+    "Business",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "architecture",
+  "style": "Architecture and interiors studio, stone, charcoal and terracotta",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "atelier-line-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/outfit.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#1F2124"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#A8492A"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#34373B"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#F6F4EF"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#E7E4DD"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#24262A"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

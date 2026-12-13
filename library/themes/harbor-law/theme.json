@@ -1,0 +1,90 @@
+{
+  "slug": "harbor-law",
+  "name": "Harbor & Vale Law",
+  "version": "1.0.0",
+  "description": "A small law firm with plain-language advice: a two-row header with phone and email, an editorial hero, the practice areas as a checklist, how a case goes in steps, a client quote, numbered questions and a free first call. Playfair Display and Libre Franklin, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/harbor-law",
+  "tags": [
+    "Business",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "legal",
+  "style": "Small law firm, deep navy and brass, classic serif",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "harbor-law-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/playfair-display.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#15233D"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#8A6A2A"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#2C3445"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#FAF8F3"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#EFEAE0"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#14223A"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}
