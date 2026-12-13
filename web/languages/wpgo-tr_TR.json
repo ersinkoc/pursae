@@ -5456,6 +5456,7 @@
  "The usual design for the template type.": "Bu şablon türü için olağan tasarım.",
  "An empty template.": "Boş bir şablon.",
  "Logo, site title and the primary menu.": "Logo, site başlığı ve ana menü.",
+ "Header, the page content between, and the footer.": "Üst kısım, aradaki sayfa içeriği ve alt bilgi.",
  "Footer menu, tagline and copyright.": "Alt menü, slogan ve telif satırı.",
  "Title, meta, featured image, content and comments.": "Başlık, yazı bilgileri, öne çıkan görsel, içerik ve yorumlar.",
  "Archive title, a post grid and pagination.": "Arşiv başlığı, yazı ızgarası ve sayfalama.",
@@ -5775,5 +5776,14 @@
  "Your site has no design yet, so visitors see a short “getting ready” page. Set it up from the admin panel: it takes a few minutes.": "Sitenizin henüz bir tasarımı yok, bu yüzden ziyaretçiler kısa bir “hazırlanıyor” sayfası görüyor. Yönetim panelinden kurun: birkaç dakika sürer.",
  "Your site has no designs yet. How would you like to start?": "Sitenizde henüz tasarım yok. Nasıl başlamak istersiniz?",
  "profile": "profil",
- "Managed Pursae sites with SSL. Join the beta: the first 6 months are free.": "SSL ile yönetilen Pursae siteleri. Beta testine katılın: ilk 6 ay ücretsiz."
+ "Managed Pursae sites with SSL. Join the beta: the first 6 months are free.": "SSL ile yönetilen Pursae siteleri. Beta testine katılın: ilk 6 ay ücretsiz.",
+ "Site Layout": "Site düzeni",
+ "Site layout": "Site düzeni",
+ "Edit Layout": "Düzeni düzenle",
+ "The top and the bottom of every page in one design, the page in between.": "Her sayfanın üstü ve altı tek bir tasarımda, sayfa arada.",
+ "Your header and footer can become one <strong>site layout</strong>: the top and the bottom of every page in one design, with the page in between. The current header and footer are disabled, not deleted.": "Üst kısım ve alt bilginiz tek bir <strong>site düzeni</strong> olabilir: her sayfanın üstü ve altı tek tasarımda, sayfa arada. Mevcut üst kısım ve alt bilgi silinmez, devre dışı bırakılır.",
+ "Make a site layout": "Site düzeni yap",
+ "The site layout could not be made. It needs one published header and one published footer shown on the entire site, and no published site layout yet.": "Site düzeni yapılamadı. Tüm sitede gösterilen yayında bir üst kısım ve bir alt bilgi gerekir; yayında bir site düzeni de olmamalı.",
+ "The site layout could not be made: the header or the footer has translations. Translate a site layout instead.": "Site düzeni yapılamadı: üst kısmın ya da alt bilginin çevirileri var. Bunun yerine bir site düzenini çevirin.",
+ "The site layout could not be made: some of the header or footer code may only be published by an administrator. Nothing was changed.": "Site düzeni yapılamadı: üst kısım ya da alt bilgideki bazı kodları yalnızca bir yönetici yayınlayabilir. Hiçbir şey değişmedi."
 }

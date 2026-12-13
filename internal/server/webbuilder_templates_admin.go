@@ -51,6 +51,7 @@ var (
 // wbTBStarterLabels describe the starter designs of the Add New dialog.
 var wbTBStarterLabels = map[webbuilder.StarterID][2]string{
 	webbuilder.StarterBlank:          {"Blank", "An empty template."},
+	webbuilder.StarterLayout:         {"Site Layout", "Header, the page content between, and the footer."},
 	webbuilder.StarterHeader:         {"Header", "Logo, site title and the primary menu."},
 	webbuilder.StarterFooter:         {"Footer", "Footer menu, tagline and copyright."},
 	webbuilder.StarterSingle:         {"Single", "Title, meta, featured image, content and comments."},
@@ -156,6 +157,8 @@ func (s *Server) wbTemplatesScreen(c *gin.Context) {
 		s.wbPopupAdmin(c, action != wbPopupAdminAction)
 	case action == "export-parts":
 		s.wbThemePartsExportAdmin(c)
+	case action == "make-layout":
+		s.wbMakeLayoutAdmin(c)
 	case action == "export" && c.Query("post") != "":
 		s.wbTemplateExportAdmin(c)
 	case action != "" && action != "-1" && c.Query("post") != "":
@@ -218,6 +221,7 @@ var wbTBPurposes = []struct {
 }{
 	{webbuilder.TemplateHeader, "Top of the site", "The menu and logo shown on every page.", "dashicons-table-row-before"},
 	{webbuilder.TemplateFooter, "Bottom of the site", "Contact details, links and copyright at the end of every page.", "dashicons-table-row-after"},
+	{webbuilder.TemplateLayout, "Site layout", "The top and the bottom of every page in one design, the page in between.", "dashicons-layout"},
 	{webbuilder.TemplateSinglePost, "Blog posts", "How each blog post looks.", "dashicons-admin-post"},
 	{webbuilder.TemplateSinglePage, "Pages", "How your pages look, such as About or Contact.", "dashicons-admin-page"},
 	{webbuilder.TemplateArchive, "Blog list", "The list of posts: the blog, categories and tags.", "dashicons-list-view"},
@@ -252,6 +256,7 @@ type wbTemplatesData struct {
 	ThemeName   string // the active theme's name
 	ActivateURL string // "" when the user may not switch themes
 	PartsURL    string // "Export Theme Parts": the published templates as a library parts.json
+	LayoutURL   string // "Make a site layout" (webbuilder_layout_convert.go), "" when there is no pair to convert
 }
 
 // wbTemplatesList renders the list table.
@@ -327,6 +332,11 @@ func (s *Server) wbTemplatesList(c *gin.Context) {
 	}
 	s.wbTemplatesDialogs(c, &d, site)
 	d.PartsURL = base + "&action=export-parts&_wpnonce=" + s.nonce(c, "export-wb-theme-parts")
+	if !d.IsTrash {
+		if _, _, err := s.wbLayoutPair(ctx); err == nil {
+			d.LayoutURL = base + "&action=make-layout&_wpnonce=" + url.QueryEscape(s.nonce(c, wbLayoutConvertNonce))
+		}
+	}
 
 	th := s.activeTheme()
 	if th == nil || th.Slug != webbuilder.HelloPursaeTheme {
@@ -531,6 +541,16 @@ func (s *Server) wbTemplatesNotices(c *gin.Context) []notice {
 		out = append(out, notice{Type: "error", Dismissible: true, Message: "This template has no design yet. Open it in Pursae Web Builder and publish it first."})
 	case "failed":
 		out = append(out, notice{Type: "error", Dismissible: true, Message: "The action could not be completed."})
+	case "layout":
+		out = append(out, notice{Type: "error", Dismissible: true, Message: "The site layout could not be made. It needs one published header and one published footer shown on the entire site, and no published site layout yet."})
+	case "layout-translated":
+		out = append(out, notice{Type: "error", Dismissible: true, Message: "The site layout could not be made: the header or the footer has translations. Translate a site layout instead."})
+	case "layout-stripped":
+		out = append(out, notice{Type: "error", Dismissible: true, Message: "The site layout could not be made: some of the header or footer code may only be published by an administrator. Nothing was changed."})
+	}
+	if id, _ := strconv.ParseInt(c.Query("layout_made"), 10, 64); id > 0 {
+		out = append(out, notice{Type: "success", Dismissible: true, Message: template.HTML(`Site layout made. The header and the footer are now one design; the old ones are disabled and can be enabled again. <a href="` +
+			template.HTMLEscapeString(wbEditURL(id)) + `">Edit with Pursae Web Builder</a>`)})
 	}
 	if id, _ := strconv.ParseInt(c.Query("imported"), 10, 64); id > 0 {
 		out = append(out, notice{Type: "success", Dismissible: true, Message: template.HTML(`Template imported. It stays disabled until you publish it. <a href="` +

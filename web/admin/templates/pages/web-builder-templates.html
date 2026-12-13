@@ -9,6 +9,7 @@
 {{if .Search}}<span class="subtitle">Search results for: <strong>{{.Search}}</strong></span>{{end}}
 <hr class="wp-header-end">
 {{template "notices" $}}
+{{if .LayoutURL}}<div class="notice notice-info" id="web-builder-layout-offer"><p>Your header and footer can become one <strong>site layout</strong>: the top and the bottom of every page in one design, with the page in between. The current header and footer are disabled, not deleted. <a href="{{.LayoutURL}}" class="button" id="web-builder-make-layout">Make a site layout</a></p></div>{{end}}
 {{if .ThemeNotice}}<div class="notice notice-warning" id="web-builder-theme-notice"><p>Theme Builder templates are shown by the <strong>Hello Pursae</strong> theme{{if .ThemeName}}; your active theme is <strong>{{.ThemeName}}</strong>{{end}}. Headers, footers and templates you design here appear on the site once Hello Pursae is active.{{if .ActivateURL}} <a href="{{.ActivateURL}}" class="button button-primary" id="web-builder-activate-hello">Activate</a>{{end}}</p></div>{{end}}
 {{if .StartCards}}
 <div class="web-builder-start-cards">

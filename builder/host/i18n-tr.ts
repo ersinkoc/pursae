@@ -115,6 +115,7 @@ const tr: Record<string, string> = {
   "Single Page": "Tek sayfa", // i18n-ignore
   "Single Post": "Tek yazı", // i18n-ignore
   "Single Product": "Tek ürün", // i18n-ignore
+  "Site Layout": "Site düzeni", // i18n-ignore
   "Product Archive": "Ürün arşivi", // i18n-ignore
   "A product category (by ID)": "Bir ürün kategorisi (ID ile)", // i18n-ignore
   "A product tag (by ID)": "Bir ürün etiketi (ID ile)", // i18n-ignore

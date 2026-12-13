@@ -1109,12 +1109,14 @@ a template is an ordinary builder document of another post type. Migration
 
 ### 11.2 Template types
 
-Header and footer fill their own location; every other type fills **main**. A main template is
+Header and footer fill their own location; a site layout (`layout`, §11.13) fills both; every
+other type fills **main**. A main template is
 considered only on the views of its type (the *view gate*), before conditions are scored: a
 single template never renders an archive, even with `include/general`.
 
 | Type | Label | Location | Views | Default conditions | Starter | Default preview |
 |------|-------|----------|-------|--------------------|---------|-----------------|
+| `layout` | Site Layout | header and footer (§11.13) | all | `include/general` | `layout` | `front` |
 | `header` | Header | header | all | `include/general` | `header` | `front` |
 | `footer` | Footer | footer | all | `include/general` | `footer` | `front` |
 | `single-post` | Single Post | main | singular | `include/singular/post` | `single` | `latest` |
@@ -1135,7 +1137,7 @@ Views: **singular** = a single post, page or custom post type entry (a static fr
 with `include/archive` or `include/general` it never renders a term, date, author or post type
 archive.
 
-Starters (`blank header footer single archive search product product-archive`, upstream
+Starters (`blank layout header footer single archive search product product-archive`, upstream
 `dynamic/starters.ts`) are loaded by the editor when a template's doc is empty; `blank` is an
 empty doc.
 
@@ -1292,9 +1294,10 @@ Hello Pursae is active, a new page starts without nav and footer and with `layou
 `site`. Absent follows the display conditions (§11.3); `none` shows no header / footer at all
 (Hello Pursae prints no default either: `wbThemePartsView.NoHeader` / `NoFooter`); a template id
 (decimal string, `ValidPagePart`) shows that published template of the same location, in its
-translation for the request language. A gone, unpublished or wrong-location id falls back to the
-conditions' winner; `?wb_template_preview` of that location still wins. The editor lists the
-choices from `Boot.site.partChoices` (published header and footer templates, id, title and type,
+translation for the request language; a site layout's id shows that layout's region (§11.13). A
+gone, unpublished or wrong-location id falls back to the conditions' winner; `?wb_template_preview`
+of that location (or of a site layout) still wins. The editor lists the choices from
+`Boot.site.partChoices` (published header, footer and site layout templates, id, title and type,
 for every editor user: they only name public site parts); the locked code parts of the editor
 (`Boot.codeParts`) follow the same choice.
 
@@ -1618,3 +1621,39 @@ store's strings).
   priceHtml, onSale, inStock, stockHtml, rating, ratingCount, shortHtml, contentHtml, image,
   gallery, categories: number[], addToCartText}`; `shortHtml`, `contentHtml` and `gallery` only
   for the preview product.
+
+### 11.13 Site layout
+
+Patch `0048-site-layout.patch`. A `layout` template is one doc for the top and the bottom of every
+page it covers: the sections above its **slot** section are the header region, those below it the
+footer region, and the page goes in between.
+
+- **Slot** (`SectionKind 'slot'`, Go `KindSlot`): top level only, at most one per doc (the
+  validator rejects a second or a nested one), no content or settings. `renderStatic` prints it as
+  `LayoutSlotMarkup` (`<div data-wb-layout-slot=""></div>`), a direct child of the snapshot root,
+  even when hidden; the fallback HTML skips it. The editor draws a placeholder and never deletes,
+  duplicates, hides, copies, saves, moves or nests it (`isSlot`, reducer guards); it is not in any
+  add menu, the AI tools or the MCP catalog. The `layout` starter is the header starter, the slot,
+  the footer starter.
+- **Front** (`wbThemeParts`, `wbRegion`): per region, in order: a previewed template of that
+  location; the page's own `PageSettings.header` / `footer` (`none` hides, an id picks a header,
+  footer or another layout's region); the site layout that wins by its display conditions
+  (§11.3; location `layout`); else the header / footer template that wins. A site layout so beats
+  header and footer templates everywhere it applies. The published snapshot is filled once and
+  cut at the slot (`webbuilder.SplitLayout`: each region keeps the root element); without a slot
+  the whole layout is the header region. An empty region prints nothing, not Hello Pursae's
+  default either. Its CSS is printed once; the admin bar shows one *Edit Layout*.
+- **Region settings** (the slot's panel; slot `content` keys, `"1"` on): `sticky` (the header
+  region stays on top while the page scrolls), `overlay` (it lies over the page's first section,
+  its top-level sections transparent), `stretch` (the footer region sits at the bottom of a page
+  shorter than the window). The server reads them from the stored doc (`webbuilder.LayoutSettings`,
+  cached per revision): Hello Pursae's header wrapper gets `wb-part-sticky` / `wb-part-overlay`
+  (`wbThemePartsView.HeaderClass`), the body `wb-foot-bottom`, and `<style id="wb-regions">` is
+  printed on such a page only. The header's settings come from the layout that fills the header,
+  the footer's from the one that fills the footer.
+- **Make a site layout** (Theme Builder list, `action=make-layout`, `wbMakeLayout`): offered while
+  a published header and footer with `include/general` exist and no site layout is published.
+  It joins the header's and the footer's sections around a new slot (the header's site settings,
+  conditions and priority), publishes it with the server renderer, then disables (drafts) the
+  header and footer; nothing is deleted. It refuses a header or footer with translations, and keeps
+  everything as it was when the publish would strip a privileged (code or html) section.

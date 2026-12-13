@@ -565,7 +565,7 @@ type SavedComponent struct {
 }
 
 // SectionKinds is the upstream SectionKind union. KindHTML sections are privileged.
-var SectionKinds = []string{"nav", "hero", "banner", "features", "media", "steps", "quote", "faq", "cta", "footer", "text", "image", "form", "layout", "html", "custom", "loop", "code"}
+var SectionKinds = []string{"nav", "hero", "banner", "features", "media", "steps", "quote", "faq", "cta", "footer", "text", "image", "form", "layout", "html", "custom", "loop", "code", "slot"}
 
 const (
 	KindHTML = "html"
@@ -582,7 +582,14 @@ const (
 	KindLoop   = "loop"
 	KindNav    = "nav"
 	KindFooter = "footer"
+	// KindSlot marks where the page goes in a site layout template (TemplateLayout): top level
+	// only, at most one per doc, no content of its own. The renderer prints LayoutSlotMarkup.
+	KindSlot = "slot"
 )
+
+// LayoutSlotMarkup is what the static renderer prints for a KindSlot section, a direct child of
+// the snapshot root: SplitLayout cuts a layout's snapshot there into its header and footer regions.
+const LayoutSlotMarkup = `<div data-wb-layout-slot=""></div>`
 
 // ---------------------------------------------------------------------------------------------
 // Render result (renderStatic in the editor) and publish.
@@ -1117,6 +1124,9 @@ const (
 type TemplateType string
 
 const (
+	// TemplateLayout is a site layout: one doc whose slot section (KindSlot) is where the page
+	// goes; the sections above it are the header region, those below it the footer region.
+	TemplateLayout     TemplateType = "layout"
 	TemplateHeader     TemplateType = "header"
 	TemplateFooter     TemplateType = "footer"
 	TemplateSinglePost TemplateType = "single-post"
@@ -1135,11 +1145,11 @@ const (
 )
 
 // TemplateTypes in display order (Theme Builder tabs, Add New select).
-var TemplateTypes = []TemplateType{TemplateHeader, TemplateFooter, TemplateSinglePost, TemplateSinglePage, TemplateSingle, TemplateSingleProduct, TemplateFrontPage, TemplateArchive, TemplateProductArchive, TemplateSearch, Template404, TemplatePopup}
+var TemplateTypes = []TemplateType{TemplateLayout, TemplateHeader, TemplateFooter, TemplateSinglePost, TemplateSinglePage, TemplateSingle, TemplateSingleProduct, TemplateFrontPage, TemplateArchive, TemplateProductArchive, TemplateSearch, Template404, TemplatePopup}
 
 // TemplateTypeLabels are the English UI labels (the admin and the editor badge).
 var TemplateTypeLabels = map[TemplateType]string{
-	TemplateHeader: "Header", TemplateFooter: "Footer", TemplateSinglePost: "Single Post",
+	TemplateLayout: "Site Layout", TemplateHeader: "Header", TemplateFooter: "Footer", TemplateSinglePost: "Single Post",
 	TemplateSinglePage: "Single Page", TemplateSingle: "Single", TemplateFrontPage: "Front Page",
 	TemplateArchive: "Archive", TemplateSearch: "Search Results", Template404: "404 Page", TemplatePopup: "Popup",
 	TemplateSingleProduct: "Single Product", TemplateProductArchive: "Product Archive",
@@ -1179,6 +1189,9 @@ const (
 	LocationMain   = "main"
 	LocationFooter = "footer"
 	LocationPopup  = "popup" // popup templates: any number can fill it on one page
+	// LocationLayout: a site layout fills the header and footer regions together; a page or a
+	// header / footer choice of its own can still replace one region (contract §11.12).
+	LocationLayout = "layout"
 )
 
 // TemplateLocation returns the location a template type fills.
@@ -1190,6 +1203,8 @@ func TemplateLocation(t TemplateType) string {
 		return LocationFooter
 	case TemplatePopup:
 		return LocationPopup
+	case TemplateLayout:
+		return LocationLayout
 	}
 	return LocationMain
 }
@@ -1205,6 +1220,7 @@ const (
 // template never renders an archive even with include/general. front-page also renders a
 // front page that is the posts index. Header and footer render on every view.
 var TemplateTypeViews = map[TemplateType][]string{
+	TemplateLayout:     {ViewSingular, ViewArchive, View404},
 	TemplateHeader:     {ViewSingular, ViewArchive, View404},
 	TemplateFooter:     {ViewSingular, ViewArchive, View404},
 	TemplateSinglePost: {ViewSingular},
@@ -1231,6 +1247,7 @@ var TemplateTypeArchives = map[TemplateType][]string{
 // DefaultConditions are written when a template is created. TemplateSingle has none here: its
 // default is "include/singular/<postType>" from the create request.
 var DefaultConditions = map[TemplateType][]string{
+	TemplateLayout:     {"include/general"},
 	TemplateHeader:     {"include/general"},
 	TemplateFooter:     {"include/general"},
 	TemplateSinglePost: {"include/singular/post"},
@@ -1254,6 +1271,7 @@ type StarterID string
 
 const (
 	StarterBlank   StarterID = "blank"
+	StarterLayout  StarterID = "layout"
 	StarterHeader  StarterID = "header"
 	StarterFooter  StarterID = "footer"
 	StarterSingle  StarterID = "single"
@@ -1264,11 +1282,11 @@ const (
 	StarterProductArchive StarterID = "product-archive"
 )
 
-var StarterIDs = []StarterID{StarterBlank, StarterHeader, StarterFooter, StarterSingle, StarterArchive, StarterSearch, StarterProduct, StarterProductArchive}
+var StarterIDs = []StarterID{StarterBlank, StarterLayout, StarterHeader, StarterFooter, StarterSingle, StarterArchive, StarterSearch, StarterProduct, StarterProductArchive}
 
 // DefaultStarters: the starter a create request without `starter` gets.
 var DefaultStarters = map[TemplateType]StarterID{
-	TemplateHeader: StarterHeader, TemplateFooter: StarterFooter, TemplateSinglePost: StarterSingle,
+	TemplateLayout: StarterLayout, TemplateHeader: StarterHeader, TemplateFooter: StarterFooter, TemplateSinglePost: StarterSingle,
 	TemplateSinglePage: StarterSingle, TemplateSingle: StarterSingle, TemplateFrontPage: StarterBlank,
 	TemplateArchive: StarterArchive, TemplateSearch: StarterSearch, Template404: StarterBlank, TemplatePopup: StarterBlank,
 	TemplateSingleProduct: StarterProduct, TemplateProductArchive: StarterProductArchive,
@@ -1332,7 +1350,7 @@ const (
 
 // DefaultPreviews is the preview object when MetaPreview is empty.
 var DefaultPreviews = map[TemplateType]string{
-	TemplateHeader: PreviewFront, TemplateFooter: PreviewFront, TemplateSinglePost: PreviewLatest,
+	TemplateLayout: PreviewFront, TemplateHeader: PreviewFront, TemplateFooter: PreviewFront, TemplateSinglePost: PreviewLatest,
 	TemplateSinglePage: PreviewLatest, TemplateSingle: PreviewLatest, TemplateFrontPage: PreviewFront,
 	TemplateArchive: PreviewHome, TemplateSearch: PreviewSearch + "a", Template404: Preview404, TemplatePopup: PreviewFront,
 	TemplateSingleProduct: PreviewLatest, TemplateProductArchive: PreviewType + "product",

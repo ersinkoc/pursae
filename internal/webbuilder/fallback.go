@@ -220,7 +220,7 @@ func (f *fallback) intro(s *Section, level int) {
 }
 
 func (f *fallback) section(s *Section, depth int, wrap bool) {
-	if depth > MaxDepth+1 || !visible(s) || s.Kind == KindHTML || s.Kind == KindForm {
+	if depth > MaxDepth+1 || !visible(s) || s.Kind == KindHTML || s.Kind == KindForm || s.Kind == KindSlot {
 		return
 	}
 	if s.Kind == KindCode {

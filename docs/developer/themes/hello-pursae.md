@@ -46,12 +46,13 @@ markup to the theme in `.Data.wb` (`wbThemePartsView`):
 
 | Field | What | Without it |
 |-------|------|------------|
-| `.Data.wb.Header` | the header template, filled | Hello Pursae's header: custom logo or site title, tagline, the `primary` menu |
+| `.Data.wb.Header` | the header template (or the top region of the site layout), filled | Hello Pursae's header: custom logo or site title, tagline, the `primary` menu |
 | `.Data.wb.Main` | the page's own builder design, else the matching Single Post, Single Page, Single, Front Page, Archive, Search Results or 404 template, filled | the theme's default view (the post, the loop with pagination, the 404 message) |
 | `.Data.wb.HasMain` | `Main` carries its own `<main>` landmark | — |
 | `.Data.wb.Canvas` | a builder page set to canvas: print no header and no footer (neither part nor default) | — |
-| `.Data.wb.NoHeader`, `.Data.wb.NoFooter` | the page chose no header / footer (`PageSettings.header` / `footer` = `none`): print neither that part nor its default | — |
-| `.Data.wb.Footer` | the footer template, filled | the `footer` menu, copyright and privacy link |
+| `.Data.wb.NoHeader`, `.Data.wb.NoFooter` | the page chose no header / footer (`PageSettings.header` / `footer` = `none`), or the site layout that fills the page has nothing above / below its slot: print neither that part nor its default | — |
+| `.Data.wb.HeaderClass` | the site layout's header region settings: `wb-part-sticky`, `wb-part-overlay`, added to the header wrapper's classes | — |
+| `.Data.wb.Footer` | the footer template (or the bottom region of the site layout), filled | the `footer` menu, copyright and privacy link |
 
 `.Data.wb` is absent when the plugin is off; then every view prints the theme's own markup. The
 templates wrap each part:

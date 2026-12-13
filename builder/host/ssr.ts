@@ -48,7 +48,8 @@ g.__wbRender = (docJSON: string, optsJSON: string): string => {
 }
 
 g.__wbCatalog = (): string => {
-  const kinds = (Object.keys(KINDS) as SectionKind[]).map((kind) => {
+  // slot: only a site layout's page-content marker (Theme Builder), never a page section.
+  const kinds = (Object.keys(KINDS) as SectionKind[]).filter((kind) => kind !== 'slot').map((kind) => {
     const k = KINDS[kind]
     const lib = LIBRARY.find((x) => x.kind === kind)
     const def = createSection(kind)

@@ -49,6 +49,9 @@ type wbThemePartsView struct {
 	// NoHeader / NoFooter: the page chose no header / footer (PageSettings.Header / Footer
 	// "none"): the theme prints neither that part nor its default.
 	NoHeader, NoFooter bool
+	// HeaderClass: classes added to div.wb-part-header by the site layout's region settings
+	// (wb-part-sticky, wb-part-overlay; webbuilder.LayoutSettings).
+	HeaderClass string
 	// HeaderCode, MainCode and FooterCode: the part is made of code sections only (a design's own
 	// markup, internal/webbuilder/code.go); the theme prints it without its wrapper element, and a
 	// code main gets no default header or footer (the design brings its own, or a template does).

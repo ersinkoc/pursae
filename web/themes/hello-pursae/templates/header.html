@@ -16,7 +16,7 @@
 {{template "site-header" .}}
 {{end}}
 
-{{define "site-header"}}{{$wb := .Data.wb}}{{if and $wb (or $wb.Canvas $wb.NoHeader)}}{{else if and $wb $wb.Header $wb.HeaderCode}}{{$wb.Header}}{{else if and $wb $wb.Header}}<div class="wb-part wb-part-header">{{$wb.Header}}</div>{{else if and $wb $wb.MainCode}}{{else}}<header id="site-header" class="site-header">
+{{define "site-header"}}{{$wb := .Data.wb}}{{if and $wb (or $wb.Canvas $wb.NoHeader)}}{{else if and $wb $wb.Header $wb.HeaderCode}}{{$wb.Header}}{{else if and $wb $wb.Header}}<div class="wb-part wb-part-header{{with $wb.HeaderClass}} {{.}}{{end}}">{{$wb.Header}}</div>{{else if and $wb $wb.MainCode}}{{else}}<header id="site-header" class="site-header">
 	<div class="site-branding">
 		{{.CustomLogo}}
 		{{if .TitleIsH1}}<h1 class="site-title"><a href="{{.HomeURL}}" rel="home"{{if .IsFront}} aria-current="page"{{end}}>{{.SiteName}}</a></h1>{{else}}<p class="site-title"><a href="{{.HomeURL}}" rel="home"{{if .IsFront}} aria-current="page"{{end}}>{{.SiteName}}</a></p>{{end}}

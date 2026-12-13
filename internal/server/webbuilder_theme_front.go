@@ -46,6 +46,8 @@ type wbPart struct {
 	codePage bool   // made of code sections only
 	// draftNewer: a preview of the page by a user whose autosave is newer than the published doc.
 	draftNewer bool
+	// layout: a region of a site layout (loc says which): its snapshot is cut at the slot.
+	layout bool
 }
 
 // wbThemeParts is what wbRenderTheme prints.
@@ -90,35 +92,70 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 	}
 	var header, footer *wbPart
 	if out.canvas && s.wbTemplatePreviewing(c) {
-		// A header or footer template previewed on a canvas page (its preview object is often the
-		// front page): show it, or the preview would be empty.
+		// A header, footer or layout template previewed on a canvas page (its preview object is
+		// often the front page): show it, or the preview would be empty.
 		if d, id, ok := s.wbTemplatePreview(c, webbuilder.LocationHeader); ok {
 			header, out.canvas = &wbPart{loc: webbuilder.LocationHeader, id: id, template: true, doc: d}, false
 		} else if d, id, ok := s.wbTemplatePreview(c, webbuilder.LocationFooter); ok {
 			footer, out.canvas = &wbPart{loc: webbuilder.LocationFooter, id: id, template: true, doc: d}, false
+		} else if _, _, ok := s.wbTemplatePreview(c, webbuilder.LocationLayout); ok {
+			out.canvas, own = false, wbDocPage{} // both regions of the previewed layout
 		}
 	}
 	if !out.canvas {
+		layout := s.wbLayoutOnce(c, q)
 		if header == nil {
-			d, id, hide := s.wbPagePart(c, webbuilder.LocationHeader, q, own.header)
-			if d != nil {
-				header = &wbPart{loc: webbuilder.LocationHeader, id: id, template: true, doc: d}
+			r, hide := s.wbRegion(c, webbuilder.LocationHeader, q, own.header, layout)
+			if r != nil {
+				header = &wbPart{loc: webbuilder.LocationHeader, id: r.id, template: true, doc: r.doc, layout: r.layout}
 			}
 			out.view.NoHeader = hide
 		}
 		if footer == nil {
-			d, id, hide := s.wbPagePart(c, webbuilder.LocationFooter, q, own.footer)
-			if d != nil {
-				footer = &wbPart{loc: webbuilder.LocationFooter, id: id, template: true, doc: d}
+			r, hide := s.wbRegion(c, webbuilder.LocationFooter, q, own.footer, layout)
+			if r != nil {
+				footer = &wbPart{loc: webbuilder.LocationFooter, id: r.id, template: true, doc: r.doc, layout: r.layout}
 			}
 			out.view.NoFooter = hide
 		}
 	}
+	// A site layout filling both regions is filled once.
+	var layoutFilled map[int64]wbFilled
 	for _, p := range []*wbPart{header, main, footer} {
 		if p == nil {
 			continue
 		}
-		p.filled = s.wbFill(c, v, p.doc, !p.template)
+		if p.layout {
+			f, ok := layoutFilled[p.id]
+			if !ok {
+				f = s.wbFill(c, v, p.doc, false)
+				if layoutFilled == nil {
+					layoutFilled = map[int64]wbFilled{}
+				}
+				layoutFilled[p.id] = f
+			}
+			head, foot, cut := webbuilder.SplitLayout(f.html)
+			switch {
+			case !cut && p.loc == webbuilder.LocationHeader: // no slot: the whole layout is the header
+			case !cut:
+				f.html = ""
+			case p.loc == webbuilder.LocationHeader:
+				f.html = head
+			default:
+				f.html = foot
+			}
+			if f.html == "" { // an empty region: nothing there, not the theme's default either
+				if p.loc == webbuilder.LocationHeader {
+					header, out.view.NoHeader = nil, true
+				} else {
+					footer, out.view.NoFooter = nil, true
+				}
+				continue
+			}
+			p.filled = f
+		} else {
+			p.filled = s.wbFill(c, v, p.doc, !p.template)
+		}
 		p.codeHead, p.filled.html = webbuilder.CodeHead(p.filled.html)
 		p.codePage = webbuilder.IsCodePage(p.filled.html)
 		if p.codePage {
@@ -170,8 +207,48 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 		return nil
 	}
 	s.wbCodeParts(c, out, header, main, footer)
+	// The site layout's region settings: the header's from the layout that fills the header, the
+	// footer's from the one that fills the footer.
+	if header != nil && header.layout && !header.codePage {
+		r := wbLayoutRegionsOf(header.doc)
+		var cls []string
+		if r.Sticky {
+			cls = append(cls, "wb-part-sticky")
+		}
+		if r.Overlay {
+			cls = append(cls, "wb-part-overlay")
+		}
+		out.view.HeaderClass = strings.Join(cls, " ")
+	}
+	if footer != nil && footer.layout && wbLayoutRegionsOf(footer.doc).Stretch {
+		out.bodyClass = strings.TrimSpace(out.bodyClass + " wb-foot-bottom")
+	}
 	out.view.Canvas = out.canvas // Hello Pursae then prints no header or footer at all
 	return out
+}
+
+// wbLayoutRegionsCache: a stored layout doc's revision (wbDocKey) → its region settings.
+var (
+	wbLayoutRegionsCache sync.Map
+	wbLayoutRegionsN     atomic.Int64
+)
+
+// wbLayoutRegionsOf reads a site layout's region settings once per stored revision.
+func wbLayoutRegionsOf(d *store.WebBuilderDoc) webbuilder.LayoutRegions {
+	if !wbDocKeyed(d) {
+		return webbuilder.LayoutSettings(d.Doc)
+	}
+	key := wbDocKey(d)
+	if v, ok := wbLayoutRegionsCache.Load(key); ok {
+		return v.(webbuilder.LayoutRegions)
+	}
+	r := webbuilder.LayoutSettings(d.Doc)
+	if wbLayoutRegionsN.Add(1) > 256 {
+		wbLayoutRegionsCache.Clear()
+		wbLayoutRegionsN.Store(0)
+	}
+	wbLayoutRegionsCache.Store(key, r)
+	return r
 }
 
 // wbDocPage is what the front reads of a page's own page settings: the canvas layout (no header
@@ -270,8 +347,17 @@ func (s *Server) wbRenderTheme(c *gin.Context, v *siteView, status int) bool {
 			heads = append(heads, p.codeHead)
 		}
 	}
+	cssDone := map[int64]bool{} // a site layout's two regions share one doc: its CSS once
 	for _, p := range tp.parts {
 		allCode = allCode && p.codePage
+		loops = loops || p.filled.loops
+		shop = shop || p.filled.shop
+		catalog = catalog || p.filled.catalog
+		bodies = append(bodies, p.filled.html)
+		if cssDone[p.id] {
+			continue
+		}
+		cssDone[p.id] = true
 		var needs []webbuilder.FontNeed
 		if !p.codePage && len(p.doc.Fonts) > 0 && json.Unmarshal(p.doc.Fonts, &needs) == nil { // a design brings its own fonts
 			fonts = append(fonts, needs...)
@@ -286,10 +372,6 @@ func (s *Server) wbRenderTheme(c *gin.Context, v *siteView, status int) bool {
 			post, err := s.store.GetPost(c.Request.Context(), p.id)
 			return err == nil && post.Status == "publish" && post.Password == ""
 		}))
-		loops = loops || p.filled.loops
-		shop = shop || p.filled.shop
-		catalog = catalog || p.filled.catalog
-		bodies = append(bodies, p.filled.html)
 	}
 	var popupHTML strings.Builder
 	for _, p := range popups {
@@ -347,6 +429,9 @@ func (s *Server) wbRenderTheme(c *gin.Context, v *siteView, status int) bool {
 		}
 	}
 	head.WriteString(wbTokenCSS(s.wbSiteTokens()))
+	if tp.view.HeaderClass != "" || strings.Contains(" "+tp.bodyClass+" ", " wb-foot-bottom ") {
+		head.WriteString(wbRegionCSS)
+	}
 	head.WriteString(css.String())
 	codeHead := webbuilder.MergeHeads(heads...)
 	head.WriteString(codeHead)
@@ -459,15 +544,19 @@ func (s *Server) wbThemeAdminBarNodes(c *gin.Context, tp *wbThemeParts) string {
 		return ""
 	}
 	var items strings.Builder
+	done := map[int64]bool{}
 	for _, p := range tp.parts {
-		if !p.template {
+		if !p.template || done[p.id] {
 			continue
 		}
+		done[p.id] = true
 		id, label := "web_builder_edit_template", "Edit Template"
-		switch p.loc {
-		case webbuilder.LocationHeader:
+		switch {
+		case p.layout:
+			id, label = "web_builder_edit_layout", "Edit Layout"
+		case p.loc == webbuilder.LocationHeader:
 			id, label = "web_builder_edit_header", "Edit Header"
-		case webbuilder.LocationFooter:
+		case p.loc == webbuilder.LocationFooter:
 			id, label = "web_builder_edit_footer", "Edit Footer"
 		}
 		items.WriteString(`<li role='group' id='wp-admin-bar-` + id + `'><a class='ab-item' role="menuitem" href='` +

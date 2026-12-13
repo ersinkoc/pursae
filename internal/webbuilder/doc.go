@@ -642,6 +642,7 @@ type validator struct {
 	ids       map[string]bool
 	loopDepth int             // loop sections enclosing the one being validated
 	codePaths map[string]bool // JSON pointers of code sections (longer content limits)
+	slots     int             // slot sections seen (at most one)
 }
 
 func newValidator(opts DocOptions) *validator {
@@ -796,6 +797,13 @@ func (v *validator) section(s *Section, path string, depth int) {
 		v.loop(s, path)
 	case KindNav, KindFooter:
 		v.binding(s, path)
+	case KindSlot:
+		if depth > 0 {
+			v.add(ptr(path, "kind"), VErrKind, "a slot can only be a top-level section")
+		}
+		if v.slots++; v.slots > 1 {
+			v.add(ptr(path, "kind"), VErrKind, "a layout has only one slot")
+		}
 	}
 	// Local styles of a builder section (patch 0043): element keys, raw CSS that LocalDeclOK keeps,
 	// for every author (the values go through the same CSS sanitizer as the published stylesheet).
