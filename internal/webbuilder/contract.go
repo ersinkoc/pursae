@@ -118,7 +118,7 @@ const (
 	InlineCSSMax        = 24 << 10  // page CSS at or below this is inlined in <style id="wb-css">
 	MaxSections         = 200       // top-level sections
 	MaxItems            = 500       // items per section
-	MaxDepth            = 4         // Item.Sub nesting
+	MaxDepth            = 8         // Item.Sub nesting (4 before patch 0045)
 	MaxStringBytes      = 64 << 10  // any content / item string
 	MaxHTMLSectionLen   = 256 << 10 // content["html"] of a 'html' section
 	MaxCodeSectionLen   = 512 << 10 // content["html"] / content["head"] of a 'code' section

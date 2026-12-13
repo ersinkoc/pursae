@@ -778,7 +778,7 @@ built from them.
 | Request body | ≤ 4 MiB |
 | Top-level sections | ≤ 200 |
 | Items per section | ≤ 500 |
-| `Item.sub` nesting | ≤ 4 |
+| `Item.sub` nesting | ≤ 8 (≤ 4 before patch 0045) |
 | Ids (section, item, saved component) | `^[A-Za-z0-9_-]{1,64}$`, unique per doc |
 | `kind` | `nav hero banner features media steps quote faq cta footer text image form layout html custom`, and `loop` (§11.4) once its validation lands |
 | `Item.dyn` | DynSettings (§11.4): enums, lengths and ranges of that table; only on a layout cell whose `title` is a dynamic widget |
@@ -790,6 +790,15 @@ built from them.
 | `bg.decorSvg` | sanitized to the SVG subset below |
 | CSS strings (`style.css`, `els.*.bgImage`, `border`, `shadow`) | no `</style`, CSS rules of §8.3 |
 | Privileged (`unfiltered_html` only; with an Application Password also the `themes` scope or full access) | `html` sections, `style.css` |
+
+**Sections in container cells** (patch 0045). A layout cell's `sub` is usually a `layout` section
+(an inner container), but any builder kind validates there except `code` (top level only). The editor
+offers the ready-made kinds as widgets (`WIDGET_KINDS`: hero, features, steps, media, quote, faq, cta,
+text, image, form — not nav / footer / code / html / loop / custom / banner). A nested ready-made
+section renders exactly the markup it renders at the top level, wrapped in
+`<div id="{cssId or id}" class="nf @container" data-section>` with its own palette, background, side
+padding and motion data (the `@container` makes its responsive classes follow the cell's width); a
+nested form posts to its own section id. `DocFonts` reads local font families at every depth.
 
 Enum fields with unknown values are a 422 `bad_value`. Fields the Go types do not know are kept
 as sent (the stored doc is the client JSON with privileged fields removed at the JSON level).

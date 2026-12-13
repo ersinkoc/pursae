@@ -204,6 +204,15 @@ func DocFonts(d *DocState) []FontNeed {
 					add(site.heading, []int{int(*es.FontWeight)}, nil)
 				}
 			}
+			// Local styles (code sections, and builder sections at any depth since patches 0043/0045):
+			// a library family named first in a font-family value.
+			for _, id := range sortedKeys(s.Local) {
+				for _, v := range s.Local[id].V {
+					if fam := LocalFontFamily(v.P["font-family"]); fam != "" {
+						add(fam, []int{400, 500, 600, 700}, nil)
+					}
+				}
+			}
 			for j := range s.Items {
 				if s.Items[j].Sub != nil {
 					walk([]Section{*s.Items[j].Sub}, depth+1)
@@ -213,16 +222,6 @@ func DocFonts(d *DocState) []FontNeed {
 	}
 	walk(d.Sections, 0)
 	custom := customFontNeeds(d.Site.CustomFonts)
-	// Local styles of code sections: a library family named first in a font-family value.
-	for i := range d.Sections {
-		for _, id := range sortedKeys(d.Sections[i].Local) {
-			for _, v := range d.Sections[i].Local[id].V {
-				if fam := LocalFontFamily(v.P["font-family"]); fam != "" {
-					add(fam, []int{400, 500, 600, 700}, nil)
-				}
-			}
-		}
-	}
 
 	out := make([]FontNeed, 0, len(needs))
 	for fam, n := range needs {

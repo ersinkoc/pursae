@@ -95,3 +95,16 @@ func readJSON(t *testing.T, file string, v any) {
 		t.Fatalf("%s: %v", file, err)
 	}
 }
+
+// A builder section in a container cell (patch 0045) loads the family its local styles name.
+func TestDocFontsNestedLocal(t *testing.T) {
+	hero := Section{ID: "h", Kind: "hero", Local: LocalStyles{"title": {V: []LocalVariant{{P: map[string]string{"font-family": "'Lora', serif"}}}}}}
+	d := DocState{Sections: []Section{{ID: "a", Kind: KindLayout, Items: []Item{{ID: "i1", Title: "layout", Sub: &hero}}}}}
+	found := false
+	for _, n := range DocFonts(&d) {
+		found = found || n.Family == "Lora"
+	}
+	if !found {
+		t.Errorf("DocFonts lacks the nested local font: %+v", DocFonts(&d))
+	}
+}

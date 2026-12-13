@@ -88,7 +88,7 @@ export const LIMITS = {
   inlineCssMax: 24 << 10,
   maxSections: 200,
   maxItems: 500,
-  maxDepth: 4,
+  maxDepth: 8,
   maxStringBytes: 64 << 10,
   maxHtmlSectionLen: 256 << 10,
   maxDataUriBytes: 32 << 10,
