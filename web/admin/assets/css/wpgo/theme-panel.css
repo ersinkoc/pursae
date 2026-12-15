@@ -12,8 +12,11 @@ body.admin-theme-pursae-modern .pursae-panel__card { border-radius: 10px; }
 .pursae-panel__card:hover, .pursae-panel__card:focus { color: var(--panel-ink); border-color: var(--panel-color); }
 .pursae-panel__card:focus-visible { outline: 2px solid var(--panel-color); outline-offset: 2px; box-shadow: none; }
 .pursae-panel__icon.dashicons { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-bottom: 8px; font-size: 22px; border-radius: 50%; color: var(--panel-color); background: rgba(127, 127, 127, .12); background: color-mix(in srgb, var(--panel-color) 13%, transparent); }
-.pursae-panel__title { font-size: 15px; font-weight: 600; line-height: 1.35; }
+.pursae-panel__title { color: var(--panel-ink); font-size: 15px; font-weight: 600; line-height: 1.35; }
 .pursae-panel__text { font-size: 13px; line-height: 1.45; color: var(--panel-soft); }
+/* Dark content area: Classic has its own colors for it; the cards' dark icon colors are lightened. */
+html.pm-content-dark body.admin-theme-classic .pursae-panel { --panel-card: var(--pm-c-card); --panel-edge: var(--pm-c-edge); --panel-ink: var(--pm-c-ink); --panel-soft: var(--pm-c-ink-3); }
+html.pm-content-dark .pursae-panel__icon.dashicons { color: color-mix(in srgb, var(--panel-color) 55%, #fff); background: color-mix(in srgb, var(--panel-color) 28%, transparent); }
 .pursae-theme-image__preview { margin: 0 0 8px; }
 .pursae-theme-image .button, .pursae-theme-image .button-link { vertical-align: middle; }
 .pursae-theme-image .button-link { margin-left: 8px; }
