@@ -1,5 +1,5 @@
 /* A theme's admin panel (theme_admin_panel.go): the cards and the theme's own settings pages. */
-.pursae-panel { --panel-card: #fff; --panel-edge: #dcdcde; --panel-ink: #1d2327; --panel-soft: #50575e; max-width: 1400px; }
+.pursae-panel { --panel-card: #fff; --panel-edge: #dcdcde; --panel-ink: #1d2327; --panel-soft: #50575e; }
 body.admin-theme-pursae-modern .pursae-panel { --panel-card: var(--pm-h-card, #fff); --panel-edge: var(--pm-h-card-edge, #e3e3e3); --panel-ink: var(--pm-h-ink, #151515); --panel-soft: var(--pm-h-ink-3, #5e5e5e); }
 body.admin-theme-pursae-modern .pursae-panel__card { border-radius: 10px; }
 .pursae-panel__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin: 0 0 20px; }
