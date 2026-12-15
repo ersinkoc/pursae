@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_hkas4pr",
+      "id": "s_r48uwmg",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -45,12 +45,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       }
      },
      {
-      "id": "s_ix6qm1i",
+      "id": "s_84t07jy",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -65,7 +64,7 @@
       }
      },
      {
-      "id": "s_kop0cbo",
+      "id": "s_4wrr7dz",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -99,7 +98,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -109,7 +108,7 @@
     },
     "sections": [
      {
-      "id": "s_byd78nd",
+      "id": "s_4xkrxjv",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -137,17 +136,17 @@
       },
       "items": [
        {
-        "id": "i_gvjodo7",
+        "id": "i_poa1oyo",
         "title": "Free 20-minute first call",
         "text": ""
        },
        {
-        "id": "i_boo733q",
+        "id": "i_sfmy26o",
         "title": "Fixed fees where possible",
         "text": ""
        },
        {
-        "id": "i_nd81av1",
+        "id": "i_8mggcfi",
         "title": "Replies within one working day",
         "text": ""
        }
@@ -158,15 +157,14 @@
        "padding": 120,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#EFEAE0",
-       "titleColor": "#15233D"
+       "bg": "#EFEAE0"
       },
       "bg": {
        "decor": "none"
       }
      },
      {
-      "id": "s_rzzt5pt",
+      "id": "s_u56qnhn",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -180,25 +178,25 @@
       },
       "items": [
        {
-        "id": "i_xmct4cp",
+        "id": "i_wn58xwc",
         "title": "Family law",
         "text": "Separation, divorce, child arrangements and agreements made before or during a marriage.",
         "icon": "heart"
        },
        {
-        "id": "i_3eyi7vz",
+        "id": "i_zl9pvix",
         "title": "Property and leases",
         "text": "Buying and selling homes, residential and shop leases, deposit and repair disputes.",
         "icon": "home"
        },
        {
-        "id": "i_e7lkcxf",
+        "id": "i_jlvlxmg",
         "title": "Employment",
         "text": "Contracts, dismissals, settlement agreements and workplace grievances, for staff and small employers.",
         "icon": "briefcase"
        },
        {
-        "id": "i_jh3xa07",
+        "id": "i_cqe8f55",
         "title": "Wills and estates",
         "text": "Wills, powers of attorney and guiding families through probate after a loss.",
         "icon": "file"
@@ -210,15 +208,14 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "grid": {
        "gapY": 0
       }
      },
      {
-      "id": "s_0skisbb",
+      "id": "s_9waex9g",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -232,22 +229,22 @@
       },
       "items": [
        {
-        "id": "i_n36q14j",
+        "id": "i_gw2fs3q",
         "title": "A free first call",
         "text": "Twenty minutes to hear your situation and tell you honestly whether we can help."
        },
        {
-        "id": "i_4i86ue1",
+        "id": "i_wz1anew",
         "title": "A written plan and quote",
         "text": "Your options in plain words, with a fixed fee or a clear estimate for each stage."
        },
        {
-        "id": "i_ntanqy1",
+        "id": "i_x1xl27n",
         "title": "We act for you",
         "text": "Letters, negotiation and court work if needed, with an update from us every two weeks."
        },
        {
-        "id": "i_g9dsvf1",
+        "id": "i_24c4b5a",
         "title": "Closing the file",
         "text": "A short summary of what was agreed and what, if anything, you still need to do."
        }
@@ -265,7 +262,7 @@
       }
      },
      {
-      "id": "s_qbmm7kc",
+      "id": "s_atfgnv1",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -286,7 +283,7 @@
       }
      },
      {
-      "id": "s_em8164a",
+      "id": "s_uu4uo53",
       "kind": "faq",
       "name": "FAQ",
       "hidden": false,
@@ -297,22 +294,22 @@
       },
       "items": [
        {
-        "id": "i_729usog",
+        "id": "i_7ms2k38",
         "title": "Is the first call really free?",
         "text": "Yes. Twenty minutes by phone or video, with no obligation and no bill afterwards."
        },
        {
-        "id": "i_84vv4l8",
+        "id": "i_h51rwpf",
         "title": "How do you charge?",
         "text": "Wills, leases and settlement agreements have fixed fees. For disputes we give a written estimate per stage."
        },
        {
-        "id": "i_tjgy8lm",
+        "id": "i_uj8ya6v",
         "title": "Is what I tell you confidential?",
         "text": "Always, from the first call, whether or not you go on to instruct us."
        },
        {
-        "id": "i_r0b12us",
+        "id": "i_upqvq9w",
         "title": "Can you help if the other side already has a lawyer?",
         "text": "Yes. Most of our family and employment work starts exactly that way."
        }
@@ -323,12 +320,11 @@
        "padding": 112,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#EFEAE0",
-       "titleColor": "#15233D"
+       "bg": "#EFEAE0"
       }
      },
      {
-      "id": "s_e6l2ueg",
+      "id": "s_f22aitp",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -348,7 +344,7 @@
        "padding": 88,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#8A6A2A"
+       "bg": "#7B5F25"
       }
      }
     ]
@@ -364,7 +360,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -374,7 +370,7 @@
     },
     "sections": [
      {
-      "id": "s_oyk4u5i",
+      "id": "s_xsb0nah",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -384,7 +380,7 @@
       },
       "items": [
        {
-        "id": "c_mw2d302",
+        "id": "c_q3n40ok",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -393,7 +389,7 @@
         }
        },
        {
-        "id": "c_hwz5uwd",
+        "id": "c_av431sx",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -412,8 +408,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "boxed",
@@ -451,7 +446,7 @@
       }
      },
      {
-      "id": "s_vzvk4ht",
+      "id": "s_ylhflo2",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -461,7 +456,7 @@
       },
       "items": [
        {
-        "id": "c_lpeys1y",
+        "id": "c_1bp4n2c",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -471,13 +466,13 @@
         }
        },
        {
-        "id": "c_rub1gdi",
+        "id": "c_6hw7nm1",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_ws7csby",
+        "id": "c_0op348h",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -487,19 +482,19 @@
         }
        },
        {
-        "id": "c_j3q5jp2",
+        "id": "c_0v0snm8",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_t39myib",
+        "id": "c_iq7pfrv",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_i46zsfw",
+        "id": "c_mi3sra2",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -511,8 +506,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "boxed",
@@ -562,7 +556,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -572,7 +566,7 @@
     },
     "sections": [
      {
-      "id": "s_m7u3yj2",
+      "id": "s_a315pk2",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -582,7 +576,7 @@
       },
       "items": [
        {
-        "id": "c_5h1g0cz",
+        "id": "c_jvanw8v",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -597,8 +591,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "boxed",
@@ -636,7 +629,7 @@
       }
      },
      {
-      "id": "s_6396ypm",
+      "id": "s_uau9pwo",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -646,7 +639,7 @@
       },
       "items": [
        {
-        "id": "c_7iwv2as",
+        "id": "c_5jofo8p",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -656,13 +649,13 @@
         }
        },
        {
-        "id": "c_bbg24hb",
+        "id": "c_r95npkk",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_rz75qpe",
+        "id": "c_pq4qnma",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -674,8 +667,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "boxed",
@@ -725,7 +717,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -735,7 +727,7 @@
     },
     "sections": [
      {
-      "id": "s_qbmq84v",
+      "id": "s_slqdb8p",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -745,7 +737,7 @@
       },
       "items": [
        {
-        "id": "c_85zd0jk",
+        "id": "c_2jzig5z",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -753,7 +745,7 @@
         }
        },
        {
-        "id": "c_8nv3fz8",
+        "id": "c_t44q8y7",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -765,8 +757,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "boxed",
@@ -804,7 +795,7 @@
       }
      },
      {
-      "id": "s_r12tyxx",
+      "id": "s_8rt6thj",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -823,11 +814,11 @@
       },
       "items": [
        {
-        "id": "c_7n39p82",
+        "id": "c_hv54igi",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_ev00afs",
+         "id": "s_g6e23y3",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -837,7 +828,7 @@
          },
          "items": [
           {
-           "id": "c_0o96sfr",
+           "id": "c_2aruooj",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -847,7 +838,7 @@
            }
           },
           {
-           "id": "c_1zu0ph4",
+           "id": "c_jcrh29h",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -858,7 +849,7 @@
            }
           },
           {
-           "id": "c_r7bz5dp",
+           "id": "c_urq6fyc",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -867,7 +858,7 @@
            }
           },
           {
-           "id": "c_267dfvx",
+           "id": "c_vh8jk3f",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -925,8 +916,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "full",
@@ -976,7 +966,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -986,7 +976,7 @@
     },
     "sections": [
      {
-      "id": "s_a37lla8",
+      "id": "s_wqo2rci",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -996,7 +986,7 @@
       },
       "items": [
        {
-        "id": "c_4blurtr",
+        "id": "c_4qi3kx2",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -1005,7 +995,7 @@
         }
        },
        {
-        "id": "c_dqfqs0z",
+        "id": "c_vz2c0zy",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -1020,8 +1010,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1059,7 +1048,7 @@
       }
      },
      {
-      "id": "s_fj24099",
+      "id": "s_v8r5qcm",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1078,11 +1067,11 @@
       },
       "items": [
        {
-        "id": "c_d2bg28n",
+        "id": "c_aq8dpgn",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_ulkpxrb",
+         "id": "s_zadpaw6",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1092,7 +1081,7 @@
          },
          "items": [
           {
-           "id": "c_amug0jf",
+           "id": "c_pnmig2k",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1102,7 +1091,7 @@
            }
           },
           {
-           "id": "c_tezppsv",
+           "id": "c_680galh",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1113,7 +1102,7 @@
            }
           },
           {
-           "id": "c_mb8xgni",
+           "id": "c_k33hi4o",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1122,7 +1111,7 @@
            }
           },
           {
-           "id": "c_3gh31n5",
+           "id": "c_e744o35",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1180,8 +1169,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       },
       "box": {
        "contentWidth": "full",
@@ -1231,7 +1219,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -1241,27 +1229,52 @@
     },
     "sections": [
      {
-      "id": "s_qxpudet",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_xjfa72c",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This page is not on file",
-       "body": "The page you were looking for has moved or never existed."
+       "accent": "",
+       "body": "The page you were looking for has moved or never existed.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_pzzgw0f",
+      "id": "s_w6snnj4",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1280,7 +1293,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#8A6A2A"
+       "bg": "#7B5F25"
       }
      }
     ]
@@ -1294,7 +1307,7 @@
    "title": "Practice areas",
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -1304,7 +1317,52 @@
     },
     "sections": [
      {
-      "id": "s_x9wg86r",
+      "id": "s_bjcij1i",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Practice areas",
+       "accent": "",
+       "body": "Harbor & Vale Law advises on family law, property and leases, employment, and wills and estates. Every matter starts with a free first call.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FAF8F3"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_513ipii",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1316,37 +1374,37 @@
       },
       "items": [
        {
-        "id": "i_7ml47dl",
+        "id": "i_moznxm3",
         "title": "Separation and divorce",
         "text": "Financial settlements and child arrangements, by agreement wherever we can.",
         "icon": "heart"
        },
        {
-        "id": "i_6m8hkxt",
+        "id": "i_tw8cx2x",
         "title": "Home purchases and sales · from $1,200",
         "text": "Contracts, searches and completion, handled by one person start to finish.",
         "icon": "home"
        },
        {
-        "id": "i_pcriqny",
+        "id": "i_aa6o9ra",
         "title": "Leases and tenancy disputes",
         "text": "Drafting and reviewing leases, deposits, repairs and notices for tenants and landlords.",
         "icon": "key"
        },
        {
-        "id": "i_7zqvc33",
+        "id": "i_ghfb219",
         "title": "Dismissal and grievances",
         "text": "Advice on unfair dismissal, discrimination and workplace complaints.",
         "icon": "briefcase"
        },
        {
-        "id": "i_3ya71q4",
+        "id": "i_h5vww6k",
         "title": "Settlement agreements · from $450",
         "text": "A clear review of your agreement, often paid for by your employer.",
         "icon": "handshake"
        },
        {
-        "id": "i_p3b5ky0",
+        "id": "i_su4fog7",
         "title": "Wills and probate · wills from $350",
         "text": "Simple and complex wills, powers of attorney and estate administration.",
         "icon": "file"
@@ -1358,8 +1416,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#EFEAE0",
-       "titleColor": "#15233D"
+       "bg": "#EFEAE0"
       },
       "grid": {
        "gapX": 56,
@@ -1367,7 +1424,7 @@
       }
      },
      {
-      "id": "s_xwv7ssc",
+      "id": "s_4vbodh1",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1402,7 +1459,7 @@
    "title": "About the firm",
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -1412,7 +1469,52 @@
     },
     "sections": [
      {
-      "id": "s_x6omkbx",
+      "id": "s_etcv44i",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "About the firm",
+       "accent": "",
+       "body": "Harbor & Vale Law was founded in 2011 by two lawyers who wanted a firm where clients understand every letter they sign.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FAF8F3"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_0u2d3sx",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1423,25 +1525,25 @@
       },
       "items": [
        {
-        "id": "i_3xy2d64",
+        "id": "i_fwjin06",
         "title": "Mara Harbor, partner",
         "text": "Property and leases, employment. Twenty years of practice and a habit of reading the small print aloud.",
         "icon": "scale"
        },
        {
-        "id": "i_ww9cz58",
+        "id": "i_ou3zcgi",
         "title": "Thomas Vale, partner",
         "text": "Family law, wills and estates. Trained mediator, known for keeping difficult talks calm.",
         "icon": "users"
        },
        {
-        "id": "i_ex9dlui",
+        "id": "i_9wrsr8s",
         "title": "Our paralegal team",
         "text": "Three paralegals who prepare your documents and keep you updated every two weeks.",
         "icon": "file"
        },
        {
-        "id": "i_srs5qwm",
+        "id": "i_2jhm5ah",
         "title": "How we work",
         "text": "Plain language, written quotes and one named person for every file.",
         "icon": "handshake"
@@ -1453,12 +1555,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FAF8F3",
-       "titleColor": "#15233D"
+       "bg": "#FAF8F3"
       }
      },
      {
-      "id": "s_5e7rjkk",
+      "id": "s_ay575mk",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -1472,17 +1573,17 @@
       },
       "items": [
        {
-        "id": "i_8cc0449",
+        "id": "i_o82nv6i",
         "title": "Answers within one working day",
         "text": "Every call and email, even when the answer is “we are still waiting”."
        },
        {
-        "id": "i_66nnhas",
+        "id": "i_ctpfyxl",
         "title": "Costs in writing",
         "text": "No new piece of work starts before you have agreed its price."
        },
        {
-        "id": "i_onzxrh7",
+        "id": "i_4n2xwnz",
         "title": "Your own lawyer",
         "text": "The partner you meet first stays on your case to the end."
        }
@@ -1493,8 +1594,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#EFEAE0",
-       "titleColor": "#15233D"
+       "bg": "#EFEAE0"
       },
       "grid": {
        "gapY": 14
@@ -1512,7 +1612,7 @@
    "title": "Contact",
    "doc": {
     "site": {
-     "brand": "#8A6A2A",
+     "brand": "#7B5F25",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Playfair Display",
@@ -1522,7 +1622,52 @@
     },
     "sections": [
      {
-      "id": "s_9dtxytp",
+      "id": "s_03d5goh",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Contact",
+       "accent": "",
+       "body": "Find us at 8 Wharf Street, Suite 3. Call +1 555 0162 on weekdays from 9 am to 6 pm, or write to hello@harbor-law.test.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FAF8F3"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_qbnpzrz",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
@@ -1547,8 +1692,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#EFEAE0",
-       "titleColor": "#15233D"
+       "bg": "#EFEAE0"
       }
      }
     ]

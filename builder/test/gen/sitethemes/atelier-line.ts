@@ -11,8 +11,8 @@ export const atelierLine: SiteSpec = {
     'A small architecture and interior design studio: a boxed header, an editorial hero with a house drawing, the services in a divided list, a full-bleed interior, the process in a zigzag, a client quote and a split call to action. Outfit and Inter, self-hosted.',
   tags: ['Architecture', 'Portfolio', 'Business', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Architecture and interiors',
-  site: { brand: '#A8492A', fontPair: 'modern', corners: 'sharp', headingFont: 'Outfit', headingWeight: 500, bodyFont: 'Inter', bodyWeight: 400 },
-  colors: { paper: '#F6F4EF', cream: '#E7E4DD', deep: '#24262A', ink: '#1F2124', text: '#34373B', muted: '#676A6E', line: '#D3CFC6' },
+  site: { brand: '#A24628', fontPair: 'modern', corners: 'sharp', headingFont: 'Outfit', headingWeight: 500, bodyFont: 'Inter', bodyWeight: 400 },
+  colors: { paper: '#F6F4EF', cream: '#E7E4DD', deep: '#24262A', ink: '#1F2124', text: '#34373B', muted: '#5C5F63', line: '#D3CFC6' },
   fonts: {
     heading: { family: 'Outfit', file: 'outfit.woff2', weight: '300 700' },
     body: { family: 'Inter', file: 'inter.woff2', weight: '300 700' },

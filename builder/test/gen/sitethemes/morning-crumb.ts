@@ -11,7 +11,7 @@ export const morningCrumb: SiteSpec = {
     'A neighbourhood bakery and café: a centred bistro header with opening hours, a split hero with a portrait illustration, the daily bakes next to the counter, the bakers’ story on a card over a wide picture, a starred review and a cake order form. Fraunces and Figtree, self-hosted.',
   tags: ['Food', 'Bakery', 'Cafe', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Sourdough, pastries and good coffee',
-  site: { brand: '#B5523F', fontPair: 'elegant', corners: 'round', headingFont: 'Fraunces', headingWeight: 600, bodyFont: 'Figtree', bodyWeight: 400 },
+  site: { brand: '#A14837', fontPair: 'elegant', corners: 'round', headingFont: 'Fraunces', headingWeight: 600, bodyFont: 'Figtree', bodyWeight: 400 },
   colors: { paper: '#FFFBF2', cream: '#F7EBD3', deep: '#3A2620', ink: '#3A2620', text: '#4A3A33', muted: '#7A665B', line: '#E8D9BE' },
   fonts: {
     heading: { family: 'Fraunces', file: 'fraunces.woff2', weight: '300 700' },

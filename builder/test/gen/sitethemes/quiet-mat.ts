@@ -11,7 +11,7 @@ export const quietMat: SiteSpec = {
     'A calm yoga and pilates studio: a floating announcement capsule, a split hero with a framed photo, the classes in three columns, the studio beside a short list, a big centred review and an intro offer card. Newsreader and Figtree, self-hosted.',
   tags: ['Fitness', 'Health', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Yoga and pilates for every body',
-  site: { brand: '#A9553A', fontPair: 'elegant', corners: 'round', headingFont: 'Newsreader', headingWeight: 500, bodyFont: 'Figtree', bodyWeight: 400 },
+  site: { brand: '#994D33', fontPair: 'elegant', corners: 'round', headingFont: 'Newsreader', headingWeight: 500, bodyFont: 'Figtree', bodyWeight: 400 },
   colors: { paper: '#F8F2E7', cream: '#E4E8D7', deep: '#3A3527', ink: '#3A3323', text: '#4A4535', muted: '#6C6754', line: '#DCD3BF' },
   fonts: {
     heading: { family: 'Newsreader', file: 'newsreader.woff2', weight: '300 700' },

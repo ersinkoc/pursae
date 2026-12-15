@@ -47,7 +47,8 @@ type wbThemePartsView struct {
 	// (no part, no wrapper, no default markup), only Main between its head and footer hooks.
 	Canvas bool
 	// NoHeader / NoFooter: the page chose no header / footer (PageSettings.Header / Footer
-	// "none"): the theme prints neither that part nor its default.
+	// "none"), or the main template has its own menu or footer section and no such template is
+	// published: the theme prints neither that part nor its default.
 	NoHeader, NoFooter bool
 	// HeaderClass: classes added to div.wb-part-header by the site layout's region settings
 	// (wb-part-sticky, wb-part-overlay; webbuilder.LayoutSettings).

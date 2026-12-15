@@ -27,7 +27,8 @@ function tone(s: Section, spec: SiteSpec, band: Band) {
   const c = spec.colors
   const bg = { paper: c.paper, cream: c.cream, deep: c.deep, brand: spec.site.brand }[band]
   const palette: Section['style']['palette'] = band === 'brand' ? 'brand' : band === 'deep' || spec.dark ? 'dark' : 'light'
-  s.style = { ...s.style, palette, bg, titleColor: palette === 'light' ? c.ink : undefined }
+  // No titleColor: designs with a dark panel or an accent line read it in place of their own colour.
+  s.style = { ...s.style, palette, bg }
 }
 
 /** A section from a block: the design's own sample, then the block's copy and band. */
@@ -56,6 +57,26 @@ export function sectionOf(spec: SiteSpec, b: Block): Section {
   if (b.align) s.style.align = b.align
   if (b.padding !== undefined) s.style.padding = b.padding
   return s
+}
+
+/**
+ * Every page has one h1, and in the builder only a hero writes one: a page that does not start with a
+ * hero opens with a plain one (the page's title and intro); a leading text block becomes that hero.
+ */
+export function headed(list: Block[], title: string, intro: string): Block[] {
+  if (list.some((b) => b.kind === 'hero')) return list
+  const [first, ...rest] = list
+  const lead = first?.kind === 'text' ? first : undefined
+  const c = lead?.content ?? {}
+  const hero: Block = {
+    kind: 'hero',
+    design: 'minimal',
+    band: lead?.band ?? 'paper',
+    align: lead?.align,
+    content: { eyebrow: '', title: String(c.title ?? title), accent: '', body: String(c.body ?? intro), primary: '', secondary: '' },
+    items: [],
+  }
+  return [hero, ...(lead ? rest : list)]
 }
 
 function build(spec: SiteSpec) {
@@ -90,9 +111,9 @@ function build(spec: SiteSpec) {
       tpl('single-page', 'single-page', 'Single page', ['include/singular/page'], doc(star('single', 'single-page'))),
       tpl('archive', 'archive', 'Archive', ['include/archive'], doc(star('archive'))),
       tpl('search-results', 'search-results', 'Search results', ['include/archive/search'], doc(star('search'))),
-      tpl('error-404', 'error-404', '404 page', ['include/404'], blocks(spec.notFound)),
+      tpl('error-404', 'error-404', '404 page', ['include/404'], blocks(headed(spec.notFound, 'Page not found', ''))),
     ],
-    pages: spec.pages.map((p) => ({ key: p.key, slug: p.slug, title: p.title, doc: blocks(p.blocks), page: { layout: 'site' } })),
+    pages: spec.pages.map((p) => ({ key: p.key, slug: p.slug, title: p.title, doc: blocks(headed(p.blocks, p.title, p.intro)), page: { layout: 'site' } })),
   }
 }
 
@@ -317,6 +338,8 @@ function manifest(spec: SiteSpec) {
   }
 }
 
+const MARK = 'original illustrations made for this theme'
+
 function readme(spec: SiteSpec) {
   const fams = [...new Set([spec.fonts.heading.family, spec.fonts.body.family])].join(' and ')
   return `# ${spec.name}
@@ -330,7 +353,7 @@ and assets/style.css show the same content in the theme's colours and type.
 
 ${spec.readme}
 
-Fonts: ${fams} (SIL Open Font License), self-hosted. Artwork: original illustrations made for this theme,
+Fonts: ${fams} (SIL Open Font License), self-hosted. Artwork: ${MARK},
 dedicated to the public domain (CC0).
 `
 }
@@ -351,7 +374,55 @@ function fontSource(file: string): string {
  */
 const PLACEHOLDERS = ['images.unsplash.com', 'Customer name', 'Job title, company', 'A clear headline', 'Your site', 'Lorem ipsum', 'example.com']
 
+/** WCAG contrast ratio of two #rrggbb colours. */
+export function contrast(a: string, b: string) {
+  const lum = (hex: string) => {
+    const n = parseInt(hex.replace('#', ''), 16)
+    const ch = [n >> 16, (n >> 8) & 255, n & 255].map((v) => {
+      const x = v / 255
+      return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4
+    })
+    return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2]
+  }
+  const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p)
+  return (x + 0.05) / (y + 0.05)
+}
+
+/**
+ * The palette must read (WCAG AA for body text, 4.5:1): the theme's text colours on its paper and band,
+ * white button text on the brand colour. Dark themes put their light text on the same pairs.
+ */
+function checkPalette(spec: SiteSpec) {
+  const c = spec.colors
+  const pairs: [string, string, string, number][] = [
+    ['ink', c.ink, 'paper', 7],
+    ['text', c.text, 'paper', 4.5],
+    ['muted', c.muted, 'paper', 4.5],
+    ['text', c.text, 'cream', 4.5],
+    ['muted', c.muted, 'cream', 4.5],
+    ['#ffffff', '#ffffff', 'brand', 4.5],
+  ]
+  // Eyebrows, links and accent lines are written in the brand colour on the light bands.
+  if (!spec.dark) pairs.push(['brand', spec.site.brand, 'paper', 4.5], ['brand', spec.site.brand, 'cream', 4.5])
+  // The builder's palettes (data.ts › palette): grey secondary text on the light bands, 82% white on the
+  // brand band, light grey on the dark one.
+  const over = (hex: string, a: number, on: string) => {
+    const [f, b] = [hex, on].map((h) => parseInt(h.replace('#', ''), 16))
+    const ch = (sh: number) => Math.round(((f >> sh) & 255) * a + ((b >> sh) & 255) * (1 - a))
+    return '#' + [16, 8, 0].map((sh) => ch(sh).toString(16).padStart(2, '0')).join('')
+  }
+  pairs.push(['white 82%', over('#ffffff', 0.82, spec.site.brand), 'brand', 4.5], ['#9ca1ab', '#9ca1ab', 'deep', 4.5])
+  if (!spec.dark) pairs.push(['#5b616c', '#5b616c', 'paper', 4.5], ['#5b616c', '#5b616c', 'cream', 4.5])
+  const bg: Record<string, string> = { paper: c.paper, cream: c.cream, brand: spec.site.brand, deep: c.deep }
+  const bad = pairs
+    .map(([name, fg, on, min]) => ({ name, on, min, r: contrast(fg, bg[on]) }))
+    .filter((p) => p.r < p.min)
+    .map((p) => `${p.name} on ${p.on} ${p.r.toFixed(2)}:1 (needs ${p.min}:1)`)
+  if (bad.length) throw new Error(`${spec.slug}: colours too close: ${bad.join('; ')}`)
+}
+
 function check(spec: SiteSpec, parts: string) {
+  checkPalette(spec)
   for (const p of PLACEHOLDERS) if (parts.includes(p)) throw new Error(`${spec.slug}: the parts still contain the sample text ${JSON.stringify(p)}; set that field in the spec`)
   for (const m of parts.matchAll(/\{\{media:([a-z0-9-]+)\}\}/g)) if (!spec.media.some((x) => x.id === m[1])) throw new Error(`${spec.slug}: {{media:${m[1]}}} is not in media`)
   for (const m of spec.media) if (!fs.existsSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'sitethemes', 'art', spec.slug, `${m.id}.svg`))) throw new Error(`${spec.slug}: no art/${spec.slug}/${m.id}.svg`)
@@ -360,8 +431,10 @@ function check(spec: SiteSpec, parts: string) {
 function write(spec: SiteSpec) {
   const dir = path.join(THEMES, spec.slug)
   // A slug of a theme the repository already ships (the older library themes) would be overwritten.
+  // This generator's own themes say so in their readme (MARK); any other tracked folder is someone else's.
   const tracked = execFileSync('git', ['ls-files', '--', dir], { cwd: THEMES, encoding: 'utf8' }).trim()
-  if (tracked) throw new Error(`${spec.slug}: library/themes/${spec.slug} is a theme the repository already has; pick another slug`)
+  const ours = fs.existsSync(path.join(dir, 'readme.md')) && fs.readFileSync(path.join(dir, 'readme.md'), 'utf8').includes(MARK)
+  if (tracked && !ours) throw new Error(`${spec.slug}: library/themes/${spec.slug} is a theme the repository already has; pick another slug`)
   const put = (rel: string, body: string) => {
     fs.mkdirSync(path.dirname(path.join(dir, rel)), { recursive: true })
     fs.writeFileSync(path.join(dir, rel), body)
@@ -388,5 +461,22 @@ it('writes the native library themes', () => {
   const only = process.env.SITE_THEME
   const list = only ? SITE_THEMES.filter((s) => s.slug === only) : SITE_THEMES
   if (only && !list.length) throw new Error(`no theme spec with the slug ${only}`)
-  for (const spec of list) write(spec)
+  // Ids come from Math.random: seed it from the slug so a theme regenerates to the same file.
+  const random = Math.random
+  try {
+    for (const spec of list) {
+      let h = 2166136261
+      for (const ch of spec.slug) h = Math.imul(h ^ ch.charCodeAt(0), 16777619)
+      let t = h >>> 0
+      Math.random = () => {
+        t = (t + 0x6d2b79f5) >>> 0
+        let r = Math.imul(t ^ (t >>> 15), 1 | t)
+        r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r
+        return ((r ^ (r >>> 14)) >>> 0) / 4294967296
+      }
+      write(spec)
+    }
+  } finally {
+    Math.random = random
+  }
 })

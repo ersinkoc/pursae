@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_uy76d7j",
+      "id": "s_cl7ppwj",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -43,7 +43,7 @@
       }
      },
      {
-      "id": "s_bphg5hn",
+      "id": "s_hfl3sgs",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -62,12 +62,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       }
      },
      {
-      "id": "s_izuxgc1",
+      "id": "s_yqukakl",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -82,7 +81,7 @@
       }
      },
      {
-      "id": "s_seuv3g3",
+      "id": "s_6zk2sjr",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -116,7 +115,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -126,7 +125,7 @@
     },
     "sections": [
      {
-      "id": "s_ibnfl0l",
+      "id": "s_g7413c5",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -153,17 +152,17 @@
       },
       "items": [
        {
-        "id": "i_ey1i499",
+        "id": "i_szf5vsl",
         "title": "Classes of 12 or fewer",
         "text": ""
        },
        {
-        "id": "i_j9em1an",
+        "id": "i_n34jl9v",
         "title": "Mats and props provided",
         "text": ""
        },
        {
-        "id": "i_z8vpjcb",
+        "id": "i_vlm42ev",
         "title": "Beginners welcome",
         "text": ""
        }
@@ -174,15 +173,14 @@
        "padding": 96,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#E4E8D7",
-       "titleColor": "#3A3323"
+       "bg": "#E4E8D7"
       },
       "bg": {
        "decor": "none"
       }
      },
      {
-      "id": "s_y9wxcgp",
+      "id": "s_dzfzkjs",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -194,19 +192,19 @@
       },
       "items": [
        {
-        "id": "i_nhp2bza",
+        "id": "i_nekyz1e",
         "title": "Yoga for beginners",
         "text": "Slow, clear and friendly. Learn the basic shapes and how to breathe through them.",
         "icon": "leaf"
        },
        {
-        "id": "i_f62jwaj",
+        "id": "i_9dxgwrq",
         "title": "Vinyasa flow",
         "text": "A steady, moving practice linked to the breath. Expect to warm up.",
         "icon": "sun"
        },
        {
-        "id": "i_1km6gq9",
+        "id": "i_iybaf7x",
         "title": "Reformer pilates",
         "text": "Small groups on the reformer for core strength, posture and long muscles.",
         "icon": "activity"
@@ -218,8 +216,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "grid": {
        "iconSize": 64,
@@ -228,7 +225,7 @@
       }
      },
      {
-      "id": "s_u62gha4",
+      "id": "s_5r2ispw",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -241,19 +238,19 @@
       },
       "items": [
        {
-        "id": "i_9o3m5r5",
+        "id": "i_cvs6tjx",
         "title": "Everything provided",
         "text": "Mats, blocks, straps and bolsters are cleaned after every class.",
         "icon": "check"
        },
        {
-        "id": "i_yi7zjpp",
+        "id": "i_xj4triz",
         "title": "Prenatal yoga",
         "text": "A gentle Saturday class for every trimester, led by a trained doula.",
         "icon": "heart"
        },
        {
-        "id": "i_ahzgfjb",
+        "id": "i_82m9njd",
         "title": "Showers and tea",
         "text": "Stay a little longer with a cup of ginger tea in the lounge.",
         "icon": "coffee"
@@ -265,8 +262,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#E4E8D7",
-       "titleColor": "#3A3323"
+       "bg": "#E4E8D7"
       },
       "grid": {
        "gapX": 28,
@@ -275,7 +271,7 @@
       }
      },
      {
-      "id": "s_7wd4e6o",
+      "id": "s_h9j8or6",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -295,7 +291,7 @@
       }
      },
      {
-      "id": "s_nrwgc3b",
+      "id": "s_u7rs5qd",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -315,8 +311,7 @@
        "padding": 88,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#E4E8D7",
-       "titleColor": "#3A3323"
+       "bg": "#E4E8D7"
       }
      }
     ]
@@ -332,7 +327,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -342,7 +337,7 @@
     },
     "sections": [
      {
-      "id": "s_510wpuq",
+      "id": "s_tvswt2s",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -352,7 +347,7 @@
       },
       "items": [
        {
-        "id": "c_i7b9twa",
+        "id": "c_l3ot81h",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -361,7 +356,7 @@
         }
        },
        {
-        "id": "c_nfjy7j2",
+        "id": "c_mybzcq3",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -380,8 +375,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "boxed",
@@ -419,7 +413,7 @@
       }
      },
      {
-      "id": "s_iruqsg9",
+      "id": "s_3p20kr5",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -429,7 +423,7 @@
       },
       "items": [
        {
-        "id": "c_a3d4hyi",
+        "id": "c_u0rhuvl",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -439,13 +433,13 @@
         }
        },
        {
-        "id": "c_1sfhy9y",
+        "id": "c_6bnx48d",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_84jyx51",
+        "id": "c_wkizwoc",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -455,19 +449,19 @@
         }
        },
        {
-        "id": "c_6p7xehv",
+        "id": "c_55ubisg",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_1yyqyov",
+        "id": "c_13274pb",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_ot4ldgq",
+        "id": "c_reh4aza",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -479,8 +473,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "boxed",
@@ -530,7 +523,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -540,7 +533,7 @@
     },
     "sections": [
      {
-      "id": "s_s8cljpy",
+      "id": "s_zt0gnoh",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -550,7 +543,7 @@
       },
       "items": [
        {
-        "id": "c_jop6rwj",
+        "id": "c_75c725h",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -565,8 +558,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "boxed",
@@ -604,7 +596,7 @@
       }
      },
      {
-      "id": "s_qp27llf",
+      "id": "s_c2p4sco",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -614,7 +606,7 @@
       },
       "items": [
        {
-        "id": "c_xf05hh9",
+        "id": "c_339gom5",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -624,13 +616,13 @@
         }
        },
        {
-        "id": "c_gypie5r",
+        "id": "c_atna003",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_qje197x",
+        "id": "c_s9allpm",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -642,8 +634,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "boxed",
@@ -693,7 +684,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -703,7 +694,7 @@
     },
     "sections": [
      {
-      "id": "s_50spauf",
+      "id": "s_ladrtmx",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -713,7 +704,7 @@
       },
       "items": [
        {
-        "id": "c_fa1j27a",
+        "id": "c_j4n000v",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -721,7 +712,7 @@
         }
        },
        {
-        "id": "c_l87ju1i",
+        "id": "c_z0ei7kb",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -733,8 +724,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "boxed",
@@ -772,7 +762,7 @@
       }
      },
      {
-      "id": "s_ft4gy7g",
+      "id": "s_panvwqq",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -791,11 +781,11 @@
       },
       "items": [
        {
-        "id": "c_94j6ao8",
+        "id": "c_9db0g0m",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_71oy5u2",
+         "id": "s_mnrg9x8",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -805,7 +795,7 @@
          },
          "items": [
           {
-           "id": "c_6m79a8y",
+           "id": "c_qzed77v",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -815,7 +805,7 @@
            }
           },
           {
-           "id": "c_fdvoth3",
+           "id": "c_qxz4aog",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -826,7 +816,7 @@
            }
           },
           {
-           "id": "c_nhhqkp6",
+           "id": "c_ojb53fh",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -835,7 +825,7 @@
            }
           },
           {
-           "id": "c_jsrez01",
+           "id": "c_kscozqv",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -893,8 +883,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "full",
@@ -944,7 +933,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -954,7 +943,7 @@
     },
     "sections": [
      {
-      "id": "s_0do9q2r",
+      "id": "s_tlzcyiq",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -964,7 +953,7 @@
       },
       "items": [
        {
-        "id": "c_90hc7rz",
+        "id": "c_95e9iss",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -973,7 +962,7 @@
         }
        },
        {
-        "id": "c_dxcq6vg",
+        "id": "c_k1rm5ur",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -988,8 +977,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1027,7 +1015,7 @@
       }
      },
      {
-      "id": "s_kmljl8k",
+      "id": "s_3lg0d1h",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1046,11 +1034,11 @@
       },
       "items": [
        {
-        "id": "c_8qdbtr1",
+        "id": "c_z0d8uij",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_bn45gkf",
+         "id": "s_aflfnh2",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1060,7 +1048,7 @@
          },
          "items": [
           {
-           "id": "c_ouarxjn",
+           "id": "c_ixab2e6",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1070,7 +1058,7 @@
            }
           },
           {
-           "id": "c_zk7vdlk",
+           "id": "c_in0lj4v",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1081,7 +1069,7 @@
            }
           },
           {
-           "id": "c_nu91971",
+           "id": "c_gwdmquf",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1090,7 +1078,7 @@
            }
           },
           {
-           "id": "c_fapvcmw",
+           "id": "c_tounxer",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1148,8 +1136,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       },
       "box": {
        "contentWidth": "full",
@@ -1199,7 +1186,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -1209,27 +1196,52 @@
     },
     "sections": [
      {
-      "id": "s_l9vvuyb",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_trkxppr",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This mat is empty",
-       "body": "The page you were looking for has rolled up and left. Take a breath and try again."
+       "accent": "",
+       "body": "The page you were looking for has rolled up and left. Take a breath and try again.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_v6k2btv",
+      "id": "s_np1i91d",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1248,7 +1260,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#A9553A"
+       "bg": "#994D33"
       }
      }
     ]
@@ -1262,7 +1274,7 @@
    "title": "Classes",
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -1272,7 +1284,52 @@
     },
     "sections": [
      {
-      "id": "s_ki1nrfa",
+      "id": "s_s85g2ru",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Classes",
+       "accent": "",
+       "body": "Quiet Mat teaches yoga for beginners, vinyasa flow, reformer pilates and prenatal yoga in small groups. Every class can be adapted to how you feel that day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F2E7"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_9p7vx0d",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1285,25 +1342,25 @@
       },
       "items": [
        {
-        "id": "i_tl2no4b",
+        "id": "i_3p9aiyi",
         "title": "Yoga for beginners",
         "text": "The basics, taught slowly. Perfect if you have never been to a class.",
         "icon": "leaf"
        },
        {
-        "id": "i_se3ws5n",
+        "id": "i_1t1c60i",
         "title": "Vinyasa flow",
         "text": "Breath-led sequences that build heat, balance and focus.",
         "icon": "sun"
        },
        {
-        "id": "i_prdewws",
+        "id": "i_ibn4i42",
         "title": "Reformer pilates · 50 min",
         "text": "Up to six people on the machines for strength and control.",
         "icon": "activity"
        },
        {
-        "id": "i_v9kf076",
+        "id": "i_sszid46",
         "title": "Prenatal yoga",
         "text": "Gentle movement and breathing for every trimester.",
         "icon": "heart"
@@ -1315,8 +1372,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#E4E8D7",
-       "titleColor": "#3A3323"
+       "bg": "#E4E8D7"
       },
       "grid": {
        "gapX": 28,
@@ -1325,7 +1381,7 @@
       }
      },
      {
-      "id": "s_or226cm",
+      "id": "s_crv2llo",
       "kind": "faq",
       "name": "FAQ",
       "hidden": false,
@@ -1336,22 +1392,22 @@
       },
       "items": [
        {
-        "id": "i_5cv21ho",
+        "id": "i_rtvr4xd",
         "title": "Do I need any experience?",
         "text": "No. Start with Yoga for beginners and your teacher will show you every shape step by step."
        },
        {
-        "id": "i_u2djuik",
+        "id": "i_ylahx99",
         "title": "What should I bring?",
         "text": "Comfortable clothes and a water bottle. We provide mats, props and towels."
        },
        {
-        "id": "i_pz8lg1g",
+        "id": "i_k7vvym5",
         "title": "When should I arrive?",
         "text": "Ten minutes before class, so we can say hello and set up your space."
        },
        {
-        "id": "i_yev29m9",
+        "id": "i_891bkjh",
         "title": "Is reformer pilates safe with an injury?",
         "text": "Often yes. Tell us when you book and the teacher will adapt the exercises for you."
        }
@@ -1362,8 +1418,7 @@
        "padding": 112,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#F8F2E7",
-       "titleColor": "#3A3323"
+       "bg": "#F8F2E7"
       }
      }
     ]
@@ -1378,7 +1433,7 @@
    "title": "Timetable",
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -1388,7 +1443,52 @@
     },
     "sections": [
      {
-      "id": "s_hmm4pb4",
+      "id": "s_dtcw0tw",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Timetable",
+       "accent": "",
+       "body": "Classes run every day from 7 am. Book online up to two weeks ahead; spaces open at noon each day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F2E7"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_kkfcebz",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -1399,27 +1499,27 @@
       },
       "items": [
        {
-        "id": "i_rsi6waa",
+        "id": "i_mloz3ln",
         "title": "Monday & Wednesday",
         "text": "7:00 Vinyasa flow · 12:15 Reformer pilates · 18:30 Yoga for beginners"
        },
        {
-        "id": "i_uhnbpce",
+        "id": "i_606p6ob",
         "title": "Tuesday & Thursday",
         "text": "7:00 Reformer pilates · 17:30 Reformer pilates · 19:00 Vinyasa flow"
        },
        {
-        "id": "i_fd3p4m4",
+        "id": "i_pejxmku",
         "title": "Friday",
         "text": "7:00 Vinyasa flow · 12:15 Yoga for beginners · 18:00 Candlelit slow flow"
        },
        {
-        "id": "i_wdrghpz",
+        "id": "i_l43spt8",
         "title": "Saturday",
         "text": "9:00 Vinyasa flow · 10:30 Prenatal yoga · 12:00 Reformer pilates"
        },
        {
-        "id": "i_k5tul2r",
+        "id": "i_vlejvic",
         "title": "Sunday",
         "text": "9:30 Yoga for beginners · 11:00 Slow flow and rest"
        }
@@ -1436,7 +1536,7 @@
       }
      },
      {
-      "id": "s_0p9sx3d",
+      "id": "s_9lv4hmq",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1455,7 +1555,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#A9553A"
+       "bg": "#994D33"
       }
      }
     ]
@@ -1470,7 +1570,7 @@
    "title": "Book",
    "doc": {
     "site": {
-     "brand": "#A9553A",
+     "brand": "#994D33",
      "fontPair": "elegant",
      "corners": "round",
      "headingFont": "Newsreader",
@@ -1480,7 +1580,52 @@
     },
     "sections": [
      {
-      "id": "s_fvqe469",
+      "id": "s_q78m2uk",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Book",
+       "accent": "",
+       "body": "Book a single class or start the intro offer: two weeks of unlimited classes for $39. Cancel up to 12 hours before class at no cost.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F2E7"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_87pcy5b",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
@@ -1504,8 +1649,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#E4E8D7",
-       "titleColor": "#3A3323"
+       "bg": "#E4E8D7"
       }
      }
     ]

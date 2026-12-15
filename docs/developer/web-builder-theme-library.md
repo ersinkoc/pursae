@@ -140,6 +140,16 @@ Add `"web_builder": "web-builder/parts.json"` to the package's `theme.json` and 
   - `assets/screenshot.png` is the front page after a real import: import the theme on a local site, then
     `node test/gen/sitethemes/shoot.mjs <slug> <site URL>`.
   - A new theme is listed in `library/embed.go`.
+- The quality gate. The generators refuse a palette whose text does not read (WCAG AA, 4.5:1) with the
+  colours the builder actually uses: grey secondary text on the light bands, 82% white on the brand band,
+  the brand colour as eyebrow and link text. Every page opens with a hero, the only section that writes an h1.
+  On a live local site, `test/gen/sitethemes/audit.mjs` imports each theme and opens its front page, the
+  pages its menu links, a search and a missing page at 1280 and 390 pixels wide. It reports text contrast
+  against the colour behind it, pictures that do not load or have no alt, links, buttons and form fields
+  without a name, the h1, a page wider than the screen, empty sections, the design library's sample text,
+  console errors and failed requests, and fails on any of them (a skipped heading level is a warning):
+  `WB_LOGIN_CMD='wpgo user login-link admin' node test/gen/sitethemes/audit.mjs http://localhost:8080 /tmp/audit fernwood …`.
+  Turn Pursae Forum on first for the forum themes: their menus link the forum.
 
 The package validator checks the manifest key (a `.json` file under `web-builder/`); the parts file is checked
 when the theme is listed in the editor, and a theme whose file is invalid shows its error on its card.

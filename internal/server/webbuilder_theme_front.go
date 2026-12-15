@@ -118,6 +118,13 @@ func (s *Server) wbThemeParts(c *gin.Context, v *siteView) *wbThemeParts {
 			}
 			out.view.NoFooter = hide
 		}
+		// A main template with its own menu or footer section is drawn in the editor as the whole
+		// page, so the theme's minimal header and footer stay out, as around a page with its own
+		// (DefaultPageLayout). Published header, footer and layout templates still show.
+		if main != nil && main.template && wbDocCanvas(main.doc) {
+			out.view.NoHeader = out.view.NoHeader || header == nil
+			out.view.NoFooter = out.view.NoFooter || footer == nil
+		}
 	}
 	// A site layout filling both regions is filled once.
 	var layoutFilled map[int64]wbFilled

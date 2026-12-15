@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_e5112ha",
+      "id": "s_qubbuwh",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -45,12 +45,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       }
      },
      {
-      "id": "s_smrokbr",
+      "id": "s_p7rqs12",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -65,7 +64,7 @@
       }
      },
      {
-      "id": "s_ii9hazl",
+      "id": "s_nwiryne",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -99,7 +98,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -109,7 +108,7 @@
     },
     "sections": [
      {
-      "id": "s_5gjfyo2",
+      "id": "s_7e2su8t",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -136,17 +135,17 @@
       },
       "items": [
        {
-        "id": "i_p6gp7f5",
+        "id": "i_cejxidj",
         "title": "Weddings",
         "text": ""
        },
        {
-        "id": "i_k10g4fa",
+        "id": "i_sbbuhhk",
         "title": "Portraits",
         "text": ""
        },
        {
-        "id": "i_j2g9pye",
+        "id": "i_a9jkbq3",
         "title": "Travel stories",
         "text": ""
        }
@@ -164,7 +163,7 @@
       }
      },
      {
-      "id": "s_8siyf68",
+      "id": "s_e7wf42k",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -176,19 +175,19 @@
       },
       "items": [
        {
-        "id": "i_axlyfzo",
+        "id": "i_ipo7tp5",
         "title": "Inês & Tomás",
         "text": "Wedding · Alentejo",
         "image": "{{media:wedding}}"
        },
        {
-        "id": "i_9akyco6",
+        "id": "i_lqlx1iy",
         "title": "The northern coast",
         "text": "Travel story · Galicia",
         "image": "{{media:coast}}"
        },
        {
-        "id": "i_ge4opk1",
+        "id": "i_dymvub1",
         "title": "Lake at dusk",
         "text": "Landscape · Serra da Estrela",
         "image": "{{media:hero}}"
@@ -200,8 +199,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "grid": {
        "gapX": 28,
@@ -209,7 +207,7 @@
       }
      },
      {
-      "id": "s_ykujgy4",
+      "id": "s_9oc2qcm",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -230,12 +228,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#ECEAE6",
-       "titleColor": "#1F1E1C"
+       "bg": "#ECEAE6"
       }
      },
      {
-      "id": "s_ld4xcbq",
+      "id": "s_73br9w4",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -246,22 +243,22 @@
       },
       "items": [
        {
-        "id": "i_fx5vw96",
+        "id": "i_3a7vxg8",
         "title": "Write to me",
         "text": "Tell me the date, the place and a little about you. I reply within two days."
        },
        {
-        "id": "i_w3yybzb",
+        "id": "i_zn1ficv",
         "title": "A short call",
         "text": "We talk through the plan, the light and the moments you care about most."
        },
        {
-        "id": "i_r3ruzab",
+        "id": "i_d1ex8mq",
         "title": "The shoot",
         "text": "I photograph quietly and mostly unposed, so the pictures look like you."
        },
        {
-        "id": "i_t1lizoh",
+        "id": "i_n6tjegf",
         "title": "Your gallery",
         "text": "A private online gallery of edited photographs, ready to download and print."
        }
@@ -278,7 +275,7 @@
       }
      },
      {
-      "id": "s_s253lzj",
+      "id": "s_etzpk0e",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -295,12 +292,11 @@
        "padding": 112,
        "titleSize": 40,
        "hideOn": [],
-       "bg": "#ECEAE6",
-       "titleColor": "#1F1E1C"
+       "bg": "#ECEAE6"
       }
      },
      {
-      "id": "s_o8smtns",
+      "id": "s_xhjfuao",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -320,7 +316,7 @@
        "padding": 48,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#A4532E"
+       "bg": "#9A4E2B"
       }
      }
     ]
@@ -336,7 +332,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -346,7 +342,7 @@
     },
     "sections": [
      {
-      "id": "s_j2cbder",
+      "id": "s_xbzogiz",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -356,7 +352,7 @@
       },
       "items": [
        {
-        "id": "c_6i7u81n",
+        "id": "c_io52ytx",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -365,7 +361,7 @@
         }
        },
        {
-        "id": "c_6c5syi3",
+        "id": "c_1kkx0o3",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -384,8 +380,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -423,7 +418,7 @@
       }
      },
      {
-      "id": "s_crv9qzy",
+      "id": "s_4or78uq",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -433,7 +428,7 @@
       },
       "items": [
        {
-        "id": "c_qex09xw",
+        "id": "c_cvmbbya",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -443,13 +438,13 @@
         }
        },
        {
-        "id": "c_mu4brms",
+        "id": "c_7iepj3s",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_zghjgw1",
+        "id": "c_j3w95vf",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -459,19 +454,19 @@
         }
        },
        {
-        "id": "c_onofm58",
+        "id": "c_497r535",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_924x0ii",
+        "id": "c_x0hxe67",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_gtcsaa1",
+        "id": "c_jy75l65",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -483,8 +478,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -534,7 +528,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -544,7 +538,7 @@
     },
     "sections": [
      {
-      "id": "s_zhkq4np",
+      "id": "s_45ajd3c",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -554,7 +548,7 @@
       },
       "items": [
        {
-        "id": "c_xaoyo5s",
+        "id": "c_7pr5eat",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -569,8 +563,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -608,7 +601,7 @@
       }
      },
      {
-      "id": "s_vpza7hg",
+      "id": "s_nthvfs0",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -618,7 +611,7 @@
       },
       "items": [
        {
-        "id": "c_bek8wyp",
+        "id": "c_1v6k0uy",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -628,13 +621,13 @@
         }
        },
        {
-        "id": "c_xcsevj0",
+        "id": "c_yrsrddm",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_nei1p8v",
+        "id": "c_cb8nt73",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -646,8 +639,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -697,7 +689,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -707,7 +699,7 @@
     },
     "sections": [
      {
-      "id": "s_3n4zypy",
+      "id": "s_bq2cfq3",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -717,7 +709,7 @@
       },
       "items": [
        {
-        "id": "c_7c7m3oe",
+        "id": "c_ioso7uh",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -725,7 +717,7 @@
         }
        },
        {
-        "id": "c_96e293t",
+        "id": "c_aoadzbc",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -737,8 +729,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -776,7 +767,7 @@
       }
      },
      {
-      "id": "s_wjyaejk",
+      "id": "s_wlrkw5p",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -795,11 +786,11 @@
       },
       "items": [
        {
-        "id": "c_42ku2h9",
+        "id": "c_ar77964",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_i1hzyjr",
+         "id": "s_am02244",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -809,7 +800,7 @@
          },
          "items": [
           {
-           "id": "c_w3wjof9",
+           "id": "c_3hw6bmy",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -819,7 +810,7 @@
            }
           },
           {
-           "id": "c_ixw8kwa",
+           "id": "c_h7veolf",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -830,7 +821,7 @@
            }
           },
           {
-           "id": "c_lfvh9p1",
+           "id": "c_6azcvyn",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -839,7 +830,7 @@
            }
           },
           {
-           "id": "c_99pwipu",
+           "id": "c_7lhqbv6",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -897,8 +888,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "full",
@@ -948,7 +938,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -958,7 +948,7 @@
     },
     "sections": [
      {
-      "id": "s_l1d3pg4",
+      "id": "s_dsp5rhh",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -968,7 +958,7 @@
       },
       "items": [
        {
-        "id": "c_pke1pl8",
+        "id": "c_e0i2dp9",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -977,7 +967,7 @@
         }
        },
        {
-        "id": "c_9p4xu32",
+        "id": "c_ikkj774",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -992,8 +982,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1031,7 +1020,7 @@
       }
      },
      {
-      "id": "s_6t7wx8x",
+      "id": "s_s3zi3f5",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1050,11 +1039,11 @@
       },
       "items": [
        {
-        "id": "c_plfmkbo",
+        "id": "c_3odq8wm",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_l55zgk1",
+         "id": "s_9ocmwk0",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1064,7 +1053,7 @@
          },
          "items": [
           {
-           "id": "c_sfr2yuz",
+           "id": "c_zinnc8s",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1074,7 +1063,7 @@
            }
           },
           {
-           "id": "c_ds7wjke",
+           "id": "c_u10uu0p",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1085,7 +1074,7 @@
            }
           },
           {
-           "id": "c_6t8qcwz",
+           "id": "c_76qar10",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1094,7 +1083,7 @@
            }
           },
           {
-           "id": "c_h8j4ypx",
+           "id": "c_30zd575",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1152,8 +1141,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "box": {
        "contentWidth": "full",
@@ -1203,7 +1191,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -1213,27 +1201,52 @@
     },
     "sections": [
      {
-      "id": "s_db2jwaq",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_fb53jiy",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Out of frame",
-       "body": "The page you were looking for is not in this gallery."
+       "accent": "",
+       "body": "The page you were looking for is not in this gallery.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_xw1zuen",
+      "id": "s_7z6n32k",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1252,7 +1265,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#A4532E"
+       "bg": "#9A4E2B"
       }
      }
     ]
@@ -1266,7 +1279,7 @@
    "title": "Portfolio",
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -1276,7 +1289,52 @@
     },
     "sections": [
      {
-      "id": "s_39n1nhr",
+      "id": "s_yf0uiag",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Portfolio",
+       "accent": "",
+       "body": "Weddings, portraits and travel stories from the last few seasons, photographed in natural light.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_2xww15o",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1288,25 +1346,25 @@
       },
       "items": [
        {
-        "id": "i_qxjmykp",
+        "id": "i_r0q1g7l",
         "title": "Inês & Tomás",
         "text": "Wedding · Alentejo",
         "image": "{{media:wedding}}"
        },
        {
-        "id": "i_huwhy41",
+        "id": "i_d68f6s2",
         "title": "The northern coast",
         "text": "Travel story · Galicia",
         "image": "{{media:coast}}"
        },
        {
-        "id": "i_qjqo1e3",
+        "id": "i_xsq8wr7",
         "title": "Studio portraits",
         "text": "Portraits · Lisbon",
         "image": "{{media:about}}"
        },
        {
-        "id": "i_40tyfkn",
+        "id": "i_0vormt9",
         "title": "Lake at dusk",
         "text": "Landscape · Serra da Estrela",
         "image": "{{media:hero}}"
@@ -1318,8 +1376,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       },
       "grid": {
        "gapX": 28,
@@ -1327,7 +1384,7 @@
       }
      },
      {
-      "id": "s_yqlhnz8",
+      "id": "s_f3jxldo",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -1345,8 +1402,7 @@
        "padding": 112,
        "titleSize": 40,
        "hideOn": [],
-       "bg": "#ECEAE6",
-       "titleColor": "#1F1E1C"
+       "bg": "#ECEAE6"
       }
      }
     ]
@@ -1361,7 +1417,7 @@
    "title": "About",
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -1371,7 +1427,52 @@
     },
     "sections": [
      {
-      "id": "s_xrhzbtg",
+      "id": "s_bti6omc",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "About",
+       "accent": "",
+       "body": "I am Nora Hale, a photographer based in Lisbon. I photograph weddings, portraits and the places in between.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_gy0hocv",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1392,12 +1493,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#ECEAE6",
-       "titleColor": "#1F1E1C"
+       "bg": "#ECEAE6"
       }
      },
      {
-      "id": "s_i7w926r",
+      "id": "s_3nvwz6i",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1417,7 +1517,7 @@
        "padding": 48,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#A4532E"
+       "bg": "#9A4E2B"
       }
      }
     ]
@@ -1432,7 +1532,7 @@
    "title": "Contact",
    "doc": {
     "site": {
-     "brand": "#A4532E",
+     "brand": "#9A4E2B",
      "fontPair": "elegant",
      "corners": "sharp",
      "headingFont": "Instrument Serif",
@@ -1442,7 +1542,52 @@
     },
     "sections": [
      {
-      "id": "s_7o3e8xn",
+      "id": "s_vixo44q",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Contact",
+       "accent": "",
+       "body": "Write with your date, place and a few words about what you have in mind. I answer every message within two days.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_qa1u06j",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
@@ -1464,8 +1609,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#F8F5EF",
-       "titleColor": "#1F1E1C"
+       "bg": "#F8F5EF"
       }
      }
     ]

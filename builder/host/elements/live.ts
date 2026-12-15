@@ -427,10 +427,11 @@ export const LIVE_VIEWPORT = { desktop: { w: 1440, h: 900 }, tablet: { w: 768, h
  * The live frame's geometry in a panel of avail (CSS px): the frame element is the device's
  * viewport (width × height: innerWidth, innerHeight and 100vh are the device's, not the panel's)
  * scaled by `zoom` with a CSS transform (never CSS zoom, which would change the design's
- * devicePixelRatio and layout), fitted to the panel's width and height (at most 1).
+ * devicePixelRatio and layout), fitted to the panel's width and height (at most 1). screen: the
+ * desktop screen size chosen under the canvas (builder/view.ts).
  */
-export function liveGeometry(device: keyof typeof LIVE_VIEWPORT, avail: { w: number; h: number }): { width: number; height: number; zoom: number } {
-  const v = LIVE_VIEWPORT[device]
+export function liveGeometry(device: keyof typeof LIVE_VIEWPORT, avail: { w: number; h: number }, screen?: { w: number; h: number }): { width: number; height: number; zoom: number } {
+  const v = (device === 'desktop' && screen) || LIVE_VIEWPORT[device]
   const zoom = Math.min(1, Math.max(0.1, Math.min(avail.w / v.w, avail.h / v.h)))
   return { width: v.w, height: v.h, zoom }
 }

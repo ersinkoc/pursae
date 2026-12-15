@@ -54,6 +54,7 @@ import { style as styleAct } from './actions'
 import { kitsCSS, kitsOf, loadKits, syncKits, useKitStore } from './kitstyle'
 import { Palette, type NewElement } from './PaletteDrawer'
 import { TrustPrompt, reconcileTrust, revokeTrust, trustAlways, trustLater, trustSession } from './ScriptsGate'
+import { screenOf } from '@/builder/view'
 import { applyToLive, guardLive, liveGeometry, liveShellOf, loadLive, openLive, releaseLive, reloadPreserving, setLiveStyles, type LiveInput } from './live'
 import { drawnText, holdLabel, leavesFrame, liveChange, measureLoop, passesThrough, sourceTarget, watchFrame } from './interact'
 import { covers, frameModeOf, grantsOf, markupReadOnly, needsOf, runsNow, sandboxOf } from './trust'
@@ -135,7 +136,7 @@ export function ElementsCanvas() {
   // The frame is the device's viewport (1440 × 900, 768 × 1024, 390 × 844: innerWidth, innerHeight
   // and 100vh are the device's, as on the published page), scaled with a transform to fit the panel.
   // Live and Safe mode share it, so switching modes does not move the page.
-  const geo = liveGeometry(b.device, { w: Math.max(100, size.w - (b.device === 'desktop' ? 0 : 48)), h: Math.max(100, size.h - BAR - (b.device === 'desktop' ? 0 : 32)) })
+  const geo = liveGeometry(b.device, { w: Math.max(100, size.w - (b.device === 'desktop' ? 0 : 48)), h: Math.max(100, size.h - BAR - (b.device === 'desktop' ? 0 : 32)) }, screenOf(b.view))
   const width = geo.width
   const zoom = geo.zoom
   /** The scaled frame's height on screen. */

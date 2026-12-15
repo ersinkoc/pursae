@@ -232,7 +232,7 @@ func TestWBTemplatesAdminScreen(t *testing.T) {
 	head := wbtaDesigned(t, srv, webbuilder.TemplateHeader, "Main header", []string{"include/general"}, "publish")
 	single := wbtaDesigned(t, srv, webbuilder.TemplateSinglePage, "About page", []string{"include/singular/page/" + itoa64(about.ID), "exclude/singular/post/by_author/1"}, "draft")
 
-	code, body, _ := get(t, admin.c, base+wbtaScreen)
+	code, body, _ := get(t, admin.c, base+wbtaScreen+"&view=list")
 	if code != http.StatusOK {
 		t.Fatalf("screen: %d %.300s", code, body)
 	}
@@ -334,7 +334,7 @@ func TestWBTemplatesAdminActions(t *testing.T) {
 		t.Fatal(err)
 	}
 	screen := func() string {
-		_, b, _ := get(t, admin.c, base+wbtaScreen)
+		_, b, _ := get(t, admin.c, base+wbtaScreen+"&view=list")
 		return b
 	}
 	act := func(link string) string {

@@ -688,7 +688,8 @@ func (s *Server) wbRESTThemeFinish(c *gin.Context, r *restRequest) {
 }
 
 // wbThemeMenus creates the demo menus of the theme (named after the demo's menus, reused when a menu
-// of that name exists) and assigns them to the locations of the active theme. Items that point at
+// of that name exists) and assigns them to the locations of the active theme. A new main menu adds new
+// top-level pages by itself; the main menu it replaces stops doing so. Items that point at
 // a demo page the import did not make are left out, and so are store links (with their sub-items)
 // while Pursae Commerce is off: they would only lead to "page not found".
 func (s *Server) wbThemeMenus(ctx context.Context, lt *libraryTheme, fsys fs.FS, pages map[string]int64) (int, error) {
@@ -703,6 +704,32 @@ func (s *Server) wbThemeMenus(ctx context.Context, lt *libraryTheme, fsys fs.FS,
 	existing, err := s.store.Menus(ctx)
 	if err != nil {
 		return 0, err
+	}
+	// The demo pages were published before this step, so menus of other themes that add new pages by
+	// themselves took them in: take them out again (the theme's own menus list them).
+	own := map[string]bool{}
+	for _, mn := range d.Menus {
+		own[mn.Name] = true
+	}
+	imported := map[int64]bool{}
+	for _, id := range pages {
+		imported[id] = true
+	}
+	for _, m := range existing {
+		if !m.AutoAdd || own[m.Name] {
+			continue
+		}
+		items, err := s.store.AllMenuItems(ctx, m.ID)
+		if err != nil {
+			return 0, err
+		}
+		for _, it := range items {
+			if it.Kind == "post_type" && imported[it.TargetID] {
+				if err := s.store.DeleteMenuItem(ctx, it.ID); err != nil {
+					return 0, err
+				}
+			}
+		}
 	}
 	storeOn := s.gooOn()
 	made := 0
@@ -762,6 +789,17 @@ func (s *Server) wbThemeMenus(ctx context.Context, lt *libraryTheme, fsys fs.FS,
 		}
 		if err := s.store.SetMenuLocations(ctx, map[string]int64{mn.Location: id}); err != nil {
 			return made, err
+		}
+		// The main menu this one replaces stops collecting new pages: otherwise every later import's
+		// pages pile up in it, and importing its theme again brings the grown menu back.
+		if mn.Location == "primary" {
+			for _, m := range existing {
+				if m.ID != id && m.AutoAdd && m.HasLocation(mn.Location) {
+					if err := s.store.UpdateMenu(ctx, m.ID, m.Name, false); err != nil {
+						return made, err
+					}
+				}
+			}
 		}
 	}
 	return made, nil

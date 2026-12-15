@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url'
 import { it } from 'vitest'
 import { createSection, uid } from '@/builder/data'
 import { starterSections } from '@/builder/dynamic/starters'
+import { createVariantSection } from '@/builder/variants'
 import type { DocState, Section, SiteSettings } from '@/builder/types'
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..')
@@ -60,7 +61,7 @@ const SHOP_LINKS: Links = {
 const SPECS: Spec[] = [
   {
     slug: 'kite-and-crayon',
-    site: { brand: '#EE5A3C', fontPair: 'plain', corners: 'round', headingFont: 'Outfit', headingWeight: 700, bodyFont: 'Figtree', bodyWeight: 400 },
+    site: { brand: '#A83F2A', fontPair: 'plain', corners: 'round', headingFont: 'Outfit', headingWeight: 700, bodyFont: 'Figtree', bodyWeight: 400 },
     paper: '#FFFFFF', cream: '#FFF8EE', deep: '#1E2033', ink: '#26283B',
     banner: 'Free shipping on orders over €40 · gift wrapping is on us',
     hero: { eyebrow: 'Toys for curious minds', title: 'Play that grows', accent: 'with every child.', body: 'Wooden toys, games, art supplies and room decor chosen by parents, tested by kids and packed with care.', primary: 'Shop all toys', secondary: 'Our promise' },
@@ -76,11 +77,11 @@ const SPECS: Spec[] = [
   },
   {
     slug: 'good-boy-supply',
-    site: { brand: '#F2643D', fontPair: 'plain', corners: 'round', headingFont: 'Fredoka', headingWeight: 600, bodyFont: 'Nunito', bodyWeight: 400 },
+    site: { brand: '#A44329', fontPair: 'plain', corners: 'round', headingFont: 'Fredoka', headingWeight: 600, bodyFont: 'Nunito', bodyWeight: 400 },
     paper: '#FFFFFF', cream: '#FFF7E6', deep: '#121A3B', ink: '#1C2752',
     banner: 'Free delivery over €45 · treats tested by real dogs and cats',
     hero: { eyebrow: 'Gear and treats for very good pets', title: 'Everything your pet', accent: 'will tail-wag for.', body: 'Beds, leashes, toys and treats picked by owners, approved by our in-house testers.', primary: 'Shop for dogs', secondary: 'Shop for cats' },
-    perks: { eyebrow: 'Why owners trust us', title: 'Pet-tested, owner-approved.', body: 'Our testers chew, scratch and nap on everything first.', items: [['Tested by pets', 'Real dogs and cats review every new product.', 'heart'], ['Vet-friendly', 'Ingredients and materials we are happy to explain.', 'shield'], ['Fast delivery', 'Most orders leave the warehouse the same day.', 'truck'], ['Easy returns', 'Not a fit? Send it back within thirty days.', 'rotate']] },
+    perks: { eyebrow: 'Why owners trust us', title: 'Pet-tested, owner-approved.', body: 'Our testers chew, scratch and nap on everything first.', items: [['Tested by pets', 'Real dogs and cats review every new product.', 'heart'], ['Vet-friendly', 'Ingredients and materials we are happy to explain.', 'shield'], ['Same-day dispatch', 'Most orders leave the warehouse the same day.', 'truck'], ['Easy returns', 'Not a fit? Send it back within thirty days.', 'rotate']] },
     cats: { eyebrow: 'Shop by pet', title: 'Find the good stuff.', items: [['Dogs', 'Beds, leashes and harnesses.', '/product-category/dogs/'], ['Cats', 'Trees, scratchers and wands.', '/product-category/cats/'], ['Toys', 'Tug, squeak and chase.', '/product-category/toys/'], ['Treats & Care', 'Snacks and grooming.', '/product-category/care/']] },
     story: { eyebrow: 'Our testers', title: 'Meet the pets behind the picks.', body: 'Every product spends two weeks with our tester pack before it is allowed on the shelf. Their reviews are brutally honest.', link: 'Meet the testers' },
     quote: { quote: 'The orthopedic bed ended the midnight pacing. Biscuit sleeps till seven now.', author: 'Jonas K.', role: 'Biscuit’s human' },
@@ -92,7 +93,7 @@ const SPECS: Spec[] = [
   },
   {
     slug: 'fernwood',
-    site: { brand: '#C2613F', fontPair: 'elegant', corners: 'soft', headingFont: 'Fraunces', headingWeight: 600, bodyFont: 'Albert Sans', bodyWeight: 400 },
+    site: { brand: '#9B4D32', fontPair: 'elegant', corners: 'soft', headingFont: 'Fraunces', headingWeight: 600, bodyFont: 'Albert Sans', bodyWeight: 400 },
     paper: '#FFFDF8', cream: '#F6F1E7', deep: '#132A1D', ink: '#1F3D2B',
     banner: 'Free shipping on plants over €50 · each one arrives healthy or we replace it',
     hero: { eyebrow: 'Plants, planters and good advice', title: 'Bring a little', accent: 'greenhouse home.', body: 'Healthy houseplants, handmade planters and simple care guides from a family-run greenhouse.', primary: 'Shop houseplants', secondary: 'Visit our greenhouse' },
@@ -141,7 +142,7 @@ const SPECS: Spec[] = [
   },
   {
     slug: 'study-circle',
-    site: { brand: '#0F766E', fontPair: 'plain', corners: 'round', headingFont: 'Lexend', headingWeight: 600, bodyFont: 'Nunito', bodyWeight: 400 },
+    site: { brand: '#0E6E67', fontPair: 'plain', corners: 'round', headingFont: 'Lexend', headingWeight: 600, bodyFont: 'Nunito', bodyWeight: 400 },
     paper: '#FFFFFF', cream: '#F3FAF8', deep: '#12313A', ink: '#12313A',
     banner: 'Exam season study rooms are open · new members get a study buddy',
     hero: { eyebrow: 'Study Circle', title: 'Ask, answer,', accent: 'learn together.', body: 'A friendly forum for students and lifelong learners: subject rooms, study tips and exam prep, with tutors and peers who explain things kindly.', primary: 'Join the circle', secondary: 'Browse subjects' },
@@ -166,14 +167,17 @@ const SPECS: Spec[] = [
     css: [
       'body.wp-theme-hello-pursae.pursae-forum{background:#F3FAF8}',
       'body.wp-theme-hello-pursae .site-main .entry-title{color:#12313A;font-family:Lexend,Nunito,system-ui,sans-serif}',
-      'body .pf{--pf-accent:#0F766E;--pf-accent-ink:#FFFFFF;--pf-surface:#FFFFFF;--pf-text:#12313A;--pf-muted:#4F6B73;--pf-border:#D5E7E3;--pf-radius:14px;--pf-font:Nunito,system-ui,sans-serif;--pf-font-heading:Lexend,Nunito,system-ui,sans-serif;--pf-shadow:0 1px 2px rgba(18,49,58,.06),0 8px 24px rgba(18,49,58,.06)}',
+      'body .pf{--pf-accent:#0E6E67;--pf-accent-ink:#FFFFFF;--pf-surface:#FFFFFF;--pf-text:#12313A;--pf-muted:#4F6B73;--pf-border:#D5E7E3;--pf-radius:14px;--pf-font:Nunito,system-ui,sans-serif;--pf-font-heading:Lexend,Nunito,system-ui,sans-serif;--pf-shadow:0 1px 2px rgba(18,49,58,.06),0 8px 24px rgba(18,49,58,.06)}',
     ].join('\n'),
   },
 ]
 
-/** Section look: palette light on the theme's paper or cream, headings in the theme's ink colour. */
-function tone(s: Section, bg: string, ink: string, palette: Section['style']['palette'] = 'light'): Section {
-  s.style = { ...s.style, palette, bg, titleColor: palette === 'dark' ? undefined : ink }
+/**
+ * Section look: the palette on the theme's paper or cream. No titleColor: designs with a dark panel or an
+ * accent line read it in place of their own colour (and the ink was set on brand bands too).
+ */
+function tone(s: Section, bg: string, _ink: string, palette: Section['style']['palette'] = 'light'): Section {
+  s.style = { ...s.style, palette, bg }
   return s
 }
 
@@ -182,6 +186,14 @@ const ICONS = ['shield', 'box', 'puzzle', 'zap', 'timer', 'gauge'] // the editor
 /** Cards: [title, text, href?]; icons cycle through the editor's set. */
 function items(s: Section, list: [string, string, string?][], hrefs = false) {
   s.items = list.map(([title, text, extra], n) => ({ id: uid('i'), title, text, icon: ICONS[n % ICONS.length], ...(hrefs && extra ? { href: extra } : {}) }))
+}
+
+/** A plain hero (title and text): in the builder only a hero writes the page's h1. */
+function plainHero(title: string, body: string): Section {
+  const s = createVariantSection('hero', 'minimal')
+  s.content = { ...s.content, eyebrow: '', title, accent: '', body, primary: '', secondary: '', image: '' }
+  s.items = []
+  return s
 }
 
 function build(spec: Spec) {
@@ -228,7 +240,7 @@ function build(spec: Spec) {
   tone(cta, band, spec.ink, 'brand')
   const front = doc([hero, cats, perks, story, quote, cta])
 
-  const notFoundText = createSection('text', spec.notFound)
+  const notFoundText = plainHero(spec.notFound.title, spec.notFound.body)
   tone(notFoundText, spec.paper, spec.ink, base)
   notFoundText.style.align = 'center'
   const nfCta = createSection('cta', { ...L.notFound })
@@ -236,7 +248,8 @@ function build(spec: Spec) {
   const notFound = doc([notFoundText, nfCta])
 
   // Pages.
-  const aboutHero = createSection('text', { title: spec.about.title, body: spec.about.body })
+  // A plain hero opens the page: in the builder only a hero writes the page's h1.
+  const aboutHero = plainHero(spec.about.title, spec.about.body)
   tone(aboutHero, spec.cream, spec.ink, base)
   const aboutPoints = createSection('features', { eyebrow: '', title: '', body: '' })
   items(aboutPoints, spec.about.points)
@@ -247,9 +260,11 @@ function build(spec: Spec) {
   tone(aboutCta, band, spec.ink, 'brand')
   const about = doc([aboutHero, aboutPoints, aboutImg, aboutCta])
 
-  const contactForm = createSection('form', { eyebrow: 'Contact', title: spec.contact.title, body: spec.contact.body, primary: 'Send message' })
+  const contactHero = plainHero(spec.contact.title, spec.contact.body)
+  tone(contactHero, spec.paper, spec.ink, base)
+  const contactForm = createSection('form', { eyebrow: '', title: '', body: '', primary: 'Send message' })
   tone(contactForm, spec.cream, spec.ink, base)
-  const contact = doc([contactForm])
+  const contact = doc([contactHero, contactForm])
 
   const tpl = (key: string, type: string, title: string, conditions: string[], d: DocState, priority = 0) => ({ key, type, title, conditions, priority, doc: d })
   return {

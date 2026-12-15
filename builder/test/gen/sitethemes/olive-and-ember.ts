@@ -11,8 +11,8 @@ export const oliveAndEmber: SiteSpec = {
     'A wood-fired Mediterranean restaurant: an announcement strip and a centred logo, a warm split hero, the menu highlights as an icon list, the kitchen story in an arch frame, a guest review and a table booking form. Cormorant and Work Sans, self-hosted.',
   tags: ['Restaurant', 'Food', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Wood-fired Mediterranean kitchen',
-  site: { brand: '#C4532D', fontPair: 'elegant', corners: 'soft', headingFont: 'Cormorant', headingWeight: 600, bodyFont: 'Work Sans', bodyWeight: 400 },
-  colors: { paper: '#FBF7F0', cream: '#F1EADB', deep: '#26301D', ink: '#2F3B22', text: '#3E4436', muted: '#6F7563', line: '#DED5C2' },
+  site: { brand: '#A34525', fontPair: 'elegant', corners: 'soft', headingFont: 'Cormorant', headingWeight: 600, bodyFont: 'Work Sans', bodyWeight: 400 },
+  colors: { paper: '#FBF7F0', cream: '#F1EADB', deep: '#26301D', ink: '#2F3B22', text: '#3E4436', muted: '#5A604F', line: '#DED5C2' },
   fonts: {
     heading: { family: 'Cormorant', file: 'cormorant.woff2', weight: '300 700' },
     body: { family: 'Work Sans', file: 'work-sans.woff2', weight: '300 700' },

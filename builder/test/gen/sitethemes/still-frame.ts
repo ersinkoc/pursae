@@ -11,7 +11,7 @@ export const stillFrame: SiteSpec = {
     'A photographer’s portfolio for weddings, portraits and travel: a quiet text-only menu, a full-width photo hero, selected stories as a project grid, a wedding feature, how a shoot works and an underlined contact form. Instrument Serif and Work Sans, self-hosted.',
   tags: ['Photography', 'Portfolio', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Weddings, portraits and travel photography',
-  site: { brand: '#A4532E', fontPair: 'elegant', corners: 'sharp', headingFont: 'Instrument Serif', headingWeight: 400, bodyFont: 'Work Sans', bodyWeight: 400 },
+  site: { brand: '#9A4E2B', fontPair: 'elegant', corners: 'sharp', headingFont: 'Instrument Serif', headingWeight: 400, bodyFont: 'Work Sans', bodyWeight: 400 },
   colors: { paper: '#F8F5EF', cream: '#ECEAE6', deep: '#1D1C1A', ink: '#1F1E1C', text: '#3A3834', muted: '#6C6862', line: '#DAD5CC' },
   fonts: {
     heading: { family: 'Instrument Serif', file: 'instrument-serif.woff2', weight: '300 700' },

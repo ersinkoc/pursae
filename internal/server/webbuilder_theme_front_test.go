@@ -496,6 +496,29 @@ func TestWBThemeFrontRender(t *testing.T) {
 
 // A front page template, custom post type single and archive templates, and the fallbacks of the
 // theme without a matching template.
+// A main template with its own menu section is the whole page in the editor: the theme's minimal
+// header and footer stay out on the site too. A published header or footer template still shows,
+// and a template without its own menu keeps the theme's defaults.
+func TestWBThemeFrontTemplateOwnNav(t *testing.T) {
+	srv, base, _ := wbtfStart(t)
+	const themeHead, themeFoot = `id="site-header"`, `id="site-footer"`
+	front := wbtfTemplate(t, srv, webbuilder.TemplateFrontPage, "Home page", []string{"include/general"}, `<p>FRONT-MAIN</p>`,
+		`{"sections":[{"id":"h1","kind":"hero","content":{}}],"site":{}}`, "", nil)
+	_, body := wbtfGet(t, base+"/")
+	wbtfWant(t, "template without a menu", body, "FRONT-MAIN", themeHead, themeFoot)
+
+	wbtfPublish(t, srv, front.ID, `<nav>OWN-NAV</nav><p>FRONT-MAIN</p>`,
+		`{"sections":[{"id":"n1","kind":"nav","content":{}},{"id":"h1","kind":"hero","content":{}}],"site":{}}`, "", nil)
+	_, body = wbtfGet(t, base+"/?own=1")
+	wbtfWant(t, "template with its own menu", body, "OWN-NAV", "FRONT-MAIN")
+	wbtfBad(t, "template with its own menu", body, themeHead, themeFoot)
+
+	wbtfTemplate(t, srv, webbuilder.TemplateFooter, "Footer", []string{"include/general"}, `<p>SITE-FOOT</p>`, "", "", nil)
+	_, body = wbtfGet(t, base+"/?own=2")
+	wbtfWant(t, "with a footer template", body, "OWN-NAV", "SITE-FOOT")
+	wbtfBad(t, "with a footer template", body, themeHead, themeFoot)
+}
+
 func TestWBThemeFrontViews(t *testing.T) {
 	srv, base, admin := wbtfStart(t)
 	ctx := context.Background()

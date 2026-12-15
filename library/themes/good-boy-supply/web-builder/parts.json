@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_1kfkzrm",
+      "id": "s_1i8vgaf",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -41,7 +41,7 @@
       }
      },
      {
-      "id": "s_0c5ixnc",
+      "id": "s_6chty5h",
       "kind": "nav",
       "name": "Header",
       "hidden": false,
@@ -60,12 +60,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_zq8cwt1",
+      "id": "s_tdpii40",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -80,7 +79,7 @@
       }
      },
      {
-      "id": "s_35hvumq",
+      "id": "s_it704an",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -114,7 +113,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -124,7 +123,7 @@
     },
     "sections": [
      {
-      "id": "s_khydzw6",
+      "id": "s_q3xh4fd",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -155,12 +154,11 @@
        "padding": 96,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFF7E6",
-       "titleColor": "#1C2752"
+       "bg": "#FFF7E6"
       }
      },
      {
-      "id": "s_lnt2qmd",
+      "id": "s_l9s130j",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -171,28 +169,28 @@
       },
       "items": [
        {
-        "id": "i_vqfjgom",
+        "id": "i_6idazne",
         "title": "Dogs",
         "text": "Beds, leashes and harnesses.",
         "icon": "shield",
         "href": "/product-category/dogs/"
        },
        {
-        "id": "i_rkod4cf",
+        "id": "i_3ofmp0k",
         "title": "Cats",
         "text": "Trees, scratchers and wands.",
         "icon": "box",
         "href": "/product-category/cats/"
        },
        {
-        "id": "i_pzwb2m7",
+        "id": "i_wtiemzw",
         "title": "Toys",
         "text": "Tug, squeak and chase.",
         "icon": "puzzle",
         "href": "/product-category/toys/"
        },
        {
-        "id": "i_ja5idwu",
+        "id": "i_7cnmxbh",
         "title": "Treats & Care",
         "text": "Snacks and grooming.",
         "icon": "zap",
@@ -205,12 +203,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_evg5z6x",
+      "id": "s_dl1oh9v",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -221,25 +218,25 @@
       },
       "items": [
        {
-        "id": "i_10ofgvk",
+        "id": "i_c2jdw3c",
         "title": "Tested by pets",
         "text": "Real dogs and cats review every new product.",
         "icon": "shield"
        },
        {
-        "id": "i_zfv9yrd",
+        "id": "i_rwu255z",
         "title": "Vet-friendly",
         "text": "Ingredients and materials we are happy to explain.",
         "icon": "box"
        },
        {
-        "id": "i_6wp5ae7",
-        "title": "Fast delivery",
+        "id": "i_m57a94n",
+        "title": "Same-day dispatch",
         "text": "Most orders leave the warehouse the same day.",
         "icon": "puzzle"
        },
        {
-        "id": "i_9tnbqwd",
+        "id": "i_fyv3pxk",
         "title": "Easy returns",
         "text": "Not a fit? Send it back within thirty days.",
         "icon": "zap"
@@ -251,12 +248,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFF7E6",
-       "titleColor": "#1C2752"
+       "bg": "#FFF7E6"
       }
      },
      {
-      "id": "s_qjm1m4d",
+      "id": "s_v9i1zgr",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -276,12 +272,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_vymv00z",
+      "id": "s_xvplzer",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -297,12 +292,11 @@
        "padding": 112,
        "titleSize": 40,
        "hideOn": [],
-       "bg": "#FFF7E6",
-       "titleColor": "#1C2752"
+       "bg": "#FFF7E6"
       }
      },
      {
-      "id": "s_fmk1nay",
+      "id": "s_yyg0hzp",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -321,8 +315,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#1C2752",
-       "titleColor": "#1C2752"
+       "bg": "#1C2752"
       }
      }
     ]
@@ -338,7 +331,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -348,7 +341,7 @@
     },
     "sections": [
      {
-      "id": "s_1jzt78v",
+      "id": "s_5worhle",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -358,7 +351,7 @@
       },
       "items": [
        {
-        "id": "c_4g6qnsz",
+        "id": "c_d166rel",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -367,7 +360,7 @@
         }
        },
        {
-        "id": "c_9ku8zdy",
+        "id": "c_1szxb15",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -386,8 +379,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -425,7 +417,7 @@
       }
      },
      {
-      "id": "s_n8lhdkl",
+      "id": "s_hr0bva4",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -435,7 +427,7 @@
       },
       "items": [
        {
-        "id": "c_93y7160",
+        "id": "c_uxp2c21",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -445,13 +437,13 @@
         }
        },
        {
-        "id": "c_qruotxs",
+        "id": "c_z6cagj3",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_70u1j3m",
+        "id": "c_xdc5gth",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -461,19 +453,19 @@
         }
        },
        {
-        "id": "c_cls5196",
+        "id": "c_6m08uqz",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_6z54qgd",
+        "id": "c_vg87a8w",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_ics71np",
+        "id": "c_z90y0hw",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -485,8 +477,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -536,7 +527,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -546,7 +537,7 @@
     },
     "sections": [
      {
-      "id": "s_0a0sl6m",
+      "id": "s_t1k19eu",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -556,7 +547,7 @@
       },
       "items": [
        {
-        "id": "c_ua5r8j6",
+        "id": "c_dmdc1hs",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -571,8 +562,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -610,7 +600,7 @@
       }
      },
      {
-      "id": "s_2eh63u5",
+      "id": "s_hcf1gm1",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -620,7 +610,7 @@
       },
       "items": [
        {
-        "id": "c_bn3x0oj",
+        "id": "c_3858nk6",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -630,13 +620,13 @@
         }
        },
        {
-        "id": "c_z6tjpmc",
+        "id": "c_zh236cf",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_3dpveoi",
+        "id": "c_qg5j0s5",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -648,8 +638,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -699,7 +688,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -709,7 +698,7 @@
     },
     "sections": [
      {
-      "id": "s_v5hrda0",
+      "id": "s_kjdqay9",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -719,7 +708,7 @@
       },
       "items": [
        {
-        "id": "c_59kcfee",
+        "id": "c_xq69vqg",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -727,7 +716,7 @@
         }
        },
        {
-        "id": "c_1ineh77",
+        "id": "c_q3eqi55",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -739,8 +728,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -778,7 +766,7 @@
       }
      },
      {
-      "id": "s_n89g8lm",
+      "id": "s_xn2mqdy",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -797,11 +785,11 @@
       },
       "items": [
        {
-        "id": "c_xd375pa",
+        "id": "c_58wh0xa",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_1vkxvd1",
+         "id": "s_3webhvv",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -811,7 +799,7 @@
          },
          "items": [
           {
-           "id": "c_clz2jn2",
+           "id": "c_116vr80",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -821,7 +809,7 @@
            }
           },
           {
-           "id": "c_z58iszs",
+           "id": "c_q9g9td5",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -832,7 +820,7 @@
            }
           },
           {
-           "id": "c_dnpkzvh",
+           "id": "c_8cly3q1",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -841,7 +829,7 @@
            }
           },
           {
-           "id": "c_qkfhx9r",
+           "id": "c_xe56pqr",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -899,8 +887,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -950,7 +937,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -960,7 +947,7 @@
     },
     "sections": [
      {
-      "id": "s_vhzvoql",
+      "id": "s_8vjjhmm",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -970,7 +957,7 @@
       },
       "items": [
        {
-        "id": "c_n78j8pw",
+        "id": "c_09uj9j4",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -979,7 +966,7 @@
         }
        },
        {
-        "id": "c_y4hg3ru",
+        "id": "c_fc1yp0x",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -994,8 +981,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1033,7 +1019,7 @@
       }
      },
      {
-      "id": "s_nevqmcr",
+      "id": "s_2juubpb",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1052,11 +1038,11 @@
       },
       "items": [
        {
-        "id": "c_0u18ls8",
+        "id": "c_qq2fbdn",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_9rezbad",
+         "id": "s_vxayef1",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1066,7 +1052,7 @@
          },
          "items": [
           {
-           "id": "c_3yaezfh",
+           "id": "c_bwjgba7",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1076,7 +1062,7 @@
            }
           },
           {
-           "id": "c_iladxtf",
+           "id": "c_odgpvg2",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1087,7 +1073,7 @@
            }
           },
           {
-           "id": "c_pjzib4w",
+           "id": "c_0b1brnu",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1096,7 +1082,7 @@
            }
           },
           {
-           "id": "c_8wjrcyf",
+           "id": "c_y9c6vn4",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1154,8 +1140,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -1205,7 +1190,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -1215,27 +1200,52 @@
     },
     "sections": [
      {
-      "id": "s_7y5tr68",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_smj279s",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Oops, that page ran off",
-       "body": "We sniffed around but could not find it. Try the shop instead."
+       "accent": "",
+       "body": "We sniffed around but could not find it. Try the shop instead.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_cyjrbqn",
+      "id": "s_tyf7rpk",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1254,8 +1264,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#1C2752",
-       "titleColor": "#1C2752"
+       "bg": "#1C2752"
       }
      }
     ]
@@ -1269,7 +1278,7 @@
    "title": "Our testers",
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -1279,27 +1288,52 @@
     },
     "sections": [
      {
-      "id": "s_qp2s5g3",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_ri1djbx",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Our testers",
-       "body": "Four dogs, three cats and one very opinionated parrot test every product we sell."
+       "accent": "",
+       "body": "Four dogs, three cats and one very opinionated parrot test every product we sell.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "left",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFF7E6",
-       "titleColor": "#1C2752"
+       "bg": "#FFF7E6"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_4krl6xu",
+      "id": "s_291szpk",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1310,19 +1344,19 @@
       },
       "items": [
        {
-        "id": "i_8pwy784",
+        "id": "i_946zyru",
         "title": "Honest reviews",
         "text": "If it gets chewed in a day, we do not stock it.",
         "icon": "shield"
        },
        {
-        "id": "i_2141obm",
+        "id": "i_3qqsy5s",
         "title": "Real homes",
         "text": "Testing happens on couches, not in labs.",
         "icon": "box"
        },
        {
-        "id": "i_9b0k0kg",
+        "id": "i_bn12sy1",
         "title": "Happy tails",
         "text": "Only products with a wag make the cut.",
         "icon": "puzzle"
@@ -1334,12 +1368,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1C2752"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_oba78er",
+      "id": "s_y3dvuln",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1358,12 +1391,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#FFF7E6",
-       "titleColor": "#1C2752"
+       "bg": "#FFF7E6"
       }
      },
      {
-      "id": "s_tnlp0jk",
+      "id": "s_x7t2per",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1382,8 +1414,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#1C2752",
-       "titleColor": "#1C2752"
+       "bg": "#1C2752"
       }
      }
     ]
@@ -1398,7 +1429,7 @@
    "title": "Get in touch",
    "doc": {
     "site": {
-     "brand": "#F2643D",
+     "brand": "#A44329",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Fredoka",
@@ -1408,14 +1439,59 @@
     },
     "sections": [
      {
-      "id": "s_4ebnmef",
+      "id": "s_4q3fya6",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Get in touch",
+       "accent": "",
+       "body": "Need help choosing a harness size or tracking a parcel? Send us a note.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_wcs5fcl",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
       "content": {
-       "eyebrow": "Contact",
-       "title": "Get in touch",
-       "body": "Need help choosing a harness size or tracking a parcel? Send us a note.",
+       "eyebrow": "",
+       "title": "",
+       "body": "",
        "primary": "Send message"
       },
       "items": [],
@@ -1425,8 +1501,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#FFF7E6",
-       "titleColor": "#1C2752"
+       "bg": "#FFF7E6"
       }
      }
     ]

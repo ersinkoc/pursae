@@ -1,0 +1,52 @@
+{{define "wb-templates-map"}}{{with .Map}}<div class="wbm">
+<p class="web-builder-view-switch"><span aria-current="true"><span class="dashicons dashicons-networking" aria-hidden="true"></span> Site map</span> <a href="{{.ListURL}}"><span class="dashicons dashicons-list-view" aria-hidden="true"></span> List</a>{{if .Trash}} <a href="{{.TrashURL}}"><span class="dashicons dashicons-trash" aria-hidden="true"></span> Trash <span class="count">({{num .Trash}})</span></a>{{end}}</p>
+{{with .Front}}<section class="wbm-front" aria-label="Front page">{{template "wb-templates-map-place" .}}</section>{{end}}
+<section class="wbm-pages"><h2>The other pages</h2>
+<div class="wbm-grid">{{range .Pages}}{{template "wb-templates-map-place" .}}{{end}}</div></section>
+<section class="wbm-shared"><h2>On every page</h2>
+<div class="wbm-grid">{{range .Shared}}{{template "wb-templates-map-place" .}}{{end}}</div></section>
+</div>{{end}}{{end}}
+
+{{define "wb-templates-map-place"}}<div class="wbm-place{{if .Live}} is-live{{end}}" data-place="{{.Type}}" style="--wbm-n:{{len .Cards}}">
+	<div class="wbm-head"><span class="dashicons {{.Icon}}" aria-hidden="true"></span><div><h3>{{.Label}}</h3><p>{{.Description}}</p></div></div>
+	<ul class="wbm-cards">
+	{{$p := .}}{{range .Cards}}<li class="wbm-card is-{{.State}}" id="post-{{.ID}}" data-id="{{.ID}}" data-type="{{.Type}}" data-title="{{.Title}}" data-priority="{{.Priority}}" data-conditions="{{.ConditionsJSON}}" data-labels="{{.LabelsJSON}}">
+		<a class="wbm-thumb is-{{$p.Shape}}" href="{{.EditURL}}" tabindex="-1" aria-hidden="true">{{template "wb-templates-map-wire" $p.Shape}}{{if .Thumb}}<iframe src="{{.Thumb}}" loading="lazy" sandbox="allow-same-origin" tabindex="-1" title="" scrolling="no"></iframe>{{end}}</a>
+		<div class="wbm-info">
+			<a class="wbm-title" translate="no" href="{{.EditURL}}">{{.Title}}</a>
+			<span class="wbm-state">{{if eq .State "live"}}<span class="dashicons dashicons-yes-alt" aria-hidden="true"></span> On the site{{else if eq .State "covered"}}Another design is shown instead{{else if eq .State "empty"}}Not published yet{{else}}Alternative{{end}}</span>
+			{{if .Where}}<span class="wbm-where">{{range .Conditions}}<span class="web-builder-condition{{if .Exclude}} is-exclude{{end}}">{{.Label}}</span> {{else}}Not shown anywhere{{end}}</span>{{end}}
+		</div>
+		<div class="wbm-actions">{{if .UseURL}}<a class="button button-primary button-compact" href="{{.UseURL}}" aria-label="Use &#8220;{{.Title}}&#8221; on the site">Use this one</a>{{end}}
+			<a class="button button-compact" href="{{.EditURL}}" aria-label="Edit &#8220;{{.Title}}&#8221;">Edit</a>
+			<details class="wbm-more"><summary class="button button-compact" aria-label="More actions for &#8220;{{.Title}}&#8221;"><span class="dashicons dashicons-ellipsis" aria-hidden="true"></span></summary>
+			<ul>
+				{{if .PreviewURL}}<li><a href="{{.PreviewURL}}" target="_blank" rel="noopener">Preview</a></li>{{end}}
+				<li class="hide-if-no-js"><button type="button" class="button-link web-builder-edit-conditions" aria-haspopup="dialog">Where it shows</button></li>
+				{{if .PopupURL}}<li><a href="{{.PopupURL}}">Popup Settings</a></li>{{end}}
+				<li><a href="{{.DuplicateURL}}">Duplicate</a></li>
+				<li><a href="{{.ExportURL}}">Export</a></li>
+				{{if not .Disabled}}<li><a href="{{.ToggleURL}}">{{.ToggleLabel}}</a></li>{{end}}
+				<li><a href="{{.TrashURL}}" class="submitdelete">Trash</a></li>
+			</ul></details>
+		</div>
+	</li>{{end}}
+	{{if .CreateURL}}<li class="wbm-card wbm-new"><a href="{{.CreateURL}}"{{if and .AskWhere .Cards}} class="web-builder-map-another" data-type="{{.Type}}"{{end}}>
+		{{if .Cards}}<span class="wbm-plus dashicons dashicons-plus-alt2" aria-hidden="true"></span><b>Add an alternative</b>{{else}}<span class="wbm-thumb is-{{.Shape}}" aria-hidden="true">{{template "wb-templates-map-wire" .Shape}}</span><b><span class="dashicons dashicons-plus-alt2" aria-hidden="true"></span> Design it</b>{{end}}</a></li>{{end}}
+	</ul>
+	{{if .Fallback}}<p class="wbm-fallback">{{.Fallback}}{{if .FallbackURL}} <a translate="no" href="{{.FallbackURL}}">{{.FallbackTitle}}</a>{{end}}</p>{{end}}
+</div>{{end}}
+
+{{define "wb-templates-map-wire"}}<svg class="wbm-wire" viewBox="0 0 160 100" preserveAspectRatio="xMidYMin slice" focusable="false">
+{{if eq . "top"}}<g class="a"><rect x="10" y="10" width="22" height="7"/><rect x="92" y="11" width="14" height="5"/><rect x="112" y="11" width="14" height="5"/><rect x="132" y="11" width="14" height="5"/></g><g class="b"><rect x="10" y="30" width="140" height="70"/></g>
+{{else if eq . "bottom"}}<g class="b"><rect x="10" y="0" width="140" height="58"/></g><g class="a"><rect x="10" y="68" width="28" height="7"/><rect x="60" y="68" width="22" height="4"/><rect x="60" y="76" width="18" height="4"/><rect x="104" y="68" width="22" height="4"/><rect x="104" y="76" width="18" height="4"/><rect x="10" y="90" width="50" height="3"/></g>
+{{else if eq . "layout"}}<g class="a"><rect x="10" y="10" width="22" height="7"/><rect x="112" y="11" width="14" height="5"/><rect x="132" y="11" width="14" height="5"/><rect x="10" y="82" width="28" height="6"/><rect x="104" y="82" width="42" height="6"/></g><g class="b"><rect x="10" y="26" width="140" height="46"/></g>
+{{else if eq . "front"}}<g class="b"><rect x="0" y="0" width="160" height="56"/><rect x="10" y="64" width="42" height="30"/><rect x="59" y="64" width="42" height="30"/><rect x="108" y="64" width="42" height="30"/></g><g class="a"><rect x="12" y="16" width="62" height="8"/><rect x="12" y="28" width="46" height="4"/><rect x="12" y="38" width="24" height="8"/></g>
+{{else if eq . "list"}}<g class="a"><rect x="10" y="10" width="46" height="7"/></g><g class="b"><rect x="10" y="26" width="42" height="28"/><rect x="59" y="26" width="42" height="28"/><rect x="108" y="26" width="42" height="28"/><rect x="10" y="64" width="42" height="28"/><rect x="59" y="64" width="42" height="28"/><rect x="108" y="64" width="42" height="28"/></g>
+{{else if eq . "shop"}}<g class="b"><rect x="10" y="10" width="42" height="28"/><rect x="59" y="10" width="42" height="28"/><rect x="108" y="10" width="42" height="28"/><rect x="10" y="56" width="42" height="28"/><rect x="59" y="56" width="42" height="28"/><rect x="108" y="56" width="42" height="28"/></g><g class="a"><rect x="10" y="42" width="20" height="4"/><rect x="59" y="42" width="20" height="4"/><rect x="108" y="42" width="20" height="4"/><rect x="10" y="88" width="20" height="4"/><rect x="59" y="88" width="20" height="4"/><rect x="108" y="88" width="20" height="4"/></g>
+{{else if eq . "product"}}<g class="b"><rect x="10" y="12" width="64" height="64"/><rect x="84" y="36" width="60" height="3"/><rect x="84" y="43" width="66" height="3"/><rect x="84" y="50" width="48" height="3"/></g><g class="a"><rect x="84" y="14" width="52" height="7"/><rect x="84" y="25" width="22" height="5"/><rect x="84" y="62" width="34" height="10"/></g>
+{{else if eq . "search"}}<g class="b"><rect x="24" y="12" width="112" height="12"/><rect x="24" y="44" width="112" height="3"/><rect x="24" y="66" width="112" height="3"/><rect x="24" y="88" width="112" height="3"/></g><g class="a"><rect x="122" y="12" width="14" height="12"/><rect x="24" y="36" width="50" height="5"/><rect x="24" y="58" width="62" height="5"/><rect x="24" y="80" width="44" height="5"/></g>
+{{else if eq . "404"}}<text x="80" y="54" text-anchor="middle" class="a">404</text><g class="b"><rect x="50" y="64" width="60" height="4"/><rect x="62" y="74" width="36" height="9"/></g>
+{{else if eq . "popup"}}<g class="b"><rect x="0" y="0" width="160" height="100"/></g><g class="c"><rect x="42" y="22" width="76" height="56"/></g><g class="a"><rect x="52" y="34" width="46" height="6"/><rect x="52" y="60" width="26" height="8"/></g>
+{{else}}<g class="b"><rect x="30" y="28" width="100" height="26"/><rect x="30" y="62" width="100" height="3"/><rect x="30" y="69" width="92" height="3"/><rect x="30" y="76" width="98" height="3"/><rect x="30" y="83" width="70" height="3"/></g><g class="a"><rect x="30" y="10" width="72" height="7"/><rect x="30" y="20" width="30" height="3"/></g>{{end}}
+</svg>{{end}}

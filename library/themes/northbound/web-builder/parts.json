@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_zdhwl1i",
+      "id": "s_dxb8acg",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -46,7 +46,7 @@
       }
      },
      {
-      "id": "s_ai3ciki",
+      "id": "s_00hyzjc",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -61,7 +61,7 @@
       }
      },
      {
-      "id": "s_ubh9tij",
+      "id": "s_m1w7fbf",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -95,7 +95,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -105,7 +105,7 @@
     },
     "sections": [
      {
-      "id": "s_adj999u",
+      "id": "s_zifhups",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -132,17 +132,17 @@
       },
       "items": [
        {
-        "id": "i_ibvkhym",
+        "id": "i_9hbsosc",
         "title": "Brand identity",
         "text": ""
        },
        {
-        "id": "i_yadj1x3",
+        "id": "i_ddvyyr0",
         "title": "Websites",
         "text": ""
        },
        {
-        "id": "i_35qgdmd",
+        "id": "i_j3tt7uu",
         "title": "Campaigns",
         "text": ""
        }
@@ -160,7 +160,7 @@
       }
      },
      {
-      "id": "s_f1fa66d",
+      "id": "s_0tzd7rf",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -172,19 +172,19 @@
       },
       "items": [
        {
-        "id": "i_yy01vmq",
+        "id": "i_1bjkibb",
         "title": "Brand identity",
         "text": "Names, logos, type and colour systems, and the guidelines that keep them sharp after we leave.",
         "icon": "star"
        },
        {
-        "id": "i_i7d4bjp",
+        "id": "i_kgw7zpm",
         "title": "Websites",
         "text": "Fast, accessible sites designed and built in-house, with copy that sounds like you on a good day.",
         "icon": "monitor"
        },
        {
-        "id": "i_4r3kzdy",
+        "id": "i_m8gdlek",
         "title": "Campaigns",
         "text": "Launches, posters and social work built around one idea strong enough to carry it all.",
         "icon": "zap"
@@ -203,7 +203,7 @@
       }
      },
      {
-      "id": "s_zuvwsrm",
+      "id": "s_ary4mkk",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -215,19 +215,19 @@
       },
       "items": [
        {
-        "id": "i_55m9nju",
+        "id": "i_v9mzh64",
         "title": "Harbour Lights Festival",
         "text": "Campaign · Posters · Social",
         "image": "{{media:work-harbour}}"
        },
        {
-        "id": "i_dbdazgg",
+        "id": "i_l3fpt03",
         "title": "Kiln Coffee Roasters",
         "text": "Brand identity · Packaging",
         "image": "{{media:work-kiln}}"
        },
        {
-        "id": "i_7s3k143",
+        "id": "i_g6ickp1",
         "title": "Fieldline Outdoor",
         "text": "Website · Art direction",
         "image": "{{media:work-field}}"
@@ -247,7 +247,7 @@
       }
      },
      {
-      "id": "s_9ys4brg",
+      "id": "s_jveec72",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -268,7 +268,7 @@
       }
      },
      {
-      "id": "s_i1lw2ap",
+      "id": "s_fm5jwff",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -304,7 +304,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -314,7 +314,7 @@
     },
     "sections": [
      {
-      "id": "s_fz6cwpb",
+      "id": "s_5h3mtfv",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -324,7 +324,7 @@
       },
       "items": [
        {
-        "id": "c_qzalayu",
+        "id": "c_t81kd25",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -333,7 +333,7 @@
         }
        },
        {
-        "id": "c_5g5xeyz",
+        "id": "c_i5j796l",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -390,7 +390,7 @@
       }
      },
      {
-      "id": "s_ebjcdhr",
+      "id": "s_3yfc1je",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -400,7 +400,7 @@
       },
       "items": [
        {
-        "id": "c_o86la5n",
+        "id": "c_gavvef4",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -410,13 +410,13 @@
         }
        },
        {
-        "id": "c_bufr4g4",
+        "id": "c_uttsg44",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_o2lsbua",
+        "id": "c_th9ev7o",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -426,19 +426,19 @@
         }
        },
        {
-        "id": "c_ajzjffr",
+        "id": "c_aatfmw0",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_2kzurwi",
+        "id": "c_01gzks6",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_s7sbt0v",
+        "id": "c_2tcm43n",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -500,7 +500,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -510,7 +510,7 @@
     },
     "sections": [
      {
-      "id": "s_850flug",
+      "id": "s_l445skb",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -520,7 +520,7 @@
       },
       "items": [
        {
-        "id": "c_ref6t78",
+        "id": "c_0cbpszh",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -573,7 +573,7 @@
       }
      },
      {
-      "id": "s_jy5q8cv",
+      "id": "s_8qvzywg",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -583,7 +583,7 @@
       },
       "items": [
        {
-        "id": "c_kt3y2tb",
+        "id": "c_3uf59ek",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -593,13 +593,13 @@
         }
        },
        {
-        "id": "c_r8vxlbi",
+        "id": "c_kb2en8y",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_33nmj2y",
+        "id": "c_6lm12u5",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -661,7 +661,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -671,7 +671,7 @@
     },
     "sections": [
      {
-      "id": "s_363af6r",
+      "id": "s_pjytn9j",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -681,7 +681,7 @@
       },
       "items": [
        {
-        "id": "c_etjsrlg",
+        "id": "c_4awymvp",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -689,7 +689,7 @@
         }
        },
        {
-        "id": "c_axkj3tg",
+        "id": "c_0h1ktnf",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -739,7 +739,7 @@
       }
      },
      {
-      "id": "s_2qwemgq",
+      "id": "s_2i9gtqd",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -758,11 +758,11 @@
       },
       "items": [
        {
-        "id": "c_26sr56j",
+        "id": "c_cbqqe9p",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_nhj5d36",
+         "id": "s_kcmh5e3",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -772,7 +772,7 @@
          },
          "items": [
           {
-           "id": "c_70ll51e",
+           "id": "c_ps9t8vd",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -782,7 +782,7 @@
            }
           },
           {
-           "id": "c_2ffq8t6",
+           "id": "c_9tphsqn",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -793,7 +793,7 @@
            }
           },
           {
-           "id": "c_63bjqvt",
+           "id": "c_cyghrem",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -802,7 +802,7 @@
            }
           },
           {
-           "id": "c_exu4c0g",
+           "id": "c_d3k1pys",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -910,7 +910,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -920,7 +920,7 @@
     },
     "sections": [
      {
-      "id": "s_0xq9moc",
+      "id": "s_mobwep3",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -930,7 +930,7 @@
       },
       "items": [
        {
-        "id": "c_etr3kvw",
+        "id": "c_h4o986w",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -939,7 +939,7 @@
         }
        },
        {
-        "id": "c_fy8jpzq",
+        "id": "c_f4y17zl",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -992,7 +992,7 @@
       }
      },
      {
-      "id": "s_hfqj9s7",
+      "id": "s_sxpbcu9",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1011,11 +1011,11 @@
       },
       "items": [
        {
-        "id": "c_cdonzby",
+        "id": "c_fy9y2xu",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_jxdbpci",
+         "id": "s_352wwpd",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1025,7 +1025,7 @@
          },
          "items": [
           {
-           "id": "c_sf0rcpw",
+           "id": "c_61q6xt0",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1035,7 +1035,7 @@
            }
           },
           {
-           "id": "c_018kj8p",
+           "id": "c_z5zar2p",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1046,7 +1046,7 @@
            }
           },
           {
-           "id": "c_05wf9lh",
+           "id": "c_stkklpn",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1055,7 +1055,7 @@
            }
           },
           {
-           "id": "c_yqg5t4d",
+           "id": "c_wsohjkx",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1163,7 +1163,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -1173,26 +1173,52 @@
     },
     "sections": [
      {
-      "id": "s_4ubiuf3",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_blqz8e1",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Wrong turn",
-       "body": "This page has gone off the map. The work and the contact form are still where we left them."
+       "accent": "",
+       "body": "This page has gone off the map. The work and the contact form are still where we left them.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "dark",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
        "bg": "#0E0F12"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_ys6xsw3",
+      "id": "s_jbgcmqz",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1211,7 +1237,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#C93D0E"
+       "bg": "#B2360C"
       }
      }
     ]
@@ -1225,7 +1251,7 @@
    "title": "Work",
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -1235,7 +1261,52 @@
     },
     "sections": [
      {
-      "id": "s_pbm9rl3",
+      "id": "s_812ktze",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Work",
+       "accent": "",
+       "body": "Selected projects from the last few years: brand identities, websites and campaigns for clients from small roasters to national festivals.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#0E0F12"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_e5bi65y",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1247,19 +1318,19 @@
       },
       "items": [
        {
-        "id": "i_7hpig3s",
+        "id": "i_edbzw7p",
         "title": "Harbour Lights Festival",
         "text": "Campaign · Posters · Social",
         "image": "{{media:work-harbour}}"
        },
        {
-        "id": "i_2eep11u",
+        "id": "i_3oakfxy",
         "title": "Kiln Coffee Roasters",
         "text": "Brand identity · Packaging",
         "image": "{{media:work-kiln}}"
        },
        {
-        "id": "i_5oux63z",
+        "id": "i_9zrca9h",
         "title": "Fieldline Outdoor",
         "text": "Website · Art direction",
         "image": "{{media:work-field}}"
@@ -1279,7 +1350,7 @@
       }
      },
      {
-      "id": "s_a9wnjff",
+      "id": "s_070a7wu",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1316,7 +1387,7 @@
    "title": "Services",
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -1326,7 +1397,52 @@
     },
     "sections": [
      {
-      "id": "s_hprzx62",
+      "id": "s_1itxhdx",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Services",
+       "accent": "",
+       "body": "We do three things: brand identity, websites and campaigns. Projects start from around 12,000 and run six to sixteen weeks.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#0E0F12"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_thp9az8",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1338,25 +1454,25 @@
       },
       "items": [
        {
-        "id": "i_6td1127",
+        "id": "i_6nnlnom",
         "title": "Brand identity",
         "text": "Strategy workshop, naming, logo, type and colour system, and a guideline your team will actually use. From 12,000, six to ten weeks.",
         "icon": "star"
        },
        {
-        "id": "i_uz7yly8",
+        "id": "i_al2qpr5",
         "title": "Websites",
         "text": "Design, copy and build in one team, on a CMS you can edit yourself. From 18,000, eight to sixteen weeks.",
         "icon": "monitor"
        },
        {
-        "id": "i_noh9ho6",
+        "id": "i_f1byyb3",
         "title": "Campaigns",
         "text": "One big idea carried across posters, film, social and launch events. Priced per campaign after a first call.",
         "icon": "zap"
        },
        {
-        "id": "i_r5kncuy",
+        "id": "i_6viz296",
         "title": "Ongoing design",
         "text": "A fixed number of studio days each month for the work that keeps coming. From 4,500 a month.",
         "icon": "calendar"
@@ -1372,7 +1488,7 @@
       }
      },
      {
-      "id": "s_w48guc1",
+      "id": "s_rlf8tpa",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -1383,22 +1499,22 @@
       },
       "items": [
        {
-        "id": "i_g2u7hte",
+        "id": "i_y1yz7oy",
         "title": "Listen",
         "text": "A half-day workshop with your team to find what makes you different."
        },
        {
-        "id": "i_21eb7bm",
+        "id": "i_vcbvw6g",
         "title": "Define",
         "text": "One page of strategy and the idea everything will hang on."
        },
        {
-        "id": "i_qqjmq3s",
+        "id": "i_2k8daf8",
         "title": "Make",
         "text": "Design, writing and build in weekly rounds you can see and comment on."
        },
        {
-        "id": "i_ncjeue4",
+        "id": "i_hihkga2",
         "title": "Launch",
         "text": "We ship it with you and stay on for the first month after."
        }
@@ -1417,7 +1533,7 @@
       }
      },
      {
-      "id": "s_d6xqrs3",
+      "id": "s_9e87x2l",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1452,7 +1568,7 @@
    "title": "Contact",
    "doc": {
     "site": {
-     "brand": "#C93D0E",
+     "brand": "#B2360C",
      "fontPair": "modern",
      "corners": "sharp",
      "headingFont": "Space Grotesk",
@@ -1462,7 +1578,52 @@
     },
     "sections": [
      {
-      "id": "s_w4ulrgu",
+      "id": "s_xrj3ugk",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Contact",
+       "accent": "",
+       "body": "Tell us about your project, your timeline and your budget. We reply within two working days.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#0E0F12"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_unksa0u",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,

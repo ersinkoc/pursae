@@ -11,7 +11,7 @@ export const clearwaterDental: SiteSpec = {
     'A calm family dental clinic: an emergency line strip, a split hero with a portrait illustration, treatments in gradient-framed cards, the clinic story, a starred patient review, a first-visit timeline with questions and an appointment form. Lexend and Figtree, self-hosted.',
   tags: ['Health', 'Business', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Gentle family dentistry',
-  site: { brand: '#0B7A75', fontPair: 'plain', corners: 'round', headingFont: 'Lexend', headingWeight: 600, bodyFont: 'Figtree', bodyWeight: 400 },
+  site: { brand: '#0A6F6A', fontPair: 'plain', corners: 'round', headingFont: 'Lexend', headingWeight: 600, bodyFont: 'Figtree', bodyWeight: 400 },
   colors: { paper: '#FCFEFE', cream: '#E7F4F1', deep: '#0F3B3A', ink: '#0E3433', text: '#2A4442', muted: '#566E6B', line: '#CFE3DF' },
   fonts: {
     heading: { family: 'Lexend', file: 'lexend.woff2', weight: '300 700' },

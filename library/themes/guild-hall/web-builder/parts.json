@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_ro6xmtw",
+      "id": "s_7tkcarf",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -42,7 +42,7 @@
       }
      },
      {
-      "id": "s_z5sf886",
+      "id": "s_u9sdbut",
       "kind": "nav",
       "name": "Header",
       "hidden": false,
@@ -66,7 +66,7 @@
       }
      },
      {
-      "id": "s_q73hz3l",
+      "id": "s_aandh7e",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -81,7 +81,7 @@
       }
      },
      {
-      "id": "s_hp82rqw",
+      "id": "s_4qnewrx",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -125,7 +125,7 @@
     },
     "sections": [
      {
-      "id": "s_4e9wkk7",
+      "id": "s_9w9ul5r",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -160,7 +160,7 @@
       }
      },
      {
-      "id": "s_eu4i5ab",
+      "id": "s_q2sd1sg",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -171,28 +171,28 @@
       },
       "items": [
        {
-        "id": "i_lj67s03",
+        "id": "i_6a4zk6b",
         "title": "Looking for Group",
         "text": "Teammates for ranked, raids and co-op nights.",
         "icon": "shield",
         "href": "/forums/f/looking-for-group/"
        },
        {
-        "id": "i_z2ixlx8",
+        "id": "i_nnp6ejs",
         "title": "Guides and Builds",
         "text": "Loadouts, tier lists and walkthroughs.",
         "icon": "box",
         "href": "/forums/f/guides-and-builds/"
        },
        {
-        "id": "i_5kx8xs0",
+        "id": "i_sha5zx2",
         "title": "Clips and Highlights",
         "text": "Your best plays and your finest fails.",
         "icon": "puzzle",
         "href": "/forums/f/clips-and-highlights/"
        },
        {
-        "id": "i_43tvp5o",
+        "id": "i_rndaa2y",
         "title": "Off-Topic Tavern",
         "text": "Music, memes and everything else.",
         "icon": "zap",
@@ -209,7 +209,7 @@
       }
      },
      {
-      "id": "s_rh5gqbj",
+      "id": "s_lxqmrax",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -220,25 +220,25 @@
       },
       "items": [
        {
-        "id": "i_zwmanhv",
+        "id": "i_gigr7zl",
         "title": "Real squads",
         "text": "Post your rank, role and schedule, and find people who play like you.",
         "icon": "shield"
        },
        {
-        "id": "i_6x2i03u",
+        "id": "i_ds91y0t",
         "title": "Guides that last",
         "text": "Builds and strategies kept current by the players who run them.",
         "icon": "box"
        },
        {
-        "id": "i_8z64lk0",
+        "id": "i_dodtl11",
         "title": "Fair moderation",
         "text": "Clear rules, active moderators and zero tolerance for harassment.",
         "icon": "puzzle"
        },
        {
-        "id": "i_kjy5av7",
+        "id": "i_tsxm9pk",
         "title": "Free forever",
         "text": "Free to join, and no ads between the posts.",
         "icon": "zap"
@@ -254,7 +254,7 @@
       }
      },
      {
-      "id": "s_u53itkn",
+      "id": "s_xqf5g6j",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -278,7 +278,7 @@
       }
      },
      {
-      "id": "s_cjuvbb0",
+      "id": "s_b3lg4vs",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -298,7 +298,7 @@
       }
      },
      {
-      "id": "s_95pn3nm",
+      "id": "s_r44kk4s",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -317,8 +317,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#2B1757",
-       "titleColor": "#F4F1FF"
+       "bg": "#2B1757"
       }
      }
     ]
@@ -344,7 +343,7 @@
     },
     "sections": [
      {
-      "id": "s_zkn8ljk",
+      "id": "s_1yac9sk",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -354,7 +353,7 @@
       },
       "items": [
        {
-        "id": "c_ouh23q1",
+        "id": "c_r7aa2o3",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -363,7 +362,7 @@
         }
        },
        {
-        "id": "c_xyucg0n",
+        "id": "c_dchamtx",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -420,7 +419,7 @@
       }
      },
      {
-      "id": "s_mohazxt",
+      "id": "s_sk2mxeo",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -430,7 +429,7 @@
       },
       "items": [
        {
-        "id": "c_xardzh4",
+        "id": "c_nrl2es1",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -440,13 +439,13 @@
         }
        },
        {
-        "id": "c_u0ooe93",
+        "id": "c_0qw7t22",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_amtbujj",
+        "id": "c_t04u58k",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -456,19 +455,19 @@
         }
        },
        {
-        "id": "c_wdwmq51",
+        "id": "c_p6eppvb",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_pp23ifo",
+        "id": "c_sxl3g4d",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_e7tv9zv",
+        "id": "c_0jq8me8",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -540,7 +539,7 @@
     },
     "sections": [
      {
-      "id": "s_g5io2p3",
+      "id": "s_n28pp2m",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -550,7 +549,7 @@
       },
       "items": [
        {
-        "id": "c_7mtg8ej",
+        "id": "c_4iu837s",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -603,7 +602,7 @@
       }
      },
      {
-      "id": "s_6575oqz",
+      "id": "s_yuzikvk",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -613,7 +612,7 @@
       },
       "items": [
        {
-        "id": "c_7buf8el",
+        "id": "c_32wei26",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -623,13 +622,13 @@
         }
        },
        {
-        "id": "c_mjfbmlr",
+        "id": "c_q0fjn1q",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_sslspju",
+        "id": "c_nyshyjs",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -701,7 +700,7 @@
     },
     "sections": [
      {
-      "id": "s_ur5otsw",
+      "id": "s_65ynant",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -711,7 +710,7 @@
       },
       "items": [
        {
-        "id": "c_fmvq2tu",
+        "id": "c_it17e5t",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -719,7 +718,7 @@
         }
        },
        {
-        "id": "c_r8i1m3z",
+        "id": "c_u7tm30m",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -769,7 +768,7 @@
       }
      },
      {
-      "id": "s_6bi4rwj",
+      "id": "s_rdbcxcu",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -788,11 +787,11 @@
       },
       "items": [
        {
-        "id": "c_yb8ajy5",
+        "id": "c_6udyvcp",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_yd64fhr",
+         "id": "s_rll32uw",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -802,7 +801,7 @@
          },
          "items": [
           {
-           "id": "c_nxbqp4c",
+           "id": "c_68agorx",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -812,7 +811,7 @@
            }
           },
           {
-           "id": "c_m0hht6u",
+           "id": "c_tgxi8sb",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -823,7 +822,7 @@
            }
           },
           {
-           "id": "c_aloslt1",
+           "id": "c_2kv6gc0",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -832,7 +831,7 @@
            }
           },
           {
-           "id": "c_bw29bpm",
+           "id": "c_ltw1tub",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -950,7 +949,7 @@
     },
     "sections": [
      {
-      "id": "s_3tow5xb",
+      "id": "s_c7hqe3l",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -960,7 +959,7 @@
       },
       "items": [
        {
-        "id": "c_nu6v9dl",
+        "id": "c_6rn1lhy",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -969,7 +968,7 @@
         }
        },
        {
-        "id": "c_nj2piu8",
+        "id": "c_4w56m3n",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -1022,7 +1021,7 @@
       }
      },
      {
-      "id": "s_gijm5n4",
+      "id": "s_qa2jfyk",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1041,11 +1040,11 @@
       },
       "items": [
        {
-        "id": "c_67gntvc",
+        "id": "c_d78prxl",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_e9a56n7",
+         "id": "s_cpgt8u4",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1055,7 +1054,7 @@
          },
          "items": [
           {
-           "id": "c_rbkdoj9",
+           "id": "c_8zhaz80",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1065,7 +1064,7 @@
            }
           },
           {
-           "id": "c_vl5m2gm",
+           "id": "c_ag7kv99",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1076,7 +1075,7 @@
            }
           },
           {
-           "id": "c_52c92rt",
+           "id": "c_4turaoa",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1085,7 +1084,7 @@
            }
           },
           {
-           "id": "c_8xlladj",
+           "id": "c_znhlmv9",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1203,26 +1202,52 @@
     },
     "sections": [
      {
-      "id": "s_wpenneh",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_c9sresf",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "You fell off the map",
-       "body": "This page does not exist, or it moved to a new zone."
+       "accent": "",
+       "body": "This page does not exist, or it moved to a new zone.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "dark",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
        "bg": "#120A26"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_jtqkq56",
+      "id": "s_xof182m",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1241,8 +1266,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#2B1757",
-       "titleColor": "#F4F1FF"
+       "bg": "#2B1757"
       }
      }
     ]
@@ -1266,26 +1290,52 @@
     },
     "sections": [
      {
-      "id": "s_npjan2f",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_gk45n2u",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Guild rules",
-       "body": "A few short rules keep the hall a good place to hang out. Moderators apply them fairly and in the open."
+       "accent": "",
+       "body": "A few short rules keep the hall a good place to hang out. Moderators apply them fairly and in the open.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "dark",
        "align": "left",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
        "bg": "#1B1035"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_a5altr5",
+      "id": "s_fe601ak",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1296,25 +1346,25 @@
       },
       "items": [
        {
-        "id": "i_4g8ysfl",
+        "id": "i_p6klc1z",
         "title": "Be kind",
         "text": "Criticise plays, never people. No slurs, no harassment, no dogpiling.",
         "icon": "shield"
        },
        {
-        "id": "i_t0gnz2s",
+        "id": "i_vek1b3e",
         "title": "Tag spoilers",
         "text": "Story beats and leaks go behind a spoiler tag, never in a title.",
         "icon": "box"
        },
        {
-        "id": "i_x263cnf",
+        "id": "i_xu4zn34",
         "title": "Right channel",
         "text": "Post where your topic belongs; moderators may move threads that wander.",
         "icon": "puzzle"
        },
        {
-        "id": "i_0fmt1fk",
+        "id": "i_dtbf980",
         "title": "No cheats, no trading",
         "text": "No cheat links, account sales or real-money trades.",
         "icon": "zap"
@@ -1330,7 +1380,7 @@
       }
      },
      {
-      "id": "s_bm2r5ld",
+      "id": "s_cud32yw",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1353,7 +1403,7 @@
       }
      },
      {
-      "id": "s_6cgqxdq",
+      "id": "s_je9rtih",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1372,8 +1422,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#2B1757",
-       "titleColor": "#F4F1FF"
+       "bg": "#2B1757"
       }
      }
     ]
@@ -1398,14 +1447,59 @@
     },
     "sections": [
      {
-      "id": "s_g8yk675",
+      "id": "s_kl6s4in",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "About Guild Hall",
+       "accent": "",
+       "body": "Guild Hall started as a raid group chat and grew into a home for players of every game. Questions, partnership ideas or something a moderator should see? Write to the team.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#120A26"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_0rfmcsf",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
       "content": {
-       "eyebrow": "Contact",
-       "title": "About Guild Hall",
-       "body": "Guild Hall started as a raid group chat and grew into a home for players of every game. Questions, partnership ideas or something a moderator should see? Write to the team.",
+       "eyebrow": "",
+       "title": "",
+       "body": "",
        "primary": "Send message"
       },
       "items": [],

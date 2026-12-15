@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_b9len4p",
+      "id": "s_dxkuarn",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -44,7 +44,7 @@
       }
      },
      {
-      "id": "s_x2nvhky",
+      "id": "s_0d12zwe",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -63,12 +63,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_b3v6iad",
+      "id": "s_ndcmehb",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -83,7 +82,7 @@
       }
      },
      {
-      "id": "s_gafr4lf",
+      "id": "s_11bedqi",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -117,7 +116,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -127,7 +126,7 @@
     },
     "sections": [
      {
-      "id": "s_oldt1qy",
+      "id": "s_preoecn",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -160,25 +159,25 @@
       },
       "items": [
        {
-        "id": "i_0v9a3jd",
+        "id": "i_c2c7nwp",
         "title": "Keynotes",
         "text": "",
         "icon": "mic"
        },
        {
-        "id": "i_pbqunlh",
+        "id": "i_dsajm5i",
         "title": "Workshops",
         "text": "",
         "icon": "code"
        },
        {
-        "id": "i_7uprcwc",
+        "id": "i_8r36tf8",
         "title": "Design track",
         "text": "",
         "icon": "palette"
        },
        {
-        "id": "i_vze0xzv",
+        "id": "i_a2pz5n1",
         "title": "Meetups",
         "text": "",
         "icon": "users"
@@ -197,7 +196,7 @@
       }
      },
      {
-      "id": "s_vd1pihe",
+      "id": "s_x2qoht9",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -209,19 +208,19 @@
       },
       "items": [
        {
-        "id": "i_5uoe02u",
+        "id": "i_us4r2e7",
         "title": "3 days",
         "text": "of talks, workshops and evening meetups",
         "icon": "calendar"
        },
        {
-        "id": "i_dgg0k54",
+        "id": "i_ow7cwkz",
         "title": "64",
         "text": "speakers from product teams and studios",
         "icon": "mic"
        },
        {
-        "id": "i_simphd5",
+        "id": "i_o2a93pp",
         "title": "18",
         "text": "hands-on workshops in small groups",
         "icon": "code"
@@ -233,8 +232,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "grid": {
        "gapX": 32,
@@ -242,7 +240,7 @@
       }
      },
      {
-      "id": "s_0uea37p",
+      "id": "s_yevsv2x",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -265,12 +263,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#F2EFFB",
-       "titleColor": "#1E1A4D"
+       "bg": "#F2EFFB"
       }
      },
      {
-      "id": "s_6homdoo",
+      "id": "s_dva257s",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -291,7 +288,7 @@
       }
      },
      {
-      "id": "s_7qb3ivj",
+      "id": "s_9etyc9w",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -310,7 +307,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#CF3A2C"
+       "bg": "#B43226"
       }
      }
     ]
@@ -326,7 +323,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -336,7 +333,7 @@
     },
     "sections": [
      {
-      "id": "s_xd2gr9r",
+      "id": "s_ndcsi8b",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -346,7 +343,7 @@
       },
       "items": [
        {
-        "id": "c_9luyirm",
+        "id": "c_zdblv5b",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -355,7 +352,7 @@
         }
        },
        {
-        "id": "c_tb34bs9",
+        "id": "c_icoi7tr",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -374,8 +371,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -413,7 +409,7 @@
       }
      },
      {
-      "id": "s_jeolabf",
+      "id": "s_zgo10a6",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -423,7 +419,7 @@
       },
       "items": [
        {
-        "id": "c_jdm5au2",
+        "id": "c_jou1v0w",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -433,13 +429,13 @@
         }
        },
        {
-        "id": "c_urvn48t",
+        "id": "c_07xwbpj",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_4fr9b43",
+        "id": "c_m9e7gkn",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -449,19 +445,19 @@
         }
        },
        {
-        "id": "c_ol8raw3",
+        "id": "c_xmthvsl",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_4ku9gok",
+        "id": "c_tv940y9",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_9380hwf",
+        "id": "c_vbbog31",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -473,8 +469,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -524,7 +519,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -534,7 +529,7 @@
     },
     "sections": [
      {
-      "id": "s_o1l1ftc",
+      "id": "s_f3imkgw",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -544,7 +539,7 @@
       },
       "items": [
        {
-        "id": "c_lp6qept",
+        "id": "c_5czccsx",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -559,8 +554,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -598,7 +592,7 @@
       }
      },
      {
-      "id": "s_ia2swwv",
+      "id": "s_83zyf41",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -608,7 +602,7 @@
       },
       "items": [
        {
-        "id": "c_1qh9q50",
+        "id": "c_2fa9tci",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -618,13 +612,13 @@
         }
        },
        {
-        "id": "c_qkyao8s",
+        "id": "c_wtippml",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_9nne5ji",
+        "id": "c_sx88us3",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -636,8 +630,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -687,7 +680,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -697,7 +690,7 @@
     },
     "sections": [
      {
-      "id": "s_g4vfyfq",
+      "id": "s_kmiby21",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -707,7 +700,7 @@
       },
       "items": [
        {
-        "id": "c_w20f0rc",
+        "id": "c_3tjkepo",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -715,7 +708,7 @@
         }
        },
        {
-        "id": "c_c9fswei",
+        "id": "c_5j3kswr",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -727,8 +720,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -766,7 +758,7 @@
       }
      },
      {
-      "id": "s_hs7jf1l",
+      "id": "s_rv883aa",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -785,11 +777,11 @@
       },
       "items": [
        {
-        "id": "c_uwpdn7y",
+        "id": "c_68zrmen",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_7cfqche",
+         "id": "s_yfipbde",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -799,7 +791,7 @@
          },
          "items": [
           {
-           "id": "c_0rc9eox",
+           "id": "c_619vpfi",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -809,7 +801,7 @@
            }
           },
           {
-           "id": "c_dq708de",
+           "id": "c_icbrha7",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -820,7 +812,7 @@
            }
           },
           {
-           "id": "c_ye6clwj",
+           "id": "c_a536z7n",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -829,7 +821,7 @@
            }
           },
           {
-           "id": "c_ozy0g5u",
+           "id": "c_yp36gsm",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -887,8 +879,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -938,7 +929,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -948,7 +939,7 @@
     },
     "sections": [
      {
-      "id": "s_to7llor",
+      "id": "s_rdcabof",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -958,7 +949,7 @@
       },
       "items": [
        {
-        "id": "c_pe7b2kq",
+        "id": "c_hr2updf",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -967,7 +958,7 @@
         }
        },
        {
-        "id": "c_sb5ueoj",
+        "id": "c_e03pevy",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -982,8 +973,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1021,7 +1011,7 @@
       }
      },
      {
-      "id": "s_a9k8ktv",
+      "id": "s_5m8aqt7",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1040,11 +1030,11 @@
       },
       "items": [
        {
-        "id": "c_wzi2hvj",
+        "id": "c_upa9r0y",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_lj4g6tf",
+         "id": "s_lk3clvx",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1054,7 +1044,7 @@
          },
          "items": [
           {
-           "id": "c_cdbt6tr",
+           "id": "c_rvalhx3",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1064,7 +1054,7 @@
            }
           },
           {
-           "id": "c_fzdpt78",
+           "id": "c_iup2er7",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1075,7 +1065,7 @@
            }
           },
           {
-           "id": "c_emd04sq",
+           "id": "c_iuenwrk",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1084,7 +1074,7 @@
            }
           },
           {
-           "id": "c_v60opvp",
+           "id": "c_8i1f8z9",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1142,8 +1132,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -1193,7 +1182,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -1203,27 +1192,52 @@
     },
     "sections": [
      {
-      "id": "s_vyo534e",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_y9934hh",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This session is not on the schedule",
-       "body": "The page you were looking for has moved or never existed."
+       "accent": "",
+       "body": "The page you were looking for has moved or never existed.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_3ibtm6e",
+      "id": "s_nnzjm78",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1242,7 +1256,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#CF3A2C"
+       "bg": "#B43226"
       }
      }
     ]
@@ -1256,7 +1270,7 @@
    "title": "Schedule",
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -1266,7 +1280,52 @@
     },
     "sections": [
      {
-      "id": "s_uzcpnth",
+      "id": "s_130eyuk",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Schedule",
+       "accent": "",
+       "body": "Summit Week runs from 12 to 14 May 2027 at Riverside Hall. Doors open at 8:30 every day; talks start at 9:30 and the last session ends at 18:00.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_yeb2nj9",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -1277,17 +1336,17 @@
       },
       "items": [
        {
-        "id": "i_lj7qcew",
+        "id": "i_7gw1mf8",
         "title": "Day 1 · Tuesday 12 May · Build",
         "text": "Opening keynote at 9:30, then talks on architecture, performance and developer tools. Welcome drinks on the terrace from 18:30."
        },
        {
-        "id": "i_8wei4j0",
+        "id": "i_z48s0x9",
         "title": "Day 2 · Wednesday 13 May · Design",
         "text": "Design systems, accessibility and product research on the main stage; hands-on workshops in the side rooms all day."
        },
        {
-        "id": "i_0t7f7sz",
+        "id": "i_sqpff2j",
         "title": "Day 3 · Thursday 14 May · Ship",
         "text": "Talks on launching, measuring and running products, a live demo session and the closing keynote at 17:00."
        }
@@ -1298,15 +1357,14 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F2EFFB",
-       "titleColor": "#1E1A4D"
+       "bg": "#F2EFFB"
       },
       "grid": {
        "gapY": 20
       }
      },
      {
-      "id": "s_v3mgktt",
+      "id": "s_stcuowc",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1325,7 +1383,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#CF3A2C"
+       "bg": "#B43226"
       }
      }
     ]
@@ -1340,7 +1398,7 @@
    "title": "Speakers",
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -1350,7 +1408,52 @@
     },
     "sections": [
      {
-      "id": "s_7pyg2mc",
+      "id": "s_pfhhfcb",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Speakers",
+       "accent": "",
+       "body": "Sixty-four speakers from product teams, design studios and open-source projects. Here are a few of the people opening each day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_ry2ux58",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1362,31 +1465,31 @@
       },
       "items": [
        {
-        "id": "i_e9h6nq2",
+        "id": "i_zu9rdrt",
         "title": "Dana Okafor · Opening keynote",
         "text": "Principal engineer at Lumen Cloud, on building platforms that stay small as teams grow.",
         "icon": "mic"
        },
        {
-        "id": "i_o49o4xx",
+        "id": "i_a59x1h4",
         "title": "Tomás Reyes",
         "text": "Design systems lead at Fieldnote, on tokens, themes and one source of truth.",
         "icon": "palette"
        },
        {
-        "id": "i_i45kf4c",
+        "id": "i_s3ujxrg",
         "title": "Priya Natarajan",
         "text": "Accessibility researcher, on testing with real assistive technology.",
         "icon": "eye"
        },
        {
-        "id": "i_6l8cp4m",
+        "id": "i_2h91ti3",
         "title": "Jonas Weber",
         "text": "Maintainer of an open-source build tool, on fast feedback loops.",
         "icon": "terminal"
        },
        {
-        "id": "i_f0173z9",
+        "id": "i_nid7ygw",
         "title": "Aiko Tanaka · Closing keynote",
         "text": "Head of product at Harbor Apps, on what to measure after launch day.",
         "icon": "chart"
@@ -1398,12 +1501,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_dy8cmrt",
+      "id": "s_ro4euh5",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -1421,8 +1523,7 @@
        "padding": 112,
        "titleSize": 40,
        "hideOn": [],
-       "bg": "#F2EFFB",
-       "titleColor": "#1E1A4D"
+       "bg": "#F2EFFB"
       }
      }
     ]
@@ -1437,7 +1538,7 @@
    "title": "Tickets",
    "doc": {
     "site": {
-     "brand": "#CF3A2C",
+     "brand": "#B43226",
      "fontPair": "modern",
      "corners": "soft",
      "headingFont": "Archivo",
@@ -1447,7 +1548,52 @@
     },
     "sections": [
      {
-      "id": "s_8id2rte",
+      "id": "s_3qok4t7",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Tickets",
+       "accent": "",
+       "body": "Choose a one-day pass, the full three days or the full pass with workshops. Student and team discounts are available; write to hello@summit-week.test.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_9jtvpvq",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1461,19 +1607,19 @@
       },
       "items": [
        {
-        "id": "i_vhsx722",
+        "id": "i_gakk3sw",
         "title": "Day pass",
         "text": "$249\nOne day of your choice\nAll talks that day\nLunch and coffee",
         "icon": "calendar"
        },
        {
-        "id": "i_7sibgq8",
+        "id": "i_193dumk",
         "title": "Full pass",
         "text": "$590\nAll three days\nTwo workshops of your choice\nWelcome drinks",
         "icon": "star"
        },
        {
-        "id": "i_c2fdtvk",
+        "id": "i_r9y66ey",
         "title": "Team of five",
         "text": "$2,450\nFive full passes\nReserved seats together\nOne invoice",
         "icon": "users"
@@ -1485,12 +1631,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F2EFFB",
-       "titleColor": "#1E1A4D"
+       "bg": "#F2EFFB"
       }
      },
      {
-      "id": "s_7nf2m9n",
+      "id": "s_9wb3dsl",
       "kind": "faq",
       "name": "FAQ",
       "hidden": false,
@@ -1501,22 +1646,22 @@
       },
       "items": [
        {
-        "id": "i_eb1kus3",
+        "id": "i_hgm9woh",
         "title": "Can I change the name on my ticket?",
         "text": "Yes, free of charge until 1 May. Write to us with the order number and the new name."
        },
        {
-        "id": "i_1axqnbc",
+        "id": "i_oatehyw",
         "title": "Are the talks recorded?",
         "text": "All main-stage talks are recorded and sent to ticket holders within two weeks. Workshops are not recorded."
        },
        {
-        "id": "i_622p8zm",
+        "id": "i_d43jnzs",
         "title": "Where should I stay?",
         "text": "We hold room blocks at two hotels near Central Station; the booking code comes with your ticket."
        },
        {
-        "id": "i_rnp69n2",
+        "id": "i_m0ozrq2",
         "title": "Is the venue accessible?",
         "text": "Riverside Hall is step-free with lifts to every floor, live captions on both stages and a quiet room."
        }
@@ -1527,12 +1672,11 @@
        "padding": 112,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#1E1A4D"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_uyqzbb5",
+      "id": "s_98b60kq",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,

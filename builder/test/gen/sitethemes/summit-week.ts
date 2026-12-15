@@ -11,7 +11,7 @@ export const summitWeek: SiteSpec = {
     'A three-day tech and design conference: a countdown strip, an event hero with date and venue, the festival in numbers, the venue with a stat card, the three days on a timeline, speakers, ticket tiers, questions and a newsletter. Archivo and Inter, self-hosted.',
   tags: ['Technology', 'Event', 'Conference', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Three days of talks and workshops on building better software',
-  site: { brand: '#CF3A2C', fontPair: 'modern', corners: 'soft', headingFont: 'Archivo', headingWeight: 700, bodyFont: 'Inter', bodyWeight: 400 },
+  site: { brand: '#B43226', fontPair: 'modern', corners: 'soft', headingFont: 'Archivo', headingWeight: 700, bodyFont: 'Inter', bodyWeight: 400 },
   colors: { paper: '#FFFFFF', cream: '#F2EFFB', deep: '#1A1740', ink: '#1E1A4D', text: '#2E2B52', muted: '#5C5880', line: '#DEDAF0' },
   fonts: {
     heading: { family: 'Archivo', file: 'archivo.woff2', weight: '300 700' },

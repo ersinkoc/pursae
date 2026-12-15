@@ -11,7 +11,7 @@ export const harborLaw: SiteSpec = {
     'A small law firm with plain-language advice: a two-row header with phone and email, an editorial hero, the practice areas as a checklist, how a case goes in steps, a client quote, numbered questions and a free first call. Playfair Display and Libre Franklin, self-hosted.',
   tags: ['Business', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Plain-language legal advice for families, tenants and workers',
-  site: { brand: '#8A6A2A', fontPair: 'elegant', corners: 'sharp', headingFont: 'Playfair Display', headingWeight: 600, bodyFont: 'Libre Franklin', bodyWeight: 400 },
+  site: { brand: '#7B5F25', fontPair: 'elegant', corners: 'sharp', headingFont: 'Playfair Display', headingWeight: 600, bodyFont: 'Libre Franklin', bodyWeight: 400 },
   colors: { paper: '#FAF8F3', cream: '#EFEAE0', deep: '#14223A', ink: '#15233D', text: '#2C3445', muted: '#5E6472', line: '#DCD5C6' },
   fonts: {
     heading: { family: 'Playfair Display', file: 'playfair-display.woff2', weight: '300 700' },

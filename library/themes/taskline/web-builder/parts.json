@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_ihgsw2f",
+      "id": "s_k77z5n1",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -44,7 +44,7 @@
       }
      },
      {
-      "id": "s_vt09fju",
+      "id": "s_ux5btrw",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -65,12 +65,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_t1i8dxk",
+      "id": "s_0lx9y4v",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -85,7 +84,7 @@
       }
      },
      {
-      "id": "s_kksju1j",
+      "id": "s_c6vmy8w",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -129,7 +128,7 @@
     },
     "sections": [
      {
-      "id": "s_6z9nyo8",
+      "id": "s_vu57vdb",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -156,17 +155,17 @@
       },
       "items": [
        {
-        "id": "i_4gieprx",
+        "id": "i_h0vk85j",
         "title": "14-day free trial",
         "text": ""
        },
        {
-        "id": "i_kn55det",
+        "id": "i_swyrjfa",
         "title": "No card needed",
         "text": ""
        },
        {
-        "id": "i_fgj2p0g",
+        "id": "i_aw41a42",
         "title": "Free for up to 3 people",
         "text": ""
        }
@@ -177,15 +176,14 @@
        "padding": 96,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#F1F0FC",
-       "titleColor": "#16173A"
+       "bg": "#F1F0FC"
       },
       "bg": {
        "decor": "none"
       }
      },
      {
-      "id": "s_rke2odo",
+      "id": "s_d9gg5ud",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -197,31 +195,31 @@
       },
       "items": [
        {
-        "id": "i_5oq98en",
+        "id": "i_w0190yn",
         "title": "Boards that move",
         "text": "Drag cards from To do to Done, set owners and due dates, and see who is overloaded at a glance.",
         "icon": "layout"
        },
        {
-        "id": "i_lxd167f",
+        "id": "i_p28gfso",
         "title": "Timelines",
         "text": "Plan launches week by week and shift a whole project with one drag when dates change.",
         "icon": "calendar"
        },
        {
-        "id": "i_r3p638u",
+        "id": "i_zxhlwnm",
         "title": "Recurring tasks",
         "text": "Weekly reports and monthly invoices create themselves, assigned to the right person.",
         "icon": "repeat"
        },
        {
-        "id": "i_6yxia3t",
+        "id": "i_42rh9g6",
         "title": "Progress reports",
         "text": "Burn-down charts and workload views, ready for Monday without a spreadsheet.",
         "icon": "chart"
        },
        {
-        "id": "i_tedaz1e",
+        "id": "i_l8chpdf",
         "title": "Integrations",
         "text": "Connect Slack, Google Calendar, GitHub and email in a few clicks.",
         "icon": "plug"
@@ -233,12 +231,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_8gum4xt",
+      "id": "s_ihticr2",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -249,17 +246,17 @@
       },
       "items": [
        {
-        "id": "i_3mtcr5y",
+        "id": "i_lho52ow",
         "title": "Import your tasks",
         "text": "Bring them over from a spreadsheet, Trello or Asana with one upload."
        },
        {
-        "id": "i_4w2txrm",
+        "id": "i_0mauby3",
         "title": "Invite the team",
         "text": "Add people by email and give each project its own owners."
        },
        {
-        "id": "i_5rwkiwm",
+        "id": "i_b99ayec",
         "title": "Plan the first sprint",
         "text": "Pick a template, set dates and watch the timeline fill in."
        }
@@ -270,8 +267,7 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F1F0FC",
-       "titleColor": "#16173A"
+       "bg": "#F1F0FC"
       },
       "grid": {
        "gapX": 32,
@@ -279,7 +275,7 @@
       }
      },
      {
-      "id": "s_cwhoxil",
+      "id": "s_ez2vhcr",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -302,7 +298,7 @@
       }
      },
      {
-      "id": "s_74n5jj7",
+      "id": "s_eugrqk0",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -347,7 +343,7 @@
     },
     "sections": [
      {
-      "id": "s_d1k3vhn",
+      "id": "s_0ssb8bh",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -357,7 +353,7 @@
       },
       "items": [
        {
-        "id": "c_4cuv2cs",
+        "id": "c_9nmdnw0",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -366,7 +362,7 @@
         }
        },
        {
-        "id": "c_908kmkc",
+        "id": "c_eldpkoq",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -385,8 +381,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -424,7 +419,7 @@
       }
      },
      {
-      "id": "s_8d6f0r0",
+      "id": "s_mgep5kv",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -434,7 +429,7 @@
       },
       "items": [
        {
-        "id": "c_3kcuw7o",
+        "id": "c_ez3c5i2",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -444,13 +439,13 @@
         }
        },
        {
-        "id": "c_lre6vfw",
+        "id": "c_jvagnp4",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_1ijhmrb",
+        "id": "c_0n6sjzq",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -460,19 +455,19 @@
         }
        },
        {
-        "id": "c_kft5qaf",
+        "id": "c_k9us4mc",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_rcm1w0g",
+        "id": "c_c97pkpd",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_x8gz5sh",
+        "id": "c_puk0m4n",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -484,8 +479,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -545,7 +539,7 @@
     },
     "sections": [
      {
-      "id": "s_56c8rzf",
+      "id": "s_m91o9us",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -555,7 +549,7 @@
       },
       "items": [
        {
-        "id": "c_1pkx00i",
+        "id": "c_t6n8v3g",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -570,8 +564,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -609,7 +602,7 @@
       }
      },
      {
-      "id": "s_z9a2cx2",
+      "id": "s_mqhh0xm",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -619,7 +612,7 @@
       },
       "items": [
        {
-        "id": "c_o6z14am",
+        "id": "c_avsh2c8",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -629,13 +622,13 @@
         }
        },
        {
-        "id": "c_gmkk9sz",
+        "id": "c_qe0jbxf",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_4mt7ymu",
+        "id": "c_39k51qy",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -647,8 +640,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -708,7 +700,7 @@
     },
     "sections": [
      {
-      "id": "s_mb1z99u",
+      "id": "s_l8z297t",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -718,7 +710,7 @@
       },
       "items": [
        {
-        "id": "c_s0g0p45",
+        "id": "c_tzmfa18",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -726,7 +718,7 @@
         }
        },
        {
-        "id": "c_mhaay56",
+        "id": "c_stj5j28",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -738,8 +730,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -777,7 +768,7 @@
       }
      },
      {
-      "id": "s_kwe8nfn",
+      "id": "s_qxvlx4h",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -796,11 +787,11 @@
       },
       "items": [
        {
-        "id": "c_5h1r8bw",
+        "id": "c_hkim7uv",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_67btlua",
+         "id": "s_mymd8gy",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -810,7 +801,7 @@
          },
          "items": [
           {
-           "id": "c_oq0dzxm",
+           "id": "c_i4568m9",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -820,7 +811,7 @@
            }
           },
           {
-           "id": "c_r5h9xbn",
+           "id": "c_llneoxr",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -831,7 +822,7 @@
            }
           },
           {
-           "id": "c_6xg6tpd",
+           "id": "c_wlmx1ls",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -840,7 +831,7 @@
            }
           },
           {
-           "id": "c_cgshtvd",
+           "id": "c_ttku4rt",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -898,8 +889,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -959,7 +949,7 @@
     },
     "sections": [
      {
-      "id": "s_hdx6w6e",
+      "id": "s_qbdqj8o",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -969,7 +959,7 @@
       },
       "items": [
        {
-        "id": "c_oot9ps1",
+        "id": "c_q48z7o4",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -978,7 +968,7 @@
         }
        },
        {
-        "id": "c_6nimzbl",
+        "id": "c_siyvku3",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -993,8 +983,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1032,7 +1021,7 @@
       }
      },
      {
-      "id": "s_12vqxfj",
+      "id": "s_3bzcofo",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1051,11 +1040,11 @@
       },
       "items": [
        {
-        "id": "c_bafnbuh",
+        "id": "c_0x4655g",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_guxynsp",
+         "id": "s_njx7ks8",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1065,7 +1054,7 @@
          },
          "items": [
           {
-           "id": "c_63toaun",
+           "id": "c_xipn4mn",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1075,7 +1064,7 @@
            }
           },
           {
-           "id": "c_rrzp8uq",
+           "id": "c_qnyal21",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1086,7 +1075,7 @@
            }
           },
           {
-           "id": "c_mqsabns",
+           "id": "c_vjdyjgo",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1095,7 +1084,7 @@
            }
           },
           {
-           "id": "c_ak2agoa",
+           "id": "c_k0n8ljq",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1153,8 +1142,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -1214,27 +1202,52 @@
     },
     "sections": [
      {
-      "id": "s_7o9vz6j",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_r7h7ps7",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This task is not on the board",
-       "body": "The page you were looking for has moved or never existed."
+       "accent": "",
+       "body": "The page you were looking for has moved or never existed.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_g1cfh3z",
+      "id": "s_9998blj",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1277,7 +1290,52 @@
     },
     "sections": [
      {
-      "id": "s_tm4tgdq",
+      "id": "s_egu4a0q",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Features",
+       "accent": "",
+       "body": "Boards, timelines, recurring tasks, reports and integrations: everything a small team needs to plan and ship, in one workspace.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_lvv9i8p",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1289,31 +1347,31 @@
       },
       "items": [
        {
-        "id": "i_fkz81m7",
+        "id": "i_nigv30q",
         "title": "Boards",
         "text": "Kanban columns you shape to your own process, with swimlanes per person, labels and WIP limits.",
         "icon": "layout"
        },
        {
-        "id": "i_7xgqj7g",
+        "id": "i_1itz1wt",
         "title": "Timeline",
         "text": "A Gantt view with dependencies: move one task and everything after it moves with it.",
         "icon": "calendar"
        },
        {
-        "id": "i_2lj02fn",
+        "id": "i_h2gcd7v",
         "title": "Recurring tasks",
         "text": "Daily stand-up notes, weekly reviews, quarterly audits. Set the rule once and forget it.",
         "icon": "repeat"
        },
        {
-        "id": "i_7g5nbqy",
+        "id": "i_13e579u",
         "title": "Reports",
         "text": "Burn-down, cycle time and workload charts that update as the team works.",
         "icon": "chart-pie"
        },
        {
-        "id": "i_svno7uj",
+        "id": "i_32ncyre",
         "title": "Integrations",
         "text": "Two-way sync with Google Calendar, task updates in Slack, and GitHub pull requests linked to cards.",
         "icon": "plug"
@@ -1325,12 +1383,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_xyh8gb0",
+      "id": "s_8e1nkof",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1350,12 +1407,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#F1F0FC",
-       "titleColor": "#16173A"
+       "bg": "#F1F0FC"
       }
      },
      {
-      "id": "s_cd4pn6w",
+      "id": "s_dmsz4ql",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1399,7 +1455,52 @@
     },
     "sections": [
      {
-      "id": "s_t8zacm4",
+      "id": "s_lnogze7",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Pricing",
+       "accent": "",
+       "body": "Free for up to three people. Team and Business plans start with a 14-day free trial, no card needed, and you can cancel at any time.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_hbtt3z6",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1413,19 +1514,19 @@
       },
       "items": [
        {
-        "id": "i_oc4pe7q",
+        "id": "i_2ifdk6q",
         "title": "Free",
         "text": "$0\nUp to 3 people\nUnlimited boards\nBasic timeline",
         "icon": "rocket"
        },
        {
-        "id": "i_b58jprh",
+        "id": "i_8biruig",
         "title": "Team",
         "text": "$8 / month\nUp to 30 people\nRecurring tasks\nAll integrations",
         "icon": "users"
        },
        {
-        "id": "i_pe9603c",
+        "id": "i_pefwj8w",
         "title": "Business",
         "text": "$15 / month\nUnlimited people\nAdvanced reports\nPriority support",
         "icon": "briefcase"
@@ -1437,12 +1538,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F1F0FC",
-       "titleColor": "#16173A"
+       "bg": "#F1F0FC"
       }
      },
      {
-      "id": "s_97mkx53",
+      "id": "s_d2ag7ja",
       "kind": "faq",
       "name": "FAQ",
       "hidden": false,
@@ -1453,22 +1553,22 @@
       },
       "items": [
        {
-        "id": "i_94855fi",
+        "id": "i_ituox3q",
         "title": "How does the free trial work?",
         "text": "Every paid plan starts with 14 days free. You do not need a card, and if you do nothing you simply move to the Free plan."
        },
        {
-        "id": "i_86gvas4",
+        "id": "i_3ubnjro",
         "title": "Can I change plans later?",
         "text": "Yes. Upgrade or downgrade at any time; we work out the difference to the day on your next invoice."
        },
        {
-        "id": "i_8rqddgh",
+        "id": "i_4hxmvus",
         "title": "Do you offer discounts?",
         "text": "Pay yearly and get two months free. Non-profits and schools get 50% off the Team plan."
        },
        {
-        "id": "i_5dlprsl",
+        "id": "i_n39a3hn",
         "title": "Where is my data stored?",
         "text": "In the EU, encrypted at rest and in transit, with daily backups you can export at any time."
        }
@@ -1479,8 +1579,7 @@
        "padding": 112,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#16173A"
+       "bg": "#FFFFFF"
       }
      }
     ]
@@ -1505,7 +1604,52 @@
     },
     "sections": [
      {
-      "id": "s_jt79xry",
+      "id": "s_ewsg82v",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Contact",
+       "accent": "",
+       "body": "Questions about plans, a demo for your team or help with an import? Write to hello@taskline.test and we reply within one working day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_21rkl7t",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
@@ -1527,8 +1671,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#F1F0FC",
-       "titleColor": "#16173A"
+       "bg": "#F1F0FC"
       }
      }
     ]

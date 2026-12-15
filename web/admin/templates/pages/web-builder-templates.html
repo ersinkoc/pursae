@@ -22,13 +22,16 @@
 <p class="description">Prefer to set up each part yourself? <a href="#web-builder-add-template" class="web-builder-add-template-link">Add a template</a></p>
 </div>
 {{end}}
-{{if or .Rows (not .StartCards)}}
+{{if .Map}}{{template "wb-templates-map" .}}{{end}}
+{{if .List}}
+<p class="web-builder-view-switch"><a href="{{.MapURL}}"><span class="dashicons dashicons-networking" aria-hidden="true"></span> Site map</a> <span aria-current="true"><span class="dashicons dashicons-list-view" aria-hidden="true"></span> List</span></p>
 <h2 class="screen-reader-text">Filter templates list</h2>
 <ul class="subsubsub">
 {{range $i, $v := .Views}}	<li class="{{$v.Key}}">{{if $i}} |{{end}}<a href="{{$v.URL}}"{{if $v.Current}} class="current" aria-current="page"{{end}}>{{$v.Label}} <span class="count">({{num $v.Count}})</span></a></li>
 {{end}}</ul>
 <form id="posts-filter" method="get" action="/wp-admin/themes">
 <input type="hidden" name="page" value="web-builder-templates" />
+<input type="hidden" name="view" value="list" />
 <p class="search-box">
 	<label class="screen-reader-text" for="post-search-input">Search Templates:</label>
 	<input type="search" id="post-search-input" name="s" value="{{.Search}}" />

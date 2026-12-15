@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_m9nbw74",
+      "id": "s_fstos1y",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -39,12 +39,11 @@
        "padding": 0,
        "titleSize": 16,
        "hideOn": [],
-       "bg": "#E7F4F1",
-       "titleColor": "#0E3433"
+       "bg": "#E7F4F1"
       }
      },
      {
-      "id": "s_v2albxa",
+      "id": "s_tn4vsq8",
       "kind": "nav",
       "name": "Header menu",
       "hidden": false,
@@ -63,12 +62,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       }
      },
      {
-      "id": "s_hazhm4v",
+      "id": "s_5nc761p",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -83,7 +81,7 @@
       }
      },
      {
-      "id": "s_hu5k0nz",
+      "id": "s_bfjsvqc",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -117,7 +115,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -127,7 +125,7 @@
     },
     "sections": [
      {
-      "id": "s_e63gxju",
+      "id": "s_s1a8emt",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -154,17 +152,17 @@
       },
       "items": [
        {
-        "id": "i_xqhk3u1",
+        "id": "i_t36up48",
         "title": "New patients welcome",
         "text": ""
        },
        {
-        "id": "i_09jbgm3",
+        "id": "i_v1o6npa",
         "title": "Kids from age one",
         "text": ""
        },
        {
-        "id": "i_xehwjwo",
+        "id": "i_j1s4udo",
         "title": "Same-day emergencies",
         "text": ""
        }
@@ -175,15 +173,14 @@
        "padding": 96,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#E7F4F1",
-       "titleColor": "#0E3433"
+       "bg": "#E7F4F1"
       },
       "bg": {
        "decor": "none"
       }
      },
      {
-      "id": "s_aoh49ui",
+      "id": "s_oqt2qdc",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -195,25 +192,25 @@
       },
       "items": [
        {
-        "id": "i_oum7xen",
+        "id": "i_rc2cu0y",
         "title": "Check-ups and cleaning",
         "text": "A thorough exam, gentle scaling and polishing, and advice you can actually use at home.",
         "icon": "stethoscope"
        },
        {
-        "id": "i_4u59ntn",
+        "id": "i_pjrssrg",
         "title": "Children’s dentistry",
         "text": "Short, playful visits that help little ones feel at home in the chair.",
         "icon": "smile"
        },
        {
-        "id": "i_8w7tuu0",
+        "id": "i_zukou65",
         "title": "Teeth whitening",
         "text": "In-clinic or take-home whitening, matched to your enamel and sensitivity.",
         "icon": "sparkles"
        },
        {
-        "id": "i_oy4r0aj",
+        "id": "i_nwco0em",
         "title": "Dental implants",
         "text": "A natural-looking, lasting replacement for a missing tooth, planned with 3D scans.",
         "icon": "shield"
@@ -225,12 +222,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       }
      },
      {
-      "id": "s_iuximmg",
+      "id": "s_7mri0fu",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -250,12 +246,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#E7F4F1",
-       "titleColor": "#0E3433"
+       "bg": "#E7F4F1"
       }
      },
      {
-      "id": "s_zcde8sg",
+      "id": "s_mw0pdlu",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -275,7 +270,7 @@
       }
      },
      {
-      "id": "s_f6p6x71",
+      "id": "s_fmf01se",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -294,7 +289,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#0B7A75"
+       "bg": "#0A6F6A"
       }
      }
     ]
@@ -310,7 +305,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -320,7 +315,7 @@
     },
     "sections": [
      {
-      "id": "s_58am5fv",
+      "id": "s_rtnx7z8",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -330,7 +325,7 @@
       },
       "items": [
        {
-        "id": "c_s8pb95x",
+        "id": "c_mu5ies5",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -339,7 +334,7 @@
         }
        },
        {
-        "id": "c_wq7q6q8",
+        "id": "c_h5zjd6h",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -358,8 +353,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "boxed",
@@ -397,7 +391,7 @@
       }
      },
      {
-      "id": "s_cxdm3xu",
+      "id": "s_frtplj8",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -407,7 +401,7 @@
       },
       "items": [
        {
-        "id": "c_jumvtg4",
+        "id": "c_yi8wfjc",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -417,13 +411,13 @@
         }
        },
        {
-        "id": "c_623up41",
+        "id": "c_fk4onzk",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_x3exl1y",
+        "id": "c_waeazgk",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -433,19 +427,19 @@
         }
        },
        {
-        "id": "c_8m6wihq",
+        "id": "c_namih61",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_gf63lxo",
+        "id": "c_jx1dr16",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_83ldfo7",
+        "id": "c_z01jk78",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -457,8 +451,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "boxed",
@@ -508,7 +501,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -518,7 +511,7 @@
     },
     "sections": [
      {
-      "id": "s_o5nfq0b",
+      "id": "s_bjiss77",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -528,7 +521,7 @@
       },
       "items": [
        {
-        "id": "c_hlbclge",
+        "id": "c_xpng9ll",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -543,8 +536,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "boxed",
@@ -582,7 +574,7 @@
       }
      },
      {
-      "id": "s_8gp5nk6",
+      "id": "s_ixon2yw",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -592,7 +584,7 @@
       },
       "items": [
        {
-        "id": "c_p3qrrl3",
+        "id": "c_pp8onf7",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -602,13 +594,13 @@
         }
        },
        {
-        "id": "c_mx2ptl2",
+        "id": "c_2y9onh3",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_pok3pjd",
+        "id": "c_kpi3u4m",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -620,8 +612,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "boxed",
@@ -671,7 +662,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -681,7 +672,7 @@
     },
     "sections": [
      {
-      "id": "s_97jys14",
+      "id": "s_wgrwzn5",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -691,7 +682,7 @@
       },
       "items": [
        {
-        "id": "c_siy13iw",
+        "id": "c_dsi1ngf",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -699,7 +690,7 @@
         }
        },
        {
-        "id": "c_zsv9du0",
+        "id": "c_mfpbju9",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -711,8 +702,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "boxed",
@@ -750,7 +740,7 @@
       }
      },
      {
-      "id": "s_0hrwtka",
+      "id": "s_kyisb96",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -769,11 +759,11 @@
       },
       "items": [
        {
-        "id": "c_lqj7w64",
+        "id": "c_0e1sn49",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_45oayrs",
+         "id": "s_tvidv23",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -783,7 +773,7 @@
          },
          "items": [
           {
-           "id": "c_l22c9rx",
+           "id": "c_1hjkpkw",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -793,7 +783,7 @@
            }
           },
           {
-           "id": "c_pt0ih8n",
+           "id": "c_epioesu",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -804,7 +794,7 @@
            }
           },
           {
-           "id": "c_y4jlqiw",
+           "id": "c_1h7gpat",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -813,7 +803,7 @@
            }
           },
           {
-           "id": "c_cbyix41",
+           "id": "c_qv0pgn3",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -871,8 +861,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "full",
@@ -922,7 +911,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -932,7 +921,7 @@
     },
     "sections": [
      {
-      "id": "s_yk2vrqd",
+      "id": "s_65yxrb6",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -942,7 +931,7 @@
       },
       "items": [
        {
-        "id": "c_ea6u9k7",
+        "id": "c_ruxxd0e",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -951,7 +940,7 @@
         }
        },
        {
-        "id": "c_3tc7cpl",
+        "id": "c_4tqy27k",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -966,8 +955,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1005,7 +993,7 @@
       }
      },
      {
-      "id": "s_gvb6z3p",
+      "id": "s_j9g3pty",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1024,11 +1012,11 @@
       },
       "items": [
        {
-        "id": "c_lwf2dmn",
+        "id": "c_zksoqcg",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_f0h71mz",
+         "id": "s_vv63nms",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1038,7 +1026,7 @@
          },
          "items": [
           {
-           "id": "c_58ge5tw",
+           "id": "c_bzjkt8u",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1048,7 +1036,7 @@
            }
           },
           {
-           "id": "c_ndcdd52",
+           "id": "c_ipykr0u",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1059,7 +1047,7 @@
            }
           },
           {
-           "id": "c_sifn5fy",
+           "id": "c_3ayvr6y",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1068,7 +1056,7 @@
            }
           },
           {
-           "id": "c_rxbh167",
+           "id": "c_qhoulwj",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1126,8 +1114,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       },
       "box": {
        "contentWidth": "full",
@@ -1177,7 +1164,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -1187,27 +1174,52 @@
     },
     "sections": [
      {
-      "id": "s_2znjb6e",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_myi3vty",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This page has gone missing",
-       "body": "Like a lost filling, it is not where it should be. Let us get you back on track."
+       "accent": "",
+       "body": "Like a lost filling, it is not where it should be. Let us get you back on track.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_z91vb9q",
+      "id": "s_4s4k08i",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1226,7 +1238,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#0B7A75"
+       "bg": "#0A6F6A"
       }
      }
     ]
@@ -1240,7 +1252,7 @@
    "title": "Treatments",
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -1250,7 +1262,7 @@
     },
     "sections": [
      {
-      "id": "s_49pktqf",
+      "id": "s_a7fwght",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -1283,17 +1295,17 @@
       },
       "items": [
        {
-        "id": "i_aj5vzxu",
+        "id": "i_0py2kf5",
         "title": "Written estimates",
         "text": ""
        },
        {
-        "id": "i_ow9oo0l",
+        "id": "i_9aypaqh",
         "title": "Most insurers accepted",
         "text": ""
        },
        {
-        "id": "i_op4eiar",
+        "id": "i_spmjbpr",
         "title": "Payment plans",
         "text": ""
        }
@@ -1304,15 +1316,14 @@
        "padding": 120,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#E7F4F1",
-       "titleColor": "#0E3433"
+       "bg": "#E7F4F1"
       },
       "bg": {
        "decor": "none"
       }
      },
      {
-      "id": "s_9m5yf07",
+      "id": "s_cs3dkwh",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1323,37 +1334,37 @@
       },
       "items": [
        {
-        "id": "i_o8xps6t",
+        "id": "i_dzxjbmv",
         "title": "Check-up and cleaning · $95",
         "text": "Exam, scale and polish, and two bite-wing X-rays when needed.",
         "icon": "stethoscope"
        },
        {
-        "id": "i_q98igxu",
+        "id": "i_le1phll",
         "title": "Children’s check-up · $45",
         "text": "A gentle look, a fluoride varnish and a sticker for the brave.",
         "icon": "smile"
        },
        {
-        "id": "i_ljbkt02",
+        "id": "i_0eg7wi3",
         "title": "White fillings · from $120",
         "text": "Tooth-coloured composite that blends in with your smile.",
         "icon": "droplet"
        },
        {
-        "id": "i_ig7s8mc",
+        "id": "i_05ig403",
         "title": "Whitening · from $290",
         "text": "Custom trays for home use, or a one-hour session in the clinic.",
         "icon": "sparkles"
        },
        {
-        "id": "i_xyh5q14",
+        "id": "i_ajhho3f",
         "title": "Implants · from $2,400",
         "text": "Implant, abutment and crown, with a 3D scan and a follow-up plan.",
         "icon": "shield"
        },
        {
-        "id": "i_k8bb7zw",
+        "id": "i_s8gg3q0",
         "title": "Emergency visit · $80",
         "text": "Same-day relief for pain, swelling, a lost filling or a broken tooth.",
         "icon": "clock"
@@ -1365,12 +1376,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       }
      },
      {
-      "id": "s_iygj7oq",
+      "id": "s_ddgvs3v",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1404,7 +1414,7 @@
    "title": "Your first visit",
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -1414,7 +1424,52 @@
     },
     "sections": [
      {
-      "id": "s_0ue48iy",
+      "id": "s_wfaur3k",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Your first visit",
+       "accent": "",
+       "body": "A first visit takes about forty-five minutes: a short chat, a gentle exam and a clear plan. Bring your insurance card and a list of any medicines you take.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FCFEFE"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_eo5v3me",
       "kind": "steps",
       "name": "Steps",
       "hidden": false,
@@ -1425,17 +1480,17 @@
       },
       "items": [
        {
-        "id": "i_j4o9d99",
+        "id": "i_ud9pqbl",
         "title": "A short chat",
         "text": "We ask about your health, your worries and what you would like to change."
        },
        {
-        "id": "i_e3m56o3",
+        "id": "i_fzm5qfi",
         "title": "A gentle exam",
         "text": "A careful look at teeth and gums, with low-dose digital X-rays if needed."
        },
        {
-        "id": "i_mp71ctq",
+        "id": "i_7rjc7jw",
         "title": "Your plan",
         "text": "We show you what we found and agree on the next steps and their cost."
        }
@@ -1453,7 +1508,7 @@
       }
      },
      {
-      "id": "s_15rjzkd",
+      "id": "s_lcykv2z",
       "kind": "faq",
       "name": "FAQ",
       "hidden": false,
@@ -1468,22 +1523,22 @@
       },
       "items": [
        {
-        "id": "i_272zqpn",
+        "id": "i_6rblled",
         "title": "I am nervous about the dentist. Can you help?",
         "text": "Yes. Tell us when you book. We go slowly, agree on a stop signal and can offer longer appointments."
        },
        {
-        "id": "i_caix0x0",
+        "id": "i_2ni2ztx",
         "title": "At what age should my child first come?",
         "text": "Around their first birthday, or when the first teeth appear. Early visits are short and fun."
        },
        {
-        "id": "i_uub8isq",
+        "id": "i_4mwpma2",
         "title": "Do you accept my insurance?",
         "text": "We work with most major dental insurers and file the claim for you. Bring your card to the first visit."
        },
        {
-        "id": "i_pjwxxi1",
+        "id": "i_dd41ypl",
         "title": "What if I need to cancel?",
         "text": "Let us know 24 hours ahead by phone or email and there is no charge."
        }
@@ -1494,8 +1549,7 @@
        "padding": 112,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#E7F4F1",
-       "titleColor": "#0E3433"
+       "bg": "#E7F4F1"
       }
      }
     ]
@@ -1510,7 +1564,7 @@
    "title": "Book a visit",
    "doc": {
     "site": {
-     "brand": "#0B7A75",
+     "brand": "#0A6F6A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Lexend",
@@ -1520,7 +1574,52 @@
     },
     "sections": [
      {
-      "id": "s_mbc80ur",
+      "id": "s_rjh5591",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Book a visit",
+       "accent": "",
+       "body": "Choose a day and time online, or call us on +1 555 0127. For tooth pain, call in the morning and we will see you the same day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FCFEFE"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_a1crgrq",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
@@ -1544,12 +1643,11 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#E7F4F1",
-       "titleColor": "#0E3433"
+       "bg": "#E7F4F1"
       }
      },
      {
-      "id": "s_kog5qz8",
+      "id": "s_erz3n76",
       "kind": "faq",
       "name": "FAQ",
       "hidden": false,
@@ -1560,17 +1658,17 @@
       },
       "items": [
        {
-        "id": "i_cn265vs",
+        "id": "i_f99xg4h",
         "title": "Can I book for the whole family at once?",
         "text": "Yes. Add a note with names and ages and we will line up back-to-back appointments."
        },
        {
-        "id": "i_a6vi589",
+        "id": "i_53mmav6",
         "title": "Do you have parking?",
         "text": "Free parking for patients behind the clinic, with step-free access to every room."
        },
        {
-        "id": "i_xb20alm",
+        "id": "i_t5i8ebf",
         "title": "What about emergencies?",
         "text": "Call us from 8 am. We keep slots free every day for pain, swelling and broken teeth."
        }
@@ -1581,8 +1679,7 @@
        "padding": 112,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#FCFEFE",
-       "titleColor": "#0E3433"
+       "bg": "#FCFEFE"
       }
      }
     ]

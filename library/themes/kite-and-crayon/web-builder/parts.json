@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_jdycwru",
+      "id": "s_xw1zrrl",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -41,7 +41,7 @@
       }
      },
      {
-      "id": "s_n5xm3k3",
+      "id": "s_nmepcrn",
       "kind": "nav",
       "name": "Header",
       "hidden": false,
@@ -60,12 +60,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_telw2vu",
+      "id": "s_k69uzcz",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -80,7 +79,7 @@
       }
      },
      {
-      "id": "s_yzlkucj",
+      "id": "s_c798hnv",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -114,7 +113,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -124,7 +123,7 @@
     },
     "sections": [
      {
-      "id": "s_k9ak6dq",
+      "id": "s_r7sa99v",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -155,12 +154,11 @@
        "padding": 96,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFF8EE",
-       "titleColor": "#26283B"
+       "bg": "#FFF8EE"
       }
      },
      {
-      "id": "s_0g07ffg",
+      "id": "s_5tcvxn3",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -171,28 +169,28 @@
       },
       "items": [
        {
-        "id": "i_42k8rd1",
+        "id": "i_xxs4ezu",
         "title": "Toys",
         "text": "Stackers, blocks and pull-alongs.",
         "icon": "shield",
         "href": "/product-category/toys/"
        },
        {
-        "id": "i_6h27l0b",
+        "id": "i_ltqphyl",
         "title": "Games & Puzzles",
         "text": "Family game night, sorted.",
         "icon": "box",
         "href": "/product-category/games/"
        },
        {
-        "id": "i_yrvuggp",
+        "id": "i_6ohgmgl",
         "title": "Arts & Crafts",
         "text": "Crayons, paint and sketchbooks.",
         "icon": "puzzle",
         "href": "/product-category/art/"
        },
        {
-        "id": "i_5f08ki6",
+        "id": "i_iuh44r9",
         "title": "Kids' Room",
         "text": "Night lights, backpacks and more.",
         "icon": "zap",
@@ -205,12 +203,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_wrs5d6k",
+      "id": "s_5372f3k",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -221,25 +218,25 @@
       },
       "items": [
        {
-        "id": "i_uerhywz",
+        "id": "i_c1oznrs",
         "title": "Safe by design",
         "text": "Non-toxic paints, rounded edges and certified materials.",
         "icon": "shield"
        },
        {
-        "id": "i_xzkwto5",
+        "id": "i_wej83v6",
         "title": "Built to last",
         "text": "Solid wood and sturdy stitching that survive siblings.",
         "icon": "box"
        },
        {
-        "id": "i_winfu5w",
+        "id": "i_jy01pzu",
         "title": "Gift ready",
         "text": "Free wrapping and a handwritten card on request.",
         "icon": "puzzle"
        },
        {
-        "id": "i_qspq8dt",
+        "id": "i_wbtljfp",
         "title": "Easy returns",
         "text": "Thirty days to change your mind, no questions.",
         "icon": "zap"
@@ -251,12 +248,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFF8EE",
-       "titleColor": "#26283B"
+       "bg": "#FFF8EE"
       }
      },
      {
-      "id": "s_qa426ix",
+      "id": "s_zbj1csp",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -276,12 +272,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_sxuku93",
+      "id": "s_i5y8tc5",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -297,12 +292,11 @@
        "padding": 112,
        "titleSize": 40,
        "hideOn": [],
-       "bg": "#FFF8EE",
-       "titleColor": "#26283B"
+       "bg": "#FFF8EE"
       }
      },
      {
-      "id": "s_q7bhmc5",
+      "id": "s_yj0cgg5",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -321,8 +315,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#26283B",
-       "titleColor": "#26283B"
+       "bg": "#26283B"
       }
      }
     ]
@@ -338,7 +331,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -348,7 +341,7 @@
     },
     "sections": [
      {
-      "id": "s_tctbmaq",
+      "id": "s_8byl7ld",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -358,7 +351,7 @@
       },
       "items": [
        {
-        "id": "c_9k5h371",
+        "id": "c_frwvlnt",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -367,7 +360,7 @@
         }
        },
        {
-        "id": "c_x6lxss1",
+        "id": "c_fxxz6hk",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -386,8 +379,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -425,7 +417,7 @@
       }
      },
      {
-      "id": "s_dqdchfs",
+      "id": "s_u2ntm7y",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -435,7 +427,7 @@
       },
       "items": [
        {
-        "id": "c_e0njb21",
+        "id": "c_6r1e3ji",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -445,13 +437,13 @@
         }
        },
        {
-        "id": "c_ym3i1tx",
+        "id": "c_r21o7gn",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_68ird6b",
+        "id": "c_zw2d28v",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -461,19 +453,19 @@
         }
        },
        {
-        "id": "c_k3h57p7",
+        "id": "c_ocg7nag",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_bgwuswi",
+        "id": "c_ax6ejl4",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_5pemafx",
+        "id": "c_fixfk9b",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -485,8 +477,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -536,7 +527,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -546,7 +537,7 @@
     },
     "sections": [
      {
-      "id": "s_h2qseux",
+      "id": "s_8iehwm0",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -556,7 +547,7 @@
       },
       "items": [
        {
-        "id": "c_zjxumy0",
+        "id": "c_gzo6jse",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -571,8 +562,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -610,7 +600,7 @@
       }
      },
      {
-      "id": "s_5d33076",
+      "id": "s_wqt6c7k",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -620,7 +610,7 @@
       },
       "items": [
        {
-        "id": "c_ot32lrb",
+        "id": "c_o3fdner",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -630,13 +620,13 @@
         }
        },
        {
-        "id": "c_5ccbxzp",
+        "id": "c_j89z6kj",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_1m43h5c",
+        "id": "c_yjj2gz7",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -648,8 +638,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -699,7 +688,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -709,7 +698,7 @@
     },
     "sections": [
      {
-      "id": "s_daj2vij",
+      "id": "s_ct9jhag",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -719,7 +708,7 @@
       },
       "items": [
        {
-        "id": "c_etz3hy4",
+        "id": "c_m4unz2t",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -727,7 +716,7 @@
         }
        },
        {
-        "id": "c_z3iywxi",
+        "id": "c_temor8v",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -739,8 +728,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -778,7 +766,7 @@
       }
      },
      {
-      "id": "s_r5sn9f3",
+      "id": "s_xm2sjtc",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -797,11 +785,11 @@
       },
       "items": [
        {
-        "id": "c_0dvyf3t",
+        "id": "c_v0daef5",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_aku6zaa",
+         "id": "s_oo5cowm",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -811,7 +799,7 @@
          },
          "items": [
           {
-           "id": "c_qngvsg5",
+           "id": "c_0wp566x",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -821,7 +809,7 @@
            }
           },
           {
-           "id": "c_zg7ctzv",
+           "id": "c_kqhvkoc",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -832,7 +820,7 @@
            }
           },
           {
-           "id": "c_htb2rn1",
+           "id": "c_osuzqt3",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -841,7 +829,7 @@
            }
           },
           {
-           "id": "c_v9eudi5",
+           "id": "c_om84qdd",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -899,8 +887,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -950,7 +937,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -960,7 +947,7 @@
     },
     "sections": [
      {
-      "id": "s_f44lisz",
+      "id": "s_vwzk5a5",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -970,7 +957,7 @@
       },
       "items": [
        {
-        "id": "c_kyz9kxm",
+        "id": "c_l58iec0",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -979,7 +966,7 @@
         }
        },
        {
-        "id": "c_kma8f68",
+        "id": "c_r836ypl",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -994,8 +981,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1033,7 +1019,7 @@
       }
      },
      {
-      "id": "s_5agmeqx",
+      "id": "s_65n2dl9",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1052,11 +1038,11 @@
       },
       "items": [
        {
-        "id": "c_wa5x0rx",
+        "id": "c_3uvkht2",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_9aloqe5",
+         "id": "s_bdarm6n",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1066,7 +1052,7 @@
          },
          "items": [
           {
-           "id": "c_ykqtkn1",
+           "id": "c_yru73zy",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1076,7 +1062,7 @@
            }
           },
           {
-           "id": "c_oasu5mg",
+           "id": "c_qf7wlvh",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1087,7 +1073,7 @@
            }
           },
           {
-           "id": "c_kzdlmp5",
+           "id": "c_enzxo1n",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1096,7 +1082,7 @@
            }
           },
           {
-           "id": "c_8xjnk0t",
+           "id": "c_zd5coov",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1154,8 +1140,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       },
       "box": {
        "contentWidth": "full",
@@ -1205,7 +1190,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -1215,27 +1200,52 @@
     },
     "sections": [
      {
-      "id": "s_g5uztwq",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_eo782qe",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This page wandered off",
-       "body": "We could not find what you were looking for. Maybe a toy knows where it went."
+       "accent": "",
+       "body": "We could not find what you were looking for. Maybe a toy knows where it went.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_vo7d2ex",
+      "id": "s_0kfpypl",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1254,8 +1264,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#26283B",
-       "titleColor": "#26283B"
+       "bg": "#26283B"
       }
      }
     ]
@@ -1269,7 +1278,7 @@
    "title": "Our promise",
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -1279,27 +1288,52 @@
     },
     "sections": [
      {
-      "id": "s_b1ib83h",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_87gxjtx",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Our promise",
-       "body": "Every toy in the shop is tested by real children and checked by real parents before we sell it."
+       "accent": "",
+       "body": "Every toy in the shop is tested by real children and checked by real parents before we sell it.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "left",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFF8EE",
-       "titleColor": "#26283B"
+       "bg": "#FFF8EE"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_2t87myl",
+      "id": "s_hrsq2a1",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1310,19 +1344,19 @@
       },
       "items": [
        {
-        "id": "i_vlw6h0v",
+        "id": "i_a58kr9s",
         "title": "Tested by kids",
         "text": "A toy that is not played with does not make the shelf.",
         "icon": "shield"
        },
        {
-        "id": "i_j6z3lhx",
+        "id": "i_u1oylpc",
         "title": "Checked by parents",
         "text": "We read the labels so you do not have to.",
         "icon": "box"
        },
        {
-        "id": "i_9obclts",
+        "id": "i_pd8cjxx",
         "title": "Packed with care",
         "text": "Plastic-free packaging, always.",
         "icon": "puzzle"
@@ -1334,12 +1368,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFFFF",
-       "titleColor": "#26283B"
+       "bg": "#FFFFFF"
       }
      },
      {
-      "id": "s_m9rll6t",
+      "id": "s_wmo9u54",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1358,12 +1391,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#FFF8EE",
-       "titleColor": "#26283B"
+       "bg": "#FFF8EE"
       }
      },
      {
-      "id": "s_4pizyjx",
+      "id": "s_q88zqs2",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1382,8 +1414,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#26283B",
-       "titleColor": "#26283B"
+       "bg": "#26283B"
       }
      }
     ]
@@ -1398,7 +1429,7 @@
    "title": "Say hello",
    "doc": {
     "site": {
-     "brand": "#EE5A3C",
+     "brand": "#A83F2A",
      "fontPair": "plain",
      "corners": "round",
      "headingFont": "Outfit",
@@ -1408,14 +1439,59 @@
     },
     "sections": [
      {
-      "id": "s_ag8ok0j",
+      "id": "s_uopwoid",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Say hello",
+       "accent": "",
+       "body": "Questions about an order or a gift idea? Write to us and we answer within one working day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_9svh9nj",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
       "content": {
-       "eyebrow": "Contact",
-       "title": "Say hello",
-       "body": "Questions about an order or a gift idea? Write to us and we answer within one working day.",
+       "eyebrow": "",
+       "title": "",
+       "body": "",
        "primary": "Send message"
       },
       "items": [],
@@ -1425,8 +1501,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#FFF8EE",
-       "titleColor": "#26283B"
+       "bg": "#FFF8EE"
       }
      }
     ]

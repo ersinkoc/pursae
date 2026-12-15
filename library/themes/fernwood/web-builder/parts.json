@@ -12,7 +12,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -22,7 +22,7 @@
     },
     "sections": [
      {
-      "id": "s_wtzlpo8",
+      "id": "s_mkf1ypx",
       "kind": "banner",
       "name": "Announcement bar",
       "hidden": false,
@@ -41,7 +41,7 @@
       }
      },
      {
-      "id": "s_sum3gcj",
+      "id": "s_l4lqcso",
       "kind": "nav",
       "name": "Header",
       "hidden": false,
@@ -60,12 +60,11 @@
        "padding": 0,
        "titleSize": 20,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       }
      },
      {
-      "id": "s_chrp5mz",
+      "id": "s_jdyfyjv",
       "kind": "slot",
       "name": "Page content",
       "hidden": false,
@@ -80,7 +79,7 @@
       }
      },
      {
-      "id": "s_k1j756y",
+      "id": "s_f8qlkew",
       "kind": "footer",
       "name": "Footer",
       "hidden": false,
@@ -114,7 +113,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -124,7 +123,7 @@
     },
     "sections": [
      {
-      "id": "s_s3559wl",
+      "id": "s_zad9jy2",
       "kind": "hero",
       "name": "Hero",
       "hidden": false,
@@ -155,12 +154,11 @@
        "padding": 96,
        "titleSize": 92,
        "hideOn": [],
-       "bg": "#F6F1E7",
-       "titleColor": "#1F3D2B"
+       "bg": "#F6F1E7"
       }
      },
      {
-      "id": "s_ts1nfxm",
+      "id": "s_1li60br",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -171,28 +169,28 @@
       },
       "items": [
        {
-        "id": "i_moshtsu",
+        "id": "i_a4mv8cy",
         "title": "Houseplants",
         "text": "From easy-going to adventurous.",
         "icon": "shield",
         "href": "/product-category/houseplants/"
        },
        {
-        "id": "i_a3vuuhv",
+        "id": "i_vrvzhhy",
         "title": "Planters",
         "text": "Terracotta, ceramic and hanging.",
         "icon": "box",
         "href": "/product-category/planters/"
        },
        {
-        "id": "i_w9p8qnx",
+        "id": "i_nl3aq6s",
         "title": "Care & Tools",
         "text": "Watering cans, food and shears.",
         "icon": "puzzle",
         "href": "/product-category/care/"
        },
        {
-        "id": "i_q6x8xky",
+        "id": "i_m99ee77",
         "title": "Gifts",
         "text": "Boxes that keep on growing.",
         "icon": "zap",
@@ -205,12 +203,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       }
      },
      {
-      "id": "s_l19mgwr",
+      "id": "s_r9cmesv",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -221,25 +218,25 @@
       },
       "items": [
        {
-        "id": "i_jhheemt",
+        "id": "i_3eguyw9",
         "title": "Healthy guarantee",
         "text": "If it arrives unhappy, we send a new one.",
         "icon": "shield"
        },
        {
-        "id": "i_rkeomzx",
+        "id": "i_jge2w1n",
         "title": "Care guides",
         "text": "Light, water and feeding made simple.",
         "icon": "box"
        },
        {
-        "id": "i_iy176ym",
+        "id": "i_dpwsy5c",
         "title": "Plastic-light packing",
         "text": "Recycled paper and compostable fill.",
         "icon": "puzzle"
        },
        {
-        "id": "i_lqe8hb1",
+        "id": "i_ocxqbr4",
         "title": "Gift ready",
         "text": "Wrapped and with a handwritten note.",
         "icon": "zap"
@@ -251,12 +248,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#F6F1E7",
-       "titleColor": "#1F3D2B"
+       "bg": "#F6F1E7"
       }
      },
      {
-      "id": "s_kdf2jr0",
+      "id": "s_wv4qlde",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -276,12 +272,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       }
      },
      {
-      "id": "s_0tsyrzx",
+      "id": "s_xgwzaoa",
       "kind": "quote",
       "name": "Testimonial",
       "hidden": false,
@@ -297,12 +292,11 @@
        "padding": 112,
        "titleSize": 40,
        "hideOn": [],
-       "bg": "#F6F1E7",
-       "titleColor": "#1F3D2B"
+       "bg": "#F6F1E7"
       }
      },
      {
-      "id": "s_6rqjz0k",
+      "id": "s_ucv9400",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -321,8 +315,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#1F3D2B",
-       "titleColor": "#1F3D2B"
+       "bg": "#1F3D2B"
       }
      }
     ]
@@ -338,7 +331,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -348,7 +341,7 @@
     },
     "sections": [
      {
-      "id": "s_2kbpf2x",
+      "id": "s_olmyftc",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -358,7 +351,7 @@
       },
       "items": [
        {
-        "id": "c_n0afpy7",
+        "id": "c_8s06mwv",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -367,7 +360,7 @@
         }
        },
        {
-        "id": "c_hgnrahc",
+        "id": "c_1qxy8cn",
         "title": "post-meta",
         "text": "",
         "dyn": {
@@ -386,8 +379,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "boxed",
@@ -425,7 +417,7 @@
       }
      },
      {
-      "id": "s_bof8gu0",
+      "id": "s_ovcj6hg",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -435,7 +427,7 @@
       },
       "items": [
        {
-        "id": "c_o7z2122",
+        "id": "c_kc45sp8",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -445,13 +437,13 @@
         }
        },
        {
-        "id": "c_v2etmod",
+        "id": "c_wb777aq",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_x8sphuz",
+        "id": "c_hqeq7ln",
         "title": "post-terms",
         "text": "",
         "dyn": {
@@ -461,19 +453,19 @@
         }
        },
        {
-        "id": "c_yx7voc2",
+        "id": "c_gklypdv",
         "title": "author-box",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_qc8u0io",
+        "id": "c_vfmd5js",
         "title": "post-nav",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_i9f5f6d",
+        "id": "c_vzx93r0",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -485,8 +477,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "boxed",
@@ -536,7 +527,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -546,7 +537,7 @@
     },
     "sections": [
      {
-      "id": "s_7eqq7rz",
+      "id": "s_zdqvoe6",
       "kind": "layout",
       "name": "Post header",
       "hidden": false,
@@ -556,7 +547,7 @@
       },
       "items": [
        {
-        "id": "c_sidw0bi",
+        "id": "c_7o0cnp7",
         "title": "post-title",
         "text": "",
         "dyn": {
@@ -571,8 +562,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "boxed",
@@ -610,7 +600,7 @@
       }
      },
      {
-      "id": "s_270jzol",
+      "id": "s_9v7s9p2",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -620,7 +610,7 @@
       },
       "items": [
        {
-        "id": "c_j6eswzb",
+        "id": "c_c9oqih9",
         "title": "post-image",
         "text": "",
         "dyn": {
@@ -630,13 +620,13 @@
         }
        },
        {
-        "id": "c_epoh6x0",
+        "id": "c_84yfzdp",
         "title": "post-content",
         "text": "",
         "dyn": {}
        },
        {
-        "id": "c_a0z1btm",
+        "id": "c_rifld9j",
         "title": "post-comments",
         "text": "",
         "dyn": {}
@@ -648,8 +638,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "boxed",
@@ -699,7 +688,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -709,7 +698,7 @@
     },
     "sections": [
      {
-      "id": "s_8ca6w7r",
+      "id": "s_lsz5b41",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -719,7 +708,7 @@
       },
       "items": [
        {
-        "id": "c_s1t7j0f",
+        "id": "c_ljfzhng",
         "title": "archive-title",
         "text": "",
         "dyn": {
@@ -727,7 +716,7 @@
         }
        },
        {
-        "id": "c_oq3ij6y",
+        "id": "c_360vwlh",
         "title": "archive-desc",
         "text": "",
         "dyn": {}
@@ -739,8 +728,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "boxed",
@@ -778,7 +766,7 @@
       }
      },
      {
-      "id": "s_hm1w8x7",
+      "id": "s_vms9x7p",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -797,11 +785,11 @@
       },
       "items": [
        {
-        "id": "c_n28a2mz",
+        "id": "c_bpynm8z",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_yr37x7c",
+         "id": "s_jbd66oa",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -811,7 +799,7 @@
          },
          "items": [
           {
-           "id": "c_k047dyf",
+           "id": "c_etwwj9j",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -821,7 +809,7 @@
            }
           },
           {
-           "id": "c_xisbrgp",
+           "id": "c_jshzxbg",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -832,7 +820,7 @@
            }
           },
           {
-           "id": "c_gv96nc5",
+           "id": "c_9qsvsq8",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -841,7 +829,7 @@
            }
           },
           {
-           "id": "c_mlgp2yz",
+           "id": "c_ujhdvl4",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -899,8 +887,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "full",
@@ -950,7 +937,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -960,7 +947,7 @@
     },
     "sections": [
      {
-      "id": "s_52k9fjg",
+      "id": "s_e9yf9dk",
       "kind": "layout",
       "name": "Content",
       "hidden": false,
@@ -970,7 +957,7 @@
       },
       "items": [
        {
-        "id": "c_6ac80rc",
+        "id": "c_w6qvvrn",
         "title": "search-query",
         "text": "",
         "dyn": {
@@ -979,7 +966,7 @@
         }
        },
        {
-        "id": "c_5arnjyw",
+        "id": "c_h3gjieg",
         "title": "search-form",
         "text": "",
         "dyn": {
@@ -994,8 +981,7 @@
        "padding": 72,
        "titleSize": 36,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "boxed",
@@ -1033,7 +1019,7 @@
       }
      },
      {
-      "id": "s_t4ie2fy",
+      "id": "s_s6sm5g1",
       "kind": "loop",
       "name": "Post loop",
       "hidden": false,
@@ -1052,11 +1038,11 @@
       },
       "items": [
        {
-        "id": "c_v0yvbhm",
+        "id": "c_jejwljo",
         "title": "layout",
         "text": "",
         "sub": {
-         "id": "s_3r63v78",
+         "id": "s_sf9eui4",
          "kind": "layout",
          "name": "Post card",
          "hidden": false,
@@ -1066,7 +1052,7 @@
          },
          "items": [
           {
-           "id": "c_b6wlwn2",
+           "id": "c_jz5pu2q",
            "title": "post-image",
            "text": "",
            "dyn": {
@@ -1076,7 +1062,7 @@
            }
           },
           {
-           "id": "c_n7nj7p3",
+           "id": "c_qvdgu2g",
            "title": "post-meta",
            "text": "",
            "dyn": {
@@ -1087,7 +1073,7 @@
            }
           },
           {
-           "id": "c_htczj39",
+           "id": "c_c5u69ll",
            "title": "post-title",
            "text": "",
            "dyn": {
@@ -1096,7 +1082,7 @@
            }
           },
           {
-           "id": "c_obg1auw",
+           "id": "c_hcrsiog",
            "title": "post-excerpt",
            "text": "",
            "dyn": {
@@ -1154,8 +1140,7 @@
        "padding": 72,
        "titleSize": 22,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       },
       "box": {
        "contentWidth": "full",
@@ -1205,7 +1190,7 @@
    "priority": 0,
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -1215,27 +1200,52 @@
     },
     "sections": [
      {
-      "id": "s_msj4p7n",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_8g18wx1",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "This path leads nowhere",
-       "body": "The page you wanted has been repotted somewhere else. Let us help you find it."
+       "accent": "",
+       "body": "The page you wanted has been repotted somewhere else. Let us help you find it.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "center",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_ul0syrf",
+      "id": "s_s9yu3k4",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1254,8 +1264,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#1F3D2B",
-       "titleColor": "#1F3D2B"
+       "bg": "#1F3D2B"
       }
      }
     ]
@@ -1269,7 +1278,7 @@
    "title": "Our greenhouse",
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -1279,27 +1288,52 @@
     },
     "sections": [
      {
-      "id": "s_qije6a6",
-      "kind": "text",
-      "name": "Text block",
+      "id": "s_h2jzb3v",
+      "kind": "hero",
+      "name": "Hero",
       "hidden": false,
       "content": {
+       "eyebrow": "",
        "title": "Our greenhouse",
-       "body": "We grow most of what we sell ourselves, and the rest comes from growers we have known for years."
+       "accent": "",
+       "body": "We grow most of what we sell ourselves, and the rest comes from growers we have known for years.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
       },
       "items": [],
       "style": {
        "palette": "light",
        "align": "left",
-       "padding": 88,
-       "titleSize": 44,
+       "padding": 120,
+       "titleSize": 92,
        "hideOn": [],
-       "bg": "#F6F1E7",
-       "titleColor": "#1F3D2B"
+       "bg": "#F6F1E7"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
       }
      },
      {
-      "id": "s_5wvu7ln",
+      "id": "s_fxgbzhj",
       "kind": "features",
       "name": "Features",
       "hidden": false,
@@ -1310,19 +1344,19 @@
       },
       "items": [
        {
-        "id": "i_vbe70jp",
+        "id": "i_v8bmeq5",
         "title": "Grown locally",
         "text": "Acclimatised to indoor life before they ship.",
         "icon": "shield"
        },
        {
-        "id": "i_6zv0d14",
+        "id": "i_rt8xvit",
         "title": "Shared know-how",
         "text": "Care cards in every box.",
         "icon": "box"
        },
        {
-        "id": "i_arbnrp5",
+        "id": "i_c25a396",
         "title": "Low waste",
         "text": "Reused pots and recycled packaging.",
         "icon": "puzzle"
@@ -1334,12 +1368,11 @@
        "padding": 112,
        "titleSize": 56,
        "hideOn": [],
-       "bg": "#FFFDF8",
-       "titleColor": "#1F3D2B"
+       "bg": "#FFFDF8"
       }
      },
      {
-      "id": "s_owrixyd",
+      "id": "s_g6ojalz",
       "kind": "media",
       "name": "Image and text",
       "hidden": false,
@@ -1358,12 +1391,11 @@
        "padding": 112,
        "titleSize": 48,
        "hideOn": [],
-       "bg": "#F6F1E7",
-       "titleColor": "#1F3D2B"
+       "bg": "#F6F1E7"
       }
      },
      {
-      "id": "s_7ki538f",
+      "id": "s_01jcn1u",
       "kind": "cta",
       "name": "Call to action",
       "hidden": false,
@@ -1382,8 +1414,7 @@
        "padding": 120,
        "titleSize": 64,
        "hideOn": [],
-       "bg": "#1F3D2B",
-       "titleColor": "#1F3D2B"
+       "bg": "#1F3D2B"
       }
      }
     ]
@@ -1398,7 +1429,7 @@
    "title": "Ask a grower",
    "doc": {
     "site": {
-     "brand": "#C2613F",
+     "brand": "#9B4D32",
      "fontPair": "elegant",
      "corners": "soft",
      "headingFont": "Fraunces",
@@ -1408,14 +1439,59 @@
     },
     "sections": [
      {
-      "id": "s_gmudqhr",
+      "id": "s_8z4rzqj",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Ask a grower",
+       "accent": "",
+       "body": "Yellow leaves? Not sure which pot? Write to us and a grower will answer.",
+       "primary": "",
+       "secondary": "",
+       "visual": "image",
+       "image": "",
+       "termTitle": "~/site",
+       "terminal": "$ docker compose up -d\n✓ db       postgres:17 · healthy\n✓ pursae   one binary · started\n\n$ pursae serve\n› schema migrations  up to date\n› task runner        running\n› wasm plugins       3 loaded, signatures ok\n› http://localhost:8080  *ready*",
+       "card1Label": "HAPPY CUSTOMERS",
+       "card1Value": "1,200+",
+       "card2Label": "RATING",
+       "card2Value": "4.9 / 5",
+       "card2Sub": "from 300 reviews",
+       "html": "<div class=\"card\">\n  <span class=\"tag\">Live</span>\n  <h3>Write your own HTML here</h3>\n  <p>This area runs real HTML and CSS: badges, tables, embed codes…</p>\n  <button onclick=\"this.textContent='Clicked ✓'\">Try it</button>\n</div>\n<style>\n  .card { font-family: Inter, sans-serif; padding: 28px; border-radius: 16px;\n          background: linear-gradient(135deg, #1b1d22, #262a33); color: #eef0f3; }\n  .tag  { font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;\n          color: #4ade80; }\n  h3    { margin: 10px 0 6px; font-size: 22px; }\n  p     { margin: 0 0 18px; color: #a3a8b2; line-height: 1.6; }\n  button{ font: 600 14px Inter, sans-serif; padding: 10px 16px; border: 0; border-radius: 8px;\n          background: #5b7cfa; color: #fff; cursor: pointer; }\n</style>",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFDF8"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_cs9ehg5",
       "kind": "form",
       "name": "Contact form",
       "hidden": false,
       "content": {
-       "eyebrow": "Contact",
-       "title": "Ask a grower",
-       "body": "Yellow leaves? Not sure which pot? Write to us and a grower will answer.",
+       "eyebrow": "",
+       "title": "",
+       "body": "",
        "primary": "Send message"
       },
       "items": [],
@@ -1425,8 +1501,7 @@
        "padding": 104,
        "titleSize": 52,
        "hideOn": [],
-       "bg": "#F6F1E7",
-       "titleColor": "#1F3D2B"
+       "bg": "#F6F1E7"
       }
      }
     ]

@@ -11,7 +11,7 @@ export const northbound: SiteSpec = {
     'An independent creative agency on a near-black page: a dark lined menu, a huge type hero, services as big numbers, selected work as photo cards, a collage of the studio, a client quote, the process in arrow strips and a lined contact form. Space Grotesk and Inter, self-hosted.',
   tags: ['Agency', 'Portfolio', 'Dark', 'Custom Colors', 'Custom Menu', 'Translation Ready', 'Full Width Template'],
   tagline: 'Brand identity, websites and campaigns',
-  site: { brand: '#C93D0E', fontPair: 'modern', corners: 'sharp', headingFont: 'Space Grotesk', headingWeight: 700, bodyFont: 'Inter', bodyWeight: 400 },
+  site: { brand: '#B2360C', fontPair: 'modern', corners: 'sharp', headingFont: 'Space Grotesk', headingWeight: 700, bodyFont: 'Inter', bodyWeight: 400 },
   colors: { paper: '#0E0F12', cream: '#17191E', deep: '#08090B', ink: '#F4F2EE', text: '#D9D7D2', muted: '#9A9890', line: '#2A2D33' },
   dark: true,
   fonts: {
