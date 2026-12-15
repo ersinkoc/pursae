@@ -10,6 +10,22 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 ## [Unreleased]
 
+### Added
+
+- **Pursae Cache › Cloudflare.** A new tab, off by default, with three ways to put Cloudflare in front of a
+  site: the orange cloud alone (files come from Cloudflare), the orange cloud with a cache rule you paste
+  yourself (pages too, for a few minutes), or with an API token (Pursae creates the rule, keeps pages there
+  for days and purges the changed ones by tag). A live picture shows who answered the last visit:
+  Cloudflare, Pursae Cache or the page builder. While a mode is on, Pursae reads the visitor's address from
+  Cloudflare, believing it only from Cloudflare's own addresses, and can refuse visitors who go around it.
+  See [Caching](docs/developer/operations/caching.md#cloudflare).
+
+### Fixed
+
+- **Generic front proxy: pages older than *Front Server Lifetime* are cached again.** Without a purge URL an
+  entry older than that lifetime was sent with its full `Age`, so a proxy saw it as expired on arrival and
+  asked the server every time.
+
 ## [0.8.5] - 2026-12-13
 
 ### Security

@@ -302,7 +302,7 @@ func (e *cliEnv) announce(ctx context.Context, s *Server, p cache.Purge) error {
 	if err := s.notifyCachePurge(ctx, p); err != nil {
 		return err
 	}
-	return s.purgeCLIProxy(ctx, p)
+	return errors.Join(s.purgeCLIProxy(ctx, p), s.cfPurgeNow(ctx, p))
 }
 
 func (s *Server) notifyCachePurge(ctx context.Context, p cache.Purge) error {

@@ -1,0 +1,145 @@
+{{/* Pursae Cache › Cloudflare (wpgocache_cloudflare_admin.go). The picture on top is live: cache-cloudflare.js asks
+the home page like a visitor and lights the stop that answered. Every sentence it can show is in this file, hidden,
+so translations reach them. */}}
+{{define "admin/cache-cloudflare"}}{{$nonce := .Nonce}}{{with .CF}}
+<div class="cfx" id="cfx" data-mode="{{.Mode}}" data-home="/" data-status="/wp-admin/admin?page=wpgo-cache-cloudflare&amp;status=1">
+
+<section class="cfx-live" aria-labelledby="cfx-title" data-show="{{.Mode}}" data-answer="">
+	<header class="cfx-live__head">
+		<h2 id="cfx-title">Who answers your visitors right now</h2>
+		<span class="cfx-pill" data-when="live"><i aria-hidden="true"></i>Live</span>
+		<span class="cfx-pill cfx-pill--preview" data-when="preview" hidden>Preview, not saved yet</span>
+	</header>
+
+	<div class="cfx-verdict" role="status" aria-live="polite">
+		<p data-say="wait">Asking your home page the way a visitor would&hellip;</p>
+		<p data-say="off-memory" hidden><b>Your server answers every visitor.</b> The page was ready in Pursae Cache, so nothing had to be built.</p>
+		<p data-say="off-server" hidden><b>Your server answers every visitor.</b> This page was built just now and is kept for the next one.</p>
+		<p data-say="edge" hidden><b>Cloudflare answered, your server was not asked.</b> This is the goal: the page came from a location near the visitor.</p>
+		<p data-say="miss" hidden><b>Cloudflare fetched the page from your server.</b> It keeps a copy where possible, so the next visitor near that location should get it from Cloudflare.</p>
+		<p data-say="proxy" hidden><b>Cloudflare is in front, pages still come from your server.</b> In this mode Cloudflare keeps images, CSS and scripts only.</p>
+		<p data-say="norule" hidden><b>Cloudflare is in front but does not keep your pages.</b> The cache rule is missing or does not match this site. Check the steps below.</p>
+		<p data-say="noproxy" hidden><b>Visitors do not pass through Cloudflare yet.</b> Turn on the orange cloud for this domain in Cloudflare under DNS.</p>
+		<p data-say="local" hidden><b>This site runs on a local address.</b> Cloudflare can only stand in front of a public domain.</p>
+		<p data-say="fail" hidden><b>The home page did not answer this check.</b> It is repeated in a few seconds.</p>
+		<p data-say="pre-off" hidden><b>Without Cloudflare</b> every visit travels to your server, wherever it is.</p>
+		<p data-say="pre-proxy" hidden><b>With the orange cloud</b> Cloudflare hands out images, CSS and scripts. Pages still travel to your server.</p>
+		<p data-say="pre-manual" hidden><b>With your own rule</b> Cloudflare hands out pages too. After an edit, visitors may see the old page for a few minutes.</p>
+		<p data-say="pre-api" hidden><b>With an API token</b> Cloudflare hands out pages for days, and Pursae removes a page there as soon as you change it.</p>
+	</div>
+
+	<ol class="cfx-map">
+		<li class="cfx-stop" data-stop="visitor">
+			<span class="cfx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.7-4 3.6-6.2 7.2-6.2s6.5 2.2 7.2 6.2"/></svg></span>
+			<strong>Visitor</strong>
+			<span class="cfx-note" data-fig="time">&nbsp;</span>
+		</li>
+		<li class="cfx-road" data-road="1" aria-hidden="true"><i></i></li>
+		<li class="cfx-stop" data-stop="edge">
+			<span class="cfx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 18.5h9.9a3.9 3.9 0 0 0 .6-7.75A5.9 5.9 0 0 0 6.5 9.6a4.5 4.5 0 0 0 .7 8.9z"/></svg></span>
+			<strong translate="no">Cloudflare</strong>
+			<span class="cfx-note"><span data-when="cf-off">Not in use</span><span data-when="cf-assets" hidden>Images, CSS, scripts</span><span data-when="cf-pages" hidden>Pages, images, CSS, scripts</span></span>
+			<span class="cfx-place" data-fig="place" hidden></span>
+		</li>
+		<li class="cfx-road" data-road="2" aria-hidden="true"><i></i></li>
+		<li class="cfx-stop" data-stop="memory">
+			<span class="cfx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5.5 13.5H11L10 21l8-11h-5.7z"/></svg></span>
+			<strong translate="no">Pursae Cache</strong>
+			<span class="cfx-note">Ready pages on your server</span>
+		</li>
+		<li class="cfx-road" data-road="3" aria-hidden="true"><i></i></li>
+		<li class="cfx-stop" data-stop="server">
+			<span class="cfx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v12c0 1.55 3.1 2.8 7 2.8s7-1.25 7-2.8V6M5 12c0 1.55 3.1 2.8 7 2.8s7-1.25 7-2.8"/></svg></span>
+			<strong>Page builder</strong>
+			<span class="cfx-note">Theme and database</span>
+		</li>
+	</ol>
+
+	<div class="cfx-history" hidden>
+		<span>Last checks</span>
+		<span class="cfx-dots" data-dots aria-hidden="true"></span>
+		<span class="cfx-key" data-k="edge">Cloudflare</span>
+		<span class="cfx-key" data-k="memory">Pursae Cache</span>
+		<span class="cfx-key" data-k="server">Page builder</span>
+	</div>
+
+	<dl class="cfx-figs">
+		<div data-figbox="edge" hidden><dt>Answered by Cloudflare, last 23 hours</dt><dd data-fig="edge">&ndash;</dd></div>
+		<div data-figbox="saved" hidden><dt>Traffic your server did not send</dt><dd data-fig="saved">&ndash;</dd></div>
+		<div><dt>Requests that reached your server in the last minute</dt><dd data-fig="reqs">&ndash;</dd></div>
+		<div data-figbox="direct" hidden><dt>Of those, not through Cloudflare</dt><dd data-fig="direct">&ndash;</dd></div>
+		<div><dt>Pages ready in Pursae Cache</dt><dd data-fig="pages">&ndash;</dd></div>
+		<div data-figbox="purge" hidden><dt>Last update sent to Cloudflare</dt><dd><span data-fig="purge"></span><span data-when="purge-wait" hidden>Sending&hellip;</span></dd></div>
+	</dl>
+	<div class="cfx-problem" data-problem hidden><p><b>Cloudflare refused the last update; Pursae keeps trying.</b></p><code data-fig="error" translate="no"></code></div>
+</section>
+
+{{if and .CacheOff (ne .Mode "off")}}<div class="notice notice-warning inline"><p>The page cache is switched off, so Cloudflare keeps no pages either. Turn it on under <a href="/wp-admin/admin?page=wpgo-cache-settings">Cache</a>.</p></div>{{end}}
+{{if and .Mobile (or (eq .Mode "manual") (eq .Mode "api"))}}<div class="notice notice-warning inline"><p>Cloudflare keeps one copy per address, so it cannot keep pages while &ldquo;Cache Mobile&rdquo; keeps separate ones. Turn that off under <a href="/wp-admin/admin?page=wpgo-cache-settings">Cache</a>.</p></div>{{end}}
+
+<form method="post" action="/wp-admin/admin?page=wpgo-cache-cloudflare" autocomplete="off">
+<input type="hidden" name="_wpnonce" value="{{$nonce}}" />
+<fieldset class="cfx-modes">
+	<legend>How should Cloudflare help?</legend>
+	<label class="cfx-mode"><input type="radio" name="wpgo_cf_mode" value="off"{{if eq .Mode "off"}} checked{{end}} /><span><b>Off</b><span>Your server answers everyone. Nothing changes.</span></span></label>
+	<label class="cfx-mode"><input type="radio" name="wpgo_cf_mode" value="proxy"{{if eq .Mode "proxy"}} checked{{end}} /><span><b>Orange cloud</b><span>Simplest. Cloudflare hands out images, CSS and scripts and hides your server's address.</span></span></label>
+	<label class="cfx-mode"><input type="radio" name="wpgo_cf_mode" value="manual"{{if eq .Mode "manual"}} checked{{end}} /><span><b>Orange cloud + your own rule</b><span>Pages come from Cloudflare too. No token; edits show up after a few minutes.</span></span></label>
+	<label class="cfx-mode"><input type="radio" name="wpgo_cf_mode" value="api"{{if eq .Mode "api"}} checked{{end}} /><span><b>Orange cloud + API</b> <em>Recommended</em><span>Pursae sets the rule and updates Cloudflare as soon as you edit. Least work for your server.</span></span></label>
+</fieldset>
+
+<div class="cfx-panel" data-for="proxy manual api">
+	<h3>Turn on the orange cloud</h3>
+	<ol>
+		<li>Add your domain at <a href="https://dash.cloudflare.com/" target="_blank" rel="noopener">dash.cloudflare.com</a> and use the name servers it gives you. The free plan is enough.</li>
+		<li>Open <b>DNS</b> and switch the record of your domain to <b>Proxied</b>: its cloud turns orange.</li>
+		<li>Under <b>SSL/TLS</b> choose <b>Full (strict)</b> if your server has a certificate. &ldquo;Flexible&rdquo; can cause a redirect loop.</li>
+	</ol>
+</div>
+
+<div class="cfx-panel" data-for="manual">
+	<h3>Add the cache rule</h3>
+	<ol>
+		<li><div>In Cloudflare open <b>Caching &rsaquo; Cache Rules</b> and create a rule. Choose <b>Custom filter expression</b>, then <b>Edit expression</b>, and paste this:</div>
+			<textarea class="large-text code" id="cfx-expr" rows="6" readonly translate="no">{{.Expr}}</textarea>
+			<button type="button" class="button" data-copy="cfx-expr"><span data-when="copy">Copy</span><span data-when="copied" hidden>Copied</span></button></li>
+		<li>Choose <b>Eligible for cache</b>.</li>
+		<li>Under <b>Edge TTL</b> choose <b>Use cache-control header if present, bypass cache if not</b>. Do not enter a time there: Pursae sends it.</li>
+		<li>Save the rule here and there. If you later exclude pages or cookies on the Cache tab, paste the new expression again.</li>
+	</ol>
+	<p><label for="wpgo_cf_ttl_min"><b>Keep a page on Cloudflare for this many minutes</b></label><br /><input type="number" min="1" max="1440" class="small-text" name="wpgo_cf_ttl_min" id="wpgo_cf_ttl_min" value="{{.TTLMin}}" /></p>
+	<p class="description">An edited page can look old for this long. A longer time means fewer visits to your server.</p>
+</div>
+
+<div class="cfx-panel" data-for="api">
+	<h3>Connect with an API token</h3>
+	{{if and (eq .Mode "api") .Zone}}<p class="cfx-ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg><span>Connected to</span> <b translate="no">{{.Zone}}</b></p>{{end}}
+	<ol>
+		<li>In Cloudflare open <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener">My Profile &rsaquo; API Tokens</a> and create a custom token.</li>
+		<li><div>Give it these permissions, for this domain only:</div>
+			<ul class="cfx-perms" translate="no"><li>Zone &rsaquo; Zone &rsaquo; Read</li><li>Zone &rsaquo; Cache Rules &rsaquo; Edit</li><li>Zone &rsaquo; Cache Purge &rsaquo; Purge</li><li>Zone &rsaquo; Analytics &rsaquo; Read</li></ul>
+			<p class="description">Analytics is optional: it adds Cloudflare's share to the picture above.</p></li>
+		<li>Paste the token and save. Pursae creates the rule and changes nothing else in your account.</li>
+	</ol>
+	<p><label for="wpgo_cf_token"><b>API token</b></label><br /><input type="password" class="regular-text code" name="wpgo_cf_token" id="wpgo_cf_token" autocomplete="new-password" spellcheck="false" placeholder="{{if .HasToken}}Saved. Leave empty to keep it.{{end}}" /></p>
+	<p class="description">The token is stored encrypted and never shown again.</p>
+</div>
+
+<div class="cfx-panel" data-for="manual api">
+	<label><input type="checkbox" name="wpgo_cf_stale" value="1"{{if .Stale}} checked{{end}} /> <b>Keep showing pages if this server fails</b></label>
+	<p class="description">Cloudflare may show the last copy of a page for up to a day while your server has an error or cannot be reached.</p>
+	{{if .CSP}}<p class="description">Strict Content Security Policy is on. A copy on Cloudflare carries the same script code for everyone until it is renewed, which makes that protection a little weaker.</p>{{end}}
+</div>
+
+<div class="cfx-panel" data-for="proxy manual api">
+	<label><input type="checkbox" name="wpgo_cf_lock" value="1"{{if .Lock}} checked{{else if not .Via}} disabled{{end}} /> <b>Only answer visitors who come through Cloudflare</b></label>
+	<p class="description">Stops attackers from going around Cloudflare straight to your server's address.</p>
+	{{if not (or .Via .Lock)}}<p class="description">Available once you open this screen through Cloudflare.</p>{{end}}
+	<p class="description">If you ever lock yourself out, run <code translate="no">pursae option update wpgo_cf_lock false</code> on the server.</p>
+</div>
+
+{{if .HasToken}}<div class="cfx-panel" data-for="off proxy manual"><label><input type="checkbox" name="forget_token" value="1" /> Delete the saved API token</label></div>{{end}}
+<p class="submit"><input type="submit" class="button button-primary" value="Save Changes" /></p>
+</form>
+</div>
+<script {{cspNonce}} src="/wp-admin/assets/js/cache-cloudflare.js?ver={{version}}" defer></script>
+{{end}}{{end}}

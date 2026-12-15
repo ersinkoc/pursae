@@ -39,7 +39,10 @@ func (c *Cache) prefixed(tags []string) []string {
 // writePublicHints adds front-proxy headers for a cacheable public response.
 // remaining is the entry's remaining lifetime, lifetime its full TTL.
 func (c *Cache) writePublicHints(h http.Header, r *http.Request, remaining, lifetime time.Duration, tags []string) {
+	defer c.writeEdgeHints(h, r, remaining, tags)
+	capped := false
 	if m := c.cfg.ProxyMaxAge; m > 0 {
+		capped = lifetime > m
 		remaining, lifetime = min(remaining, m), min(lifetime, m)
 	}
 	rem := secs(remaining)
@@ -52,7 +55,13 @@ func (c *Cache) writePublicHints(h http.Header, r *http.Request, remaining, life
 	case HintNginx:
 		h.Set("X-Accel-Expires", strconv.FormatInt(rem, 10))
 	case HintGeneric:
-		// Age (set by the caller) plus s-maxage give shared caches the true freshness.
+		// Age (set by the caller) plus s-maxage give shared caches the true freshness. A capped
+		// lifetime starts when the proxy fetches the page: with the Age of an older entry it would
+		// be over on arrival.
+		if capped {
+			h.Del("Age")
+			lifetime = remaining
+		}
 		h.Set("Cache-Control", "public, s-maxage="+strconv.FormatInt(secs(lifetime), 10)+", max-age=0")
 		if len(tags) > 0 {
 			p := c.prefixed(tags)
@@ -64,6 +73,7 @@ func (c *Cache) writePublicHints(h http.Header, r *http.Request, remaining, life
 
 // writeNoCacheHints tells a front proxy not to cache this page response.
 func (c *Cache) writeNoCacheHints(h http.Header, r *http.Request) {
+	defer c.writeEdgeNoStore(h)
 	switch c.effectiveHint(r) {
 	case HintLiteSpeed:
 		h.Set("X-LiteSpeed-Cache-Control", "no-cache")

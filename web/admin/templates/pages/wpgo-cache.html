@@ -6,6 +6,7 @@
 <nav class="nav-tab-wrapper wp-clearfix" aria-label="Secondary menu">
 	<a href="/wp-admin/admin?page=wpgo-cache" class="nav-tab{{if eq .Tab "wpgo-cache"}} nav-tab-active{{end}}">Dashboard</a>
 	<a href="/wp-admin/admin?page=wpgo-cache-settings" class="nav-tab{{if eq .Tab "wpgo-cache-settings"}} nav-tab-active{{end}}">Cache</a>
+	<a href="/wp-admin/admin?page=wpgo-cache-cloudflare" class="nav-tab{{if eq .Tab "wpgo-cache-cloudflare"}} nav-tab-active{{end}}">Cloudflare</a>
 	<a href="/wp-admin/admin?page=wpgo-cache-optimize" class="nav-tab{{if eq .Tab "wpgo-cache-optimize"}} nav-tab-active{{end}}">Page Optimization</a>
 	<a href="/wp-admin/admin?page=wpgo-cache-toolbox" class="nav-tab{{if eq .Tab "wpgo-cache-toolbox"}} nav-tab-active{{end}}">Toolbox</a>
 </nav>
@@ -64,6 +65,8 @@
 <p class="submit"><input type="submit" class="button button-primary" value="Save Changes" /></p>
 </form>
 {{end}}
+
+{{if .CF}}{{template "admin/cache-cloudflare" .}}{{end}}
 
 {{if eq .Tab "wpgo-cache-optimize"}}
 <form method="post" action="/wp-admin/admin?page=wpgo-cache-optimize">

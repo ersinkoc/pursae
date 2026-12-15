@@ -434,7 +434,7 @@ first build; make sure Docker has network access. Later builds are cached.
   (Appearance › Themes › Import Demo Content). The
   theme library (from Pursae Manager, not part of the binary) offers more themes to install.
 - **Pursae Cache** (built-in plugin) — in-process full-page cache with tag-based purges, crawler,
-  gzip + ETag, CDN purge headers, lazy images, deferred scripts, font preloads.
+  gzip + ETag, CDN purge headers, Cloudflare in front (orange cloud, own rule or API; off by default), lazy images, deferred scripts, font preloads.
 - **Plugins** — signed WebAssembly packages, granted permissions, hooks `init`, `the_content`,
   `admin_notices`, `wpgo_post_stats` and scheduled `cron_*` events; shortcodes, REST routes,
   posts and current-user APIs, settings pages, transients and package assets.

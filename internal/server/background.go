@@ -19,6 +19,7 @@ import (
 type runtimeState struct {
 	writes asyncWriter
 	cdn    cdnPurgeQueue
+	cf     cfPurgeQueue
 
 	// The long-lived loops New starts (plugin sync, Pursae CDN housekeeping) run under bgCtx, a
 	// child of New's ctx that Close cancels, and are tracked by bg: a Server owns their lifetime,
@@ -87,6 +88,7 @@ func (s *Server) WatchSettings(ctx context.Context) {
 func (s *Server) Close(ctx context.Context) {
 	s.stopBackground(ctx)
 	s.rt.cdn.flush(ctx, s)
+	s.rt.cf.flush(ctx, s)
 	s.pllCaptureFlush(ctx) // Multi Language strings still queued (golylang_capture.go)
 	s.rt.writes.close(ctx)
 	if closeDrainsSafeGo && !waitSafeGo(ctx) { // detached work (webhooks, image optimization, imports) still on the pool

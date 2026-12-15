@@ -164,6 +164,9 @@ type Config struct {
 	// proxy. Internal tags are not prefixed. Default "wpgo_".
 	TagPrefix string
 
+	// Edge configures the copies Cloudflare keeps (edge.go). Default off.
+	Edge EdgeConfig
+
 	// Optimize configures the optional HTML optimizations applied once, when a page
 	// is stored.
 	Optimize OptimizeConfig
