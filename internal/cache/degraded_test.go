@@ -1,7 +1,9 @@
 package cache
 
 import (
+	"context"
 	"net/http"
+	"net/http/httptest"
 	"testing"
 )
 
@@ -56,5 +58,35 @@ func TestLateDegradedResponseIsNotStored(t *testing.T) {
 				t.Fatalf("calls=%d cached entries=%d", calls, c.Stats().Entries)
 			}
 		})
+	}
+}
+
+// A visitor who leaves while the page renders cancels its database queries and plugin calls, so
+// the page may lack their output without anything having reported it: it must not be stored.
+func TestCancelledRenderIsNotStored(t *testing.T) {
+	c := New(DefaultConfig(), Options{})
+	var cancel context.CancelFunc
+	body := "<html>blank</html>"
+	h := c.Middleware(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
+		if cancel != nil {
+			cancel()
+		}
+		w.Header().Set("Content-Type", "text/html; charset=UTF-8")
+		_, _ = w.Write([]byte(body))
+	}))
+	r := httptest.NewRequest(http.MethodGet, "http://example.com/x/", nil)
+	ctx, stop := context.WithCancel(r.Context())
+	cancel = stop
+	h.ServeHTTP(httptest.NewRecorder(), r.WithContext(ctx))
+	if n := c.Stats().Entries; n != 0 {
+		t.Fatalf("a render whose visitor left was stored (%d entries)", n)
+	}
+
+	cancel, body = nil, "<html>full</html>"
+	if w := do(h, http.MethodGet, "http://example.com/x/"); status(w) == "hit" || w.Body.String() != body {
+		t.Fatalf("next visitor: %q %q", status(w), w.Body.String())
+	}
+	if w := do(h, http.MethodGet, "http://example.com/x/"); status(w) != "hit" || w.Body.String() != body {
+		t.Fatalf("a complete render must be cached: %q %q", status(w), w.Body.String())
 	}
 }

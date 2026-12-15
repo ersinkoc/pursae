@@ -26,8 +26,13 @@ func MarkDegraded(ctx context.Context) {
 	}
 }
 
-// Degraded reports whether MarkDegraded was called for the request.
+// Degraded reports whether the render may be incomplete: MarkDegraded was called for the request,
+// or the request was cancelled (the visitor left), which also cuts off the database queries and
+// plugin calls of the page without each of them reporting it.
 func Degraded(r *http.Request) bool {
+	if r.Context().Err() != nil {
+		return true
+	}
 	f, ok := r.Context().Value(degradedKey{}).(*atomic.Bool)
 	return ok && f.Load()
 }

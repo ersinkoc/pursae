@@ -311,10 +311,12 @@ func (p *Plugin) call(ctx context.Context, req *handleRequest) (json.RawMessage,
 	}
 	defer p.unlock()
 	if p.disabled.Load() {
+		cache.MarkDegraded(ctx) // unloaded or reloaded while this page waited for it
 		return nil, ErrPluginDisabled
 	}
 	value, took, err := p.callGuest(ctx, body, p.rt.cfg.budget(req))
 	if err != nil {
+		cache.MarkDegraded(ctx) // cut off or failed: its output is missing here too
 		p.logs.add("error", "runtime", fmt.Sprintf("%s (%s) failed: %v", req.Hook, req.Callback, err))
 		// The caller giving up is not the plugin's fault; a failed re-instantiation always is
 		// (it runs detached from the caller's context), so repeated init failures end in a

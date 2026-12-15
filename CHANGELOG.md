@@ -10,6 +10,12 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 ## [Unreleased]
 
+### Fixed
+
+- **A page cut off while it rendered is no longer cached.** When a visitor left during a render, or a
+  plugin callback timed out or failed, Pursae Cache could store the page without that plugin's output and
+  serve the blank page to every later visitor until a purge. Such renders are now never stored.
+
 ## [0.8.5] - 2026-12-13
 
 ### Security

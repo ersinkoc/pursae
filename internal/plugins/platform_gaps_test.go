@@ -6,6 +6,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"testing"
+	"time"
 
 	"wpgo/internal/cache"
 )
@@ -71,4 +72,24 @@ func TestDegradedRenderIsNotCached(t *testing.T) {
 	}
 	cache.MarkDegraded(context.Background()) // no flag: must not panic
 	_ = http.StatusOK
+}
+
+// A callback that was started but did not finish (it ran out of time, crashed or returned an
+// error) leaves its output out of the page just like a skipped one.
+func TestFailedCallMarksRenderDegraded(t *testing.T) {
+	rt := newTestRuntime(t, Config{CallTimeout: 150 * time.Millisecond, MaxFailures: 10})
+	loadPlugin(t, rt, "internal/plugins/testdata/probe", NewMemoryHost())
+	hooks := rt.Hooks()
+
+	r := cache.WithDegradedFlag(httptest.NewRequest(http.MethodGet, "/p/", nil))
+	if got := hooks.ApplyFilters(r.Context(), "probe_echo", "v"); got != "v!" || cache.Degraded(r) {
+		t.Fatalf("a finished call: %q degraded=%v", got, cache.Degraded(r))
+	}
+	for _, hook := range []string{"probe_loop", "probe_exit"} {
+		r := cache.WithDegradedFlag(httptest.NewRequest(http.MethodGet, "/p/", nil))
+		hooks.ApplyFilters(r.Context(), hook, "v")
+		if !cache.Degraded(r) {
+			t.Errorf("%s failed but the page may still be cached", hook)
+		}
+	}
 }
