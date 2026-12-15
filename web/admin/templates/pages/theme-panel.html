@@ -1,0 +1,34 @@
+{{define "admin/theme-panel"}}{{template "admin-header" .}}{{with .Data}}
+<div class="wrap pursae-panel">
+<div class="pursae-panel__head">
+	<div><h1>{{.Panel.Title}}</h1>{{with .Panel.Welcome}}<p>{{.}}</p>{{end}}</div>
+	<a class="button" href="{{.HomeURL}}" target="_blank" rel="noopener">View site</a>
+</div>
+<hr class="wp-header-end">
+{{template "notices" $}}
+{{if .Cards}}<ul class="pursae-panel__cards">
+{{range .Cards}}<li><a class="pursae-panel__card" href="/wp-admin/{{.URL}}"{{with .Color}} style="--panel-color:{{.}}"{{end}}>
+	<span class="pursae-panel__icon dashicons {{.Icon}}" aria-hidden="true"></span>
+	<span class="pursae-panel__title">{{.Title}}</span>
+	{{with .Description}}<span class="pursae-panel__text">{{.}}</span>{{end}}
+</a></li>
+{{end}}</ul>{{else}}<p>Your account cannot open any section of this panel.</p>{{end}}
+</div>
+{{end}}{{template "admin-footer" .}}{{end}}
+
+{{define "admin/theme-settings"}}{{template "admin-header" .}}{{with .Data}}
+<div class="wrap pursae-panel-settings">
+<h1>{{.Page.Title}}</h1>
+{{template "notices" $}}
+{{with .Page.Description}}<p>{{.}}</p>{{end}}
+<form method="post" action="/wp-admin/theme-panel?page={{.Page.ID}}">
+<input type="hidden" name="_wpnonce" value="{{.Nonce}}" />
+{{range .Groups}}{{with .Title}}<h2 class="title">{{.}}</h2>{{end}}
+{{with .Description}}<p>{{.}}</p>{{end}}
+<table class="form-table" role="presentation">
+{{range .Rows}}{{.}}{{end}}</table>
+{{end}}
+<p class="submit"><input type="submit" name="submit" id="submit" class="button button-primary" value="Save Changes" /></p>
+</form>
+</div>
+{{end}}{{template "admin-footer" .}}{{end}}

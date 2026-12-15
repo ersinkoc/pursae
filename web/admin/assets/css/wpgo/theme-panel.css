@@ -1,0 +1,26 @@
+/* A theme's admin panel (theme_admin_panel.go): the cards and the theme's own settings pages. */
+.pursae-panel { --panel-card: #fff; --panel-edge: #dcdcde; --panel-ink: #1d2327; --panel-soft: #50575e; max-width: 1400px; }
+body.admin-theme-pursae-modern .pursae-panel { --panel-card: var(--pm-h-card, #fff); --panel-edge: var(--pm-h-card-edge, #e3e3e3); --panel-ink: var(--pm-h-ink, #151515); --panel-soft: var(--pm-h-ink-3, #5e5e5e); }
+body.admin-theme-pursae-modern .pursae-panel__card { border-radius: 10px; }
+.pursae-panel__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin: 0 0 20px; }
+.pursae-panel__head h1 { padding: 0; }
+.pursae-panel__head p { margin: 4px 0 0; font-size: 14px; color: var(--panel-soft); }
+.pursae-panel__head .button { flex: none; margin-top: 4px; }
+.pursae-panel__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.pursae-panel__cards li { display: flex; margin: 0; }
+.pursae-panel__card { --panel-color: #2271b1; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 148px; padding: 20px 16px; box-sizing: border-box; text-align: center; text-decoration: none; color: var(--panel-ink); background: var(--panel-card); border: 1px solid var(--panel-edge); border-radius: 4px; transition: border-color .15s ease; }
+.pursae-panel__card:hover, .pursae-panel__card:focus { color: var(--panel-ink); border-color: var(--panel-color); }
+.pursae-panel__card:focus-visible { outline: 2px solid var(--panel-color); outline-offset: 2px; box-shadow: none; }
+.pursae-panel__icon.dashicons { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin-bottom: 8px; font-size: 22px; border-radius: 50%; color: var(--panel-color); background: rgba(127, 127, 127, .12); background: color-mix(in srgb, var(--panel-color) 13%, transparent); }
+.pursae-panel__title { font-size: 15px; font-weight: 600; line-height: 1.35; }
+.pursae-panel__text { font-size: 13px; line-height: 1.45; color: var(--panel-soft); }
+.pursae-theme-image__preview { margin: 0 0 8px; }
+.pursae-theme-image .button, .pursae-theme-image .button-link { vertical-align: middle; }
+.pursae-theme-image .button-link { margin-left: 8px; }
+/* A chequered ground, so white logos stay visible. */
+.pursae-theme-image__preview img { display: block; max-width: 240px; max-height: 140px; padding: 6px; border: 1px solid #c3c4c7; border-radius: 4px; background: repeating-conic-gradient(#b5b8bc 0 25%, #d3d5d8 0 50%) 0 0 / 16px 16px; }
+@media (max-width: 600px) {
+	.pursae-panel__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+	.pursae-panel__card { min-height: 128px; padding: 14px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .pursae-panel__card { transition: none; } }

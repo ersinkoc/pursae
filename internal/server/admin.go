@@ -436,6 +436,8 @@ var screenStyles = map[string][]string{
 	"admin/plugin-install":       {"wpgo/plugin-install.css"},
 	"admin/wpgo-cache":           {},
 	"admin/mailsmtp":             {},
+	"admin/theme-panel":          {"/wp-admin/assets/css/wpgo/theme-panel.css"},
+	"admin/theme-settings":       {"/wp-admin/assets/css/wpgo/theme-panel.css"},
 }
 
 // adminPage renders an admin screen with the shared chrome.
@@ -563,6 +565,7 @@ func (s *Server) adminPage(c *gin.Context, screen, title, bodyClass, tmpl string
 		v.LateFooterHTML = late.(template.HTML)
 	}
 	s.golylangAdminView(c, v) // Golylang: Languages menu and admin bar language filter
+	s.themePanelView(c, v)    // the theme's panel: its cards and the short menu (theme_admin_panel.go)
 	s.renderAdminTemplate(c, http.StatusOK, tmpl, v)
 }
 

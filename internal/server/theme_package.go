@@ -75,6 +75,9 @@ type themeManifest struct {
 	Customizer struct {
 		Sections []themeCzSection `json:"sections"`
 	} `json:"customizer"`
+
+	// Admin is the theme's panel in the admin: cards, its own settings pages, a short menu (theme_admin_panel.go).
+	Admin *themeAdmin `json:"admin"`
 }
 
 type themeManifestArea struct {
@@ -408,6 +411,7 @@ func parseThemeManifest(b []byte) (*themeManifest, error) {
 			}
 		}
 	}
+	validateThemeAdmin(&m, bad)
 	if len(problems) > 0 {
 		return nil, &manifestError{problems}
 	}

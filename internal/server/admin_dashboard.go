@@ -110,6 +110,10 @@ func (s *Server) dashboard(c *gin.Context) {
 		c.Redirect(http.StatusFound, "/wp-admin/")
 		return
 	}
+	if s.themePanelSimple(u) { // the active theme's panel is the start screen (theme_admin_panel.go)
+		s.themePanelHome(c, s.themePanel(), "")
+		return
+	}
 	ctx := c.Request.Context()
 	d := dashboardData{QuickDraftNonce: s.nonce(c, "add-post"), ClosedNonce: s.nonce(c, "closedpostboxes"), OrderNonce: s.nonce(c, "meta-box-order"), Discouraged: !s.settings.Bool("blog_public"), ThemeName: s.activeTheme().Name}
 	if u.Can("manage_options", nil) {
