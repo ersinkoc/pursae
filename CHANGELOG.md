@@ -19,6 +19,12 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
   and grants nothing: a card shows only when the user's role may open its screen. See
   [Admin panel](docs/theme-package.md#admin-panel).
 
+### Fixed
+
+- **Post titles stay readable in the Classic posts list.** With Pursae SEO and several languages on, the other
+  columns left the Title column no room on smaller windows. Author and Tags, then the SEO details, now make
+  room for it.
+
 ## [0.8.5] - 2026-12-13
 
 ### Security
