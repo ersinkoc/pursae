@@ -55,6 +55,11 @@ built) is sent to that visitor but not stored, so the purge always wins. Concurr
 same anonymous page are rendered once: the other requests wait (up to 10 s) and are then served
 from the cache; when that render was not cacheable they render the page themselves.
 
+A page that lacks a plugin's output is not stored: the visitor left while it rendered, or the plugin was
+busy or failed. When the plugin fails on the next render of that page too, the page is kept for 30 seconds
+inside Pursae Cache only (browsers and front proxies get no-cache headers), so a broken plugin does not
+make every visit render the page.
+
 The admin bar has **Purge this page** and **Purge all**; Toolbox has a crawler that warms the
 cache after a purge.
 

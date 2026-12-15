@@ -53,7 +53,8 @@ the host chose to give it.
 - After **five consecutive failures** the plugin is disabled: its hooks, shortcodes, routes,
   settings page and assets disappear, the Plugins screen shows the reason, and the status is
   saved so a restart does not revive it. Activate it again to reset. Permission errors never
-  count.
+  count. A success of any callback restarts the count, but a callback that renders part of a page
+  (shortcode, block, Web Builder widget, content hook) also has a count of its own.
 - Calls into one plugin are serialised (a Wasm instance is single-threaded). A host function that
   fires a hook which would re-enter the same plugin on the same call chain is skipped and logged.
 

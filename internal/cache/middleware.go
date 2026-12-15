@@ -84,6 +84,7 @@ type Cache struct {
 	publishMu sync.RWMutex // orders stores and purges against retirement
 	retired   bool         // guarded by publishMu
 
+	failed     failedPages // pages whose last render failed (MarkFailed)
 	flight     flightGroup
 	flightWait time.Duration // how long a request waits for a concurrent render of its page
 }
@@ -333,7 +334,7 @@ func (c *Cache) serve(w http.ResponseWriter, r *http.Request, e *Entry, status s
 	}
 	h.Set(HeaderStatus, status)
 	h.Set("Age", strconv.Itoa(int(age/time.Second)))
-	if private {
+	if private || e.Failed {
 		h.Set("Cache-Control", "private, no-cache")
 		c.writeNoCacheHints(h, r)
 	} else {

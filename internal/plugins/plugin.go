@@ -53,8 +53,11 @@ type Plugin struct {
 	state    sync.Mutex
 	regs     map[RegisteredHook]HookID
 	failures int
-	reason   string
-	disabled atomic.Bool
+	// renderFailures counts the consecutive failures of each callback that renders part of a public
+	// page (renderCallback). Successes of the plugin's other callbacks do not reset it.
+	renderFailures map[string]int
+	reason         string
+	disabled       atomic.Bool
 
 	// Other registrations (registrations.go), guarded by state.
 	shortcodes map[string]string // tag -> callback
@@ -316,13 +319,19 @@ func (p *Plugin) call(ctx context.Context, req *handleRequest) (json.RawMessage,
 	}
 	value, took, err := p.callGuest(ctx, body, p.rt.cfg.budget(req))
 	if err != nil {
-		cache.MarkDegraded(ctx) // cut off or failed: its output is missing here too
+		// Its output is missing here too: do not cache the page. When the plugin itself failed (the
+		// caller did not give up) and keeps failing, the cache keeps the page for a few seconds.
+		if ctx.Err() != nil {
+			cache.MarkDegraded(ctx)
+		} else {
+			cache.MarkFailed(ctx)
+		}
 		p.logs.add("error", "runtime", fmt.Sprintf("%s (%s) failed: %v", req.Hook, req.Callback, err))
 		// The caller giving up is not the plugin's fault; a failed re-instantiation always is
 		// (it runs detached from the caller's context), so repeated init failures end in a
 		// visible "disabled" state instead of retrying forever.
 		if ctx.Err() == nil || errors.Is(err, errReinstantiate) || errors.Is(err, errGuestBudget) {
-			p.recordFailure(ctx, err)
+			p.recordFailure(ctx, req, err)
 		}
 		return nil, err
 	}
@@ -331,11 +340,12 @@ func (p *Plugin) call(ctx context.Context, req *handleRequest) (json.RawMessage,
 	if !p.rt.cfg.slowExempt(req) && took >= p.rt.cfg.slowCall() {
 		slow := fmt.Errorf("%s (%s) took %s of its %s budget", req.Hook, req.Callback, took.Round(time.Millisecond), p.rt.cfg.CallTimeout)
 		p.logs.add("warning", "runtime", slow.Error())
-		p.recordFailure(ctx, slow)
+		p.recordFailure(ctx, req, slow)
 		return value, nil
 	}
 	p.state.Lock()
 	p.failures = 0
+	delete(p.renderFailures, renderCallback(req))
 	p.state.Unlock()
 	return value, nil
 }
@@ -388,13 +398,36 @@ func (p *Plugin) callGuest(parent context.Context, body []byte, budget time.Dura
 	return resp.Value, took, nil
 }
 
-// recordFailure counts a failed call and disables the plugin after
-// MaxFailures consecutive failures (or slow calls). Callers hold the
-// instance lock.
-func (p *Plugin) recordFailure(ctx context.Context, cause error) {
+// renderCallback identifies a callback that renders part of a public page, or returns "". Only these
+// are counted one by one: a visitor can make a REST route or a form hook fail on purpose, and the
+// successes of the rest of the plugin must keep protecting it from being disabled that way.
+func renderCallback(req *handleRequest) string {
+	switch req.Type {
+	case "shortcode", "block", "builder_widget":
+	case "filter", "action":
+		if HookPermission(req.Hook) != PermContentFilter {
+			return ""
+		}
+	default:
+		return ""
+	}
+	return req.Type + "\x00" + req.Hook + "\x00" + req.Callback
+}
+
+// recordFailure counts a failed call and disables the plugin after MaxFailures consecutive
+// failures (or slow calls), of the whole plugin or of one callback that renders part of a page.
+// Callers hold the instance lock.
+func (p *Plugin) recordFailure(ctx context.Context, req *handleRequest, cause error) {
 	p.state.Lock()
 	p.failures++
 	n := p.failures
+	if cb := renderCallback(req); cb != "" {
+		if p.renderFailures == nil {
+			p.renderFailures = map[string]int{}
+		}
+		p.renderFailures[cb]++
+		n = max(n, p.renderFailures[cb])
+	}
 	p.state.Unlock()
 	if n < p.rt.cfg.MaxFailures {
 		return

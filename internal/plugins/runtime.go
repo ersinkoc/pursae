@@ -39,6 +39,7 @@ type Config struct {
 	// MaxFailures is the number of consecutive failed callbacks (trap,
 	// timeout, panic, malformed response, or a call that used at least
 	// SlowCallPercent of CallTimeout) after which a plugin is disabled.
+	// A callback that renders part of a page is also counted by itself.
 	// Default 5.
 	MaxFailures int
 	// SlowCallPercent is the share of CallTimeout from which a call that

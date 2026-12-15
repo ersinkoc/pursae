@@ -249,9 +249,19 @@ func (cw *captureWriter) finish() {
 	default:
 		return
 	}
-	if Degraded(cw.r) {
+	if interrupted(cw.r) {
 		_ = cw.spill()
 		return
+	}
+	failed := renderFailed(cw.r)
+	if failed {
+		if !cw.c.keepFailed(cw.d) {
+			_ = cw.spill()
+			return
+		}
+		cw.ttl = min(cw.ttl, failedTTL)
+	} else {
+		cw.c.failed.ok(cw.d.Key)
 	}
 	cw.restoreHeaders()
 	body := cw.buf.Bytes()
@@ -267,6 +277,7 @@ func (cw *captureWriter) finish() {
 	e, err := NewEntry(cw.d.Key, cw.status, cw.w.Header(), body, cw.tags, cw.start, cw.ttl)
 	if err == nil {
 		e.Mode = mode
+		e.Failed = failed
 	}
 	if err != nil {
 		// Unreachable in practice: storableTTL already rejected Set-Cookie.
@@ -286,6 +297,17 @@ func (cw *captureWriter) finish() {
 	cw.c.serve(cw.w, cw.r, e, "miss", cw.d.Private)
 }
 
+// keepFailed records a failed render (MarkFailed) and reports whether to keep it for failedTTL: only
+// a public page whose previous render failed too, and never in place of a complete copy that
+// another request stored meanwhile.
+func (c *Cache) keepFailed(d Decision) bool {
+	if d.Private || !c.failed.fail(d.Key, c.now()) {
+		return false
+	}
+	e, ok := c.store.get(d.Key)
+	return !ok || e.Failed || !e.usable(c.cspMode())
+}
+
 // storableTTL decides whether a response may be stored and for how long.
 func (c *Cache) storableTTL(r *http.Request, code int, h http.Header) (time.Duration, bool) {
 	if r.Method == http.MethodHead || len(h.Values("Set-Cookie")) > 0 || len(h.Values("Trailer")) > 0 || h.Get("Content-Encoding") != "" || !cacheableVary(h) {
@@ -301,7 +323,7 @@ func (c *Cache) storableTTL(r *http.Request, code int, h http.Header) (time.Dura
 			return 0, false
 		}
 	}
-	if Degraded(r) {
+	if interrupted(r) { // a failed render (MarkFailed) is decided once it is complete: finish
 		return 0, false
 	}
 	mt := mediaType(h)

@@ -14,7 +14,12 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 - **A page cut off while it rendered is no longer cached.** When a visitor left during a render, or a
   plugin callback timed out or failed, Pursae Cache could store the page without that plugin's output and
-  serve the blank page to every later visitor until a purge. Such renders are now never stored.
+  serve the blank page to every later visitor until a purge. Such renders are now not stored.
+- **A plugin that keeps failing no longer makes every visit render the page.** From the second failed
+  render in a row, Pursae Cache keeps the page for 30 seconds (browsers and proxies are told not to keep
+  it), so it is complete again within 30 seconds of the plugin recovering.
+- **A shortcode, block or content hook that always fails now disables its plugin.** Its failures were
+  forgotten whenever another callback of the plugin succeeded, so the limit of five was never reached.
 
 ## [0.8.5] - 2026-12-13
 

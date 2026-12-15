@@ -93,3 +93,37 @@ func TestFailedCallMarksRenderDegraded(t *testing.T) {
 		}
 	}
 }
+
+// A callback that renders part of a page and always fails disables the plugin although its other
+// callbacks work; one a visitor can make fail (REST, forms) is protected by those successes.
+func TestRenderCallbackFailuresCountByThemselves(t *testing.T) {
+	for _, tc := range []struct {
+		typ, hook string
+		disabled  bool
+	}{
+		{"shortcode", "broken", true},
+		{"block", "probe/broken", true},
+		{"filter", "the_content", true},
+		{"rest", "/probe/v1/broken", false},
+		{"filter", "preprocess_comment", false},
+	} {
+		t.Run(tc.typ+" "+tc.hook, func(t *testing.T) {
+			rt := newTestRuntime(t, Config{MaxFailures: 3})
+			p := loadPlugin(t, rt, "internal/plugins/testdata/probe", NewMemoryHost())
+			for i := range 3 {
+				if d, _ := p.Disabled(); d {
+					t.Fatalf("disabled after %d failures", i)
+				}
+				if got := rt.Hooks().ApplyFilters(context.Background(), "probe_echo", "v"); got != "v!" {
+					t.Fatalf("working callback: %q", got)
+				}
+				if _, err := p.call(context.Background(), &handleRequest{Plugin: "probe", Type: tc.typ, Hook: tc.hook, Callback: "missing"}); err == nil {
+					t.Fatal("the broken callback did not fail")
+				}
+			}
+			if d, reason := p.Disabled(); d != tc.disabled {
+				t.Fatalf("disabled = %v (%s), want %v", d, reason, tc.disabled)
+			}
+		})
+	}
+}
