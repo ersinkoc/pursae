@@ -2,7 +2,7 @@ bin
 data
 .git
 web/editor/node_modules
-# The theme library ships through Pursae Hub; only the Go package and the five Web Builder themes it embeds
+# The theme library ships through Pursae Hub; only the Go package and the Web Builder themes it embeds
 # (library/embed.go) go into the image.
 library/themes/*
 !library/themes/fernwood
@@ -10,6 +10,16 @@ library/themes/*
 !library/themes/kite-and-crayon
 !library/themes/guild-hall
 !library/themes/study-circle
+!library/themes/olive-and-ember
+!library/themes/morning-crumb
+!library/themes/harbor-law
+!library/themes/clearwater-dental
+!library/themes/northbound
+!library/themes/still-frame
+!library/themes/summit-week
+!library/themes/quiet-mat
+!library/themes/atelier-line
+!library/themes/taskline
 builder/upstream
 builder/node_modules
 builder/.work
