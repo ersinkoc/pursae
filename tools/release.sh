@@ -115,7 +115,8 @@ else
 fi
 
 # ci_run SHA: prints the URL of a successful CI run on SHA whose jobs (latest attempt) all
-# succeeded; fails when there is none.
+# succeeded; fails when there is none. The runs are filtered here: GitHub's status=success filter can
+# miss a finished run for over an hour.
 ci_run() {
 	local id url counts
 	while read -r id url; do
@@ -127,8 +128,8 @@ ci_run() {
 			echo "$url"
 			return 0
 		fi
-	done < <(gh api "repos/$REPO/actions/workflows/ci.yml/runs?head_sha=$1&status=success&per_page=20" \
-		--jq '.workflow_runs[] | "\(.id) \(.html_url)"')
+	done < <(gh api "repos/$REPO/actions/workflows/ci.yml/runs?head_sha=$1&per_page=100" \
+		--jq '.workflow_runs[] | select(.status == "completed" and .conclusion == "success") | "\(.id) \(.html_url)"')
 	return 1
 }
 
