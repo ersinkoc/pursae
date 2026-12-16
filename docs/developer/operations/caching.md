@@ -9,7 +9,7 @@ section: operations
 Go process, purges them precisely by tags when content changes, and can tell a front proxy or CDN
 to cache them as well. It is modelled on LiteSpeed Cache but works with any server.
 
-Find it under **Pursae Cache** in the admin menu (Dashboard, Cache, Page Optimization, Toolbox) and
+Find it under **Pursae Cache** in the admin menu (Dashboard, Cache, Cloudflare, Page Optimization, Toolbox) and
 switch it off or on under Plugins.
 
 ## What is cached
@@ -92,6 +92,44 @@ fixed: only `PURGE` requests to the configured host, with the headers above, and
 followed (a `3xx` answer counts as a failed purge). Link-local, cloud metadata and reserved addresses
 are refused when the URL is saved (Cache Settings, `POST /pursae/v1/cache/settings`) and again on
 every connection, after DNS resolution.
+
+## Cloudflare
+
+**Pursae Cache › Cloudflare** is off by default and independent of `wpgo_cache_server`.
+
+| Mode (`wpgo_cf_mode`) | Cloudflare keeps | After an edit |
+|-----------------------|------------------|---------------|
+| `off` | nothing Pursae knows about | — |
+| `proxy`, orange cloud | images, CSS, scripts (its default) | pages are always current |
+| `manual`, orange cloud and your own rule | pages too, for `wpgo_cf_ttl` seconds (300; 30 s to 1 day) | old pages until that time is over |
+| `api`, orange cloud and API token | pages too, for the rest of their Pursae Cache lifetime | changed pages are purged by tag within seconds |
+
+The screen shows who answers right now: your browser asks for the home page without cookies every few
+seconds and reads `cf-cache-status`, `cf-ray` and `X-WPGo-Cache`. The same figures are in
+`GET /wp-json/pursae/v1/cache` under `cloudflare`.
+
+**The cache rule.** Cloudflare does not cache HTML without one. In `manual` mode the screen gives the
+expression to paste; in `api` mode Pursae creates one rule, updates it when the cache exclusions change,
+deletes it when you leave the mode, and leaves your other rules alone. The rule skips signed-in visitors,
+comment authors, password-protected posts and the paths, cookies and user agents Pursae Cache excludes. Its
+Edge TTL is *Use cache-control header if present, bypass cache if not*, so only pages Pursae offers are kept:
+those carry `Cloudflare-CDN-Cache-Control`, `Cache-Tag` (`pursae-<host>-…`) and a short `s-maxage`, all others
+`no-store`. Pages are not offered while *Cache Mobile* keeps separate copies: Cloudflare has one per address.
+
+**API token.** For this zone only: Zone › Read, Cache Rules › Edit, Cache Purge › Purge, and optionally
+Analytics › Read (Cloudflare's share of requests in the picture). It is stored sealed and never shown again.
+A refused purge is retried (10 s, doubling up to 5 minutes) and the error is shown on the screen. A server that starts in
+`api` mode purges the site's pages once, as it cannot know what changed while it was down.
+
+**Visitor address.** While a mode is on, `CF-Connecting-IP` is the visitor's address, but only when the
+connection, or the address a [trusted proxy](reverse-proxy-and-tls.md) reports, is one of Cloudflare's. The
+list is built in and refreshed weekly from `https://api.cloudflare.com/client/v4/ips`.
+
+**Only through Cloudflare** (`wpgo_cf_lock`, off) answers 403 to public addresses that bypass Cloudflare.
+Private addresses, `/healthz`, `/readyz`, `/metrics` and ACME challenges still pass. It can be turned on only from a request that came
+through Cloudflare. To recover: `pursae option update wpgo_cf_lock false`.
+
+*Keep showing pages if this server fails* (`wpgo_cf_stale`, on) adds `stale-if-error` of one day.
 
 ## Cache Settings and Page Optimization options
 

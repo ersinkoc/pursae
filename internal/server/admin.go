@@ -167,6 +167,7 @@ func adminMenu(pending int, cache bool) []menuDef {
 		{slug: "admin?page=wpgo-cache", title: "Pursae Cache", cap: "manage_options", id: "toplevel_page_wpgo-cache", icon: "dashicons-performance", sub: []subDef{
 			{slug: "admin?page=wpgo-cache", title: "Dashboard", cap: "manage_options"},
 			{slug: "admin?page=wpgo-cache-settings", title: "Cache", cap: "manage_options"},
+			{slug: "admin?page=wpgo-cache-cloudflare", title: "Cloudflare", cap: "manage_options"},
 			{slug: "admin?page=wpgo-cache-optimize", title: "Page Optimization", cap: "manage_options"},
 			{slug: "admin?page=wpgo-cache-toolbox", title: "Toolbox", cap: "manage_options"},
 		}},
@@ -434,7 +435,7 @@ var screenStyles = map[string][]string{
 	"admin/privacy-tool":         {},
 	"admin/import":               {},
 	"admin/plugin-install":       {"wpgo/plugin-install.css"},
-	"admin/wpgo-cache":           {},
+	"admin/wpgo-cache":           {"/wp-admin/assets/css/wpgo/cache-cloudflare.css"},
 	"admin/mailsmtp":             {},
 	"admin/theme-panel":          {"/wp-admin/assets/css/wpgo/theme-panel.css"},
 	"admin/theme-settings":       {"/wp-admin/assets/css/wpgo/theme-panel.css"},

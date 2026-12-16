@@ -83,6 +83,7 @@ func (s *Server) cacheConfig() cache.Config {
 	} else if ttl := st.Int("wpgo_cache_proxy_ttl"); ttl > 0 && (cfg.ServerHint == cache.HintLiteSpeed || cfg.ServerHint == cache.HintNginx || cfg.ServerHint == cache.HintGeneric) {
 		cfg.ProxyMaxAge = time.Duration(ttl) * time.Second // nothing purges the proxy: keep its copy short-lived
 	}
+	cfg.Edge = s.cfEdgeConfig()
 	if st.Bool("wpgo_cache_disk") {
 		cfg.DiskDir = s.cfg.UploadsDir + "/../wpgo-cache"
 	}
@@ -162,9 +163,10 @@ func (s *Server) configureCache() {
 		}
 	}
 	c := cache.New(s.cacheConfig(), cache.Options{LoginCookie: auth.CookieName, Logger: slog.Default(),
-		OnPurge: s.onCachePurge, TrustForwarded: s.peerTrusted, CSPMode: s.cspCacheState}) // the other instances purge too (wpgocache_sync.go)
+		OnPurge: s.onCachePurge, TrustForwarded: s.protoTrusted, CSPMode: s.cspCacheState}) // the other instances purge too (wpgocache_sync.go)
 	s.dropCacheOfOtherCore(c)
 	s.cache.Store(&pageCache{c: c, h: c.Middleware(s.appHandler())})
+	s.cfSyncRule() // the Cloudflare rule lists the same exclusions (wpgocache_cloudflare.go)
 }
 
 // Keep the shared setting for older cores that consult it after a rollback.
@@ -423,6 +425,7 @@ type cacheScreen struct {
 	ServerOpts []choice
 	TopTags    []tagCount
 	ProxyWarn  string
+	CF         *cfScreenData
 }
 
 type tagCount struct {
@@ -475,6 +478,14 @@ func (s *Server) pluginAdmin(c *gin.Context) {
 		c.String(http.StatusForbidden, "Sorry, you are not allowed to access this page.")
 		return
 	}
+	if page == cfPage && c.Query("status") == "1" {
+		s.cfStatus(c)
+		return
+	}
+	if page == cfPage && c.Request.Method == http.MethodPost {
+		s.cfSave(c)
+		return
+	}
 	if c.Request.Method == http.MethodPost || c.Query("action") != "" {
 		s.cacheAction(c, page)
 		return
@@ -483,6 +494,9 @@ func (s *Server) pluginAdmin(c *gin.Context) {
 		PurgeNonce: s.nonce(c, "wpgo-cache-purge"), Server: s.settings.String("wpgo_cache_server")}
 	d.Enabled = s.settings.Bool("wpgo_cache_serve")
 	d.ProxyWarn = s.cacheProxyWarning()
+	if page == cfPage {
+		d.CF = s.cfScreen(c)
+	}
 	if cc := s.currentCache(); cc != nil {
 		d.Stats = cc.Stats()
 		d.HitPct = fmt.Sprintf("%.1f%%", d.Stats.HitRatio*100)
@@ -509,7 +523,7 @@ func (s *Server) pluginAdmin(c *gin.Context) {
 
 // cacheScreenTitles are Pursae Cache's admin?page= screens (the Pursae Cache menu).
 var cacheScreenTitles = map[string]string{"wpgo-cache": "Pursae Cache", "wpgo-cache-settings": "Cache Settings",
-	"wpgo-cache-optimize": "Page Optimization", "wpgo-cache-toolbox": "Toolbox"}
+	cfPage: "Cloudflare", "wpgo-cache-optimize": "Page Optimization", "wpgo-cache-toolbox": "Toolbox"}
 
 func (s *Server) cacheAction(c *gin.Context, page string) {
 	back := "/wp-admin/admin?page=" + page
@@ -694,6 +708,7 @@ var cachePreloadDelay = 30 * time.Second
 func (s *Server) onCachePurge(p cache.Purge) {
 	s.announcePurge(p)
 	s.forwardProxyPurge(p)
+	s.cfQueuePurge(p)
 	if s.settings.Bool("wpgo_cache_preload_purge") && (p.All || len(p.Tags) > 0) {
 		s.schedulePreload()
 	}

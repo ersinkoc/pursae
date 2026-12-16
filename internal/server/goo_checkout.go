@@ -525,7 +525,7 @@ func (s *Server) gooCreateOrderFromCart(c *gin.Context, cart *gooCart, d *gooChe
 		return nil, err
 	}
 	o := &gooOrder{Status: "pending", Currency: s.gooCurrency(), PricesIncludeTax: s.gooPricesIncludeTax(), CustomerID: customerID,
-		Billing: map[string]string{}, Shipping: map[string]string{}, PaymentMethod: d.PaymentMethod, CustomerIP: c.ClientIP(),
+		Billing: map[string]string{}, Shipping: map[string]string{}, PaymentMethod: d.PaymentMethod, CustomerIP: clientIP(c),
 		UserAgent: c.Request.UserAgent(), CustomerNote: d.OrderComments, CreatedVia: "checkout", Meta: map[string]any{}}
 	for _, k := range gooAddressKeys {
 		if v := d.Fields["billing_"+k]; v != "" {
@@ -998,7 +998,7 @@ func (s *Server) gooSetUserMeta(ctx context.Context, userID int64, meta map[stri
 
 // gooLoginCustomer logs a customer in (wc_set_customer_auth_cookie()).
 func (s *Server) loginUserCookie(c *gin.Context, userID int64, remember bool) error {
-	sess, err := s.auth.Create(c, userID, remember, c.ClientIP(), c.Request.UserAgent())
+	sess, err := s.auth.Create(c, userID, remember, clientIP(c), c.Request.UserAgent())
 	if err != nil {
 		return err
 	}

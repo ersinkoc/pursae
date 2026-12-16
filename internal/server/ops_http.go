@@ -362,7 +362,7 @@ func accessLog() gin.HandlerFunc {
 			m.logged.Store(true)
 		}
 		c.Next()
-		writeAccessLog(jl, c.Request, c.Writer.Status(), time.Since(start), c.ClientIP())
+		writeAccessLog(jl, c.Request, c.Writer.Status(), time.Since(start), clientIP(c))
 	}
 }
 

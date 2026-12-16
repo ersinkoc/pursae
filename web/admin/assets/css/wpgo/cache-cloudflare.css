@@ -1,0 +1,93 @@
+/* Pursae Cache › Cloudflare (pages/cache-cloudflare.html), both admin themes: the Modern theme's colours when
+   present, WordPress's otherwise. One colour per stop: Cloudflare orange, Pursae Cache green, page builder blue. */
+.cfx { --cfx-ink: var(--pm-h-ink, var(--pm-c-ink, #1d2327)); --cfx-soft: var(--pm-h-muted, var(--pm-c-ink-3, #646970)); --cfx-card: var(--pm-h-panel, var(--pm-c-card, #fff)); --cfx-edge: var(--pm-h-panel-edge, var(--pm-c-edge, #c3c4c7));
+	--cfx-line: var(--pm-h-bar, var(--pm-c-edge, #c3c4c7)); --cfx-quiet: var(--pm-h-tray, var(--pm-c-tray, #f6f7f7)); --cfx-cloud: #f38020; --cfx-mem: #1a8f4b; --cfx-srv: #3a63d8;
+	max-width: 1080px; margin-top: 16px; color: var(--cfx-ink); }
+html.pm-content-dark .cfx { --cfx-line: #4a4a4a; --cfx-mem: #3ec46d; --cfx-srv: #7d9bf5; }
+.cfx [hidden] { display: none !important; }
+.cfx-live, .cfx-panel { background: var(--cfx-card); border: 1px solid var(--cfx-edge); border-radius: 10px; }
+.cfx-live { padding: 20px 24px; }
+.cfx-live__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.cfx .cfx-live__head h2 { margin: 0; padding: 0; font-size: 15px; font-weight: 600; color: var(--cfx-ink); }
+.cfx-pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 99px; background: var(--cfx-quiet); color: var(--cfx-soft); font-size: 12px; white-space: nowrap; }
+.cfx-pill i { width: 7px; height: 7px; border-radius: 50%; background: var(--cfx-mem); animation: cfx-beat 2s ease-in-out infinite; }
+.cfx-pill--preview { color: var(--cfx-ink); }
+@keyframes cfx-beat { 50% { opacity: .35; } }
+.cfx-verdict { min-height: 44px; margin-top: 10px; }
+.cfx .cfx-verdict p { margin: 0; max-width: 74ch; font-size: 14px; line-height: 1.55; color: var(--cfx-soft); }
+.cfx-verdict b { color: var(--cfx-ink); font-weight: 600; }
+
+.cfx .cfx-map { display: flex; align-items: flex-start; margin: 22px 0 18px; padding: 0; list-style: none; }
+.cfx-map > li { margin: 0; }
+.cfx-stop { flex: 0 0 136px; display: flex; flex-direction: column; align-items: center; gap: 3px; text-align: center; }
+.cfx-stop strong { margin-top: 6px; font-size: 13px; font-weight: 600; }
+.cfx-note { font-size: 12px; line-height: 1.35; color: var(--cfx-soft); }
+.cfx-icon { display: grid; place-items: center; box-sizing: border-box; width: 60px; height: 60px; border: 2px solid var(--cfx-line); border-radius: 50%; background: var(--cfx-card); color: var(--cfx-soft);
+	transition: background-color .25s, border-color .25s, color .25s; }
+.cfx-icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.cfx-stop[data-stop="visitor"] .cfx-icon { color: var(--cfx-ink); border-color: var(--cfx-ink); }
+.cfx-stop[data-stop="edge"] { --c: var(--cfx-cloud); }
+.cfx-stop[data-stop="memory"] { --c: var(--cfx-mem); }
+.cfx-stop[data-stop="server"] { --c: var(--cfx-srv); }
+.cfx-stop.is-passed .cfx-icon { border-color: var(--c); color: var(--c); }
+.cfx-stop.is-answer .cfx-icon { border-color: var(--c); background: var(--c); color: #fff; box-shadow: 0 0 0 6px color-mix(in srgb, var(--c) 18%, transparent); }
+html.pm-content-dark .cfx-stop.is-answer .cfx-icon { color: #111; }
+.cfx-live:not([data-answer=""]) .cfx-stop:not(.is-passed, .is-answer, [data-stop="visitor"]) { opacity: .55; }
+.cfx-live[data-show="off"] .cfx-stop[data-stop="edge"] .cfx-icon { border-style: dashed; }
+.cfx-place { margin-top: 2px; padding: 1px 8px; border-radius: 99px; background: color-mix(in srgb, var(--cfx-cloud) 16%, transparent); font-size: 12px; font-weight: 600; }
+.cfx-road { position: relative; flex: 1 1 24px; min-width: 24px; height: 60px; }
+.cfx-road::before { content: ""; position: absolute; top: 29px; left: 0; right: 0; height: 2px; border-radius: 2px; background: var(--cfx-line); transition: background-color .25s; }
+.cfx-road.is-used::before { background: var(--cfx-ink); }
+.cfx-road i { position: absolute; top: 26px; inset-inline-start: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--cfx-ink); opacity: 0; }
+
+.cfx-history { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 12px; color: var(--cfx-soft); }
+.cfx-dots { display: inline-flex; gap: 3px; min-height: 14px; }
+.cfx-dots i { width: 6px; height: 14px; border-radius: 2px; }
+.cfx-dots i[data-k="edge"], .cfx-key[data-k="edge"]::before { background: var(--cfx-cloud); }
+.cfx-dots i[data-k="memory"], .cfx-key[data-k="memory"]::before { background: var(--cfx-mem); }
+.cfx-dots i[data-k="server"], .cfx-key[data-k="server"]::before { background: var(--cfx-srv); }
+.cfx-key::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-inline-end: 5px; border-radius: 2px; }
+.cfx .cfx-figs { display: flex; flex-wrap: wrap; gap: 14px 36px; margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--cfx-edge); }
+.cfx-figs > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; max-width: 200px; }
+.cfx-figs dt { font-size: 12px; font-weight: 400; line-height: 1.4; color: var(--cfx-soft); }
+.cfx-figs dd { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.cfx .cfx-problem p { margin: 0 0 4px; }
+.cfx .cfx-problem code { background: none; padding: 0; font-size: 12px; overflow-wrap: anywhere; }
+.cfx .cfx-problem { margin: 14px 0 0; padding: 10px 14px; border-radius: 8px; background: color-mix(in srgb, #d63638 12%, transparent); }
+
+.cfx-modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 24px 0 12px; padding: 0; border: 0; }
+.cfx-modes legend { margin-bottom: 10px; padding: 0; font-size: 15px; font-weight: 600; }
+.cfx-mode { display: flex; align-items: flex-start; gap: 8px; padding: 14px; border: 1px solid var(--cfx-edge); border-radius: 10px; background: var(--cfx-card); cursor: pointer; }
+.cfx-mode:hover { border-color: var(--cfx-soft); }
+.cfx-mode:has(input:checked) { border-color: var(--cfx-ink); box-shadow: 0 0 0 1px var(--cfx-ink); }
+.cfx-mode:has(input:focus-visible) { outline: 2px solid var(--cfx-srv); outline-offset: 2px; }
+.cfx-mode input { flex: none; margin: 2px 0 0; }
+.cfx-mode b { font-weight: 600; }
+.cfx-mode span > span { display: block; margin-top: 4px; font-size: 12px; line-height: 1.5; color: var(--cfx-soft); }
+.cfx-mode em { padding: 1px 7px; border-radius: 99px; background: color-mix(in srgb, var(--cfx-mem) 16%, transparent); font-size: 11px; font-style: normal; white-space: nowrap; }
+.cfx-panel { margin-top: 10px; padding: 16px 20px; }
+.cfx .cfx-panel h3 { color: var(--cfx-ink); margin: 0 0 8px; padding: 0; font-size: 14px; }
+.cfx-panel ol { margin: 0 0 0 18px; }
+.cfx-panel ol > li { margin-bottom: 8px; line-height: 1.6; }
+.cfx-panel textarea { display: block; margin: 8px 0; }
+.cfx-perms { margin: 6px 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.cfx .cfx-perms li { margin: 0; padding: 3px 9px; border-radius: 6px; background: var(--cfx-quiet); border: 1px solid var(--cfx-edge); font-size: 12px; }
+.cfx-ok { display: flex; align-items: center; gap: 5px; }
+.cfx-ok svg { width: 16px; height: 16px; fill: none; stroke: var(--cfx-mem); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (max-width: 782px) {
+	.cfx-live { padding: 16px; }
+	.cfx .cfx-map { flex-direction: column; }
+	.cfx-stop { flex: none; display: grid; grid-template-columns: 60px 1fr; column-gap: 14px; align-items: center; justify-items: start; text-align: start; }
+	.cfx-icon { grid-row: 1 / span 3; }
+	.cfx-stop strong { margin: 0; }
+	.cfx-road { flex: none; width: 60px; height: 30px; }
+	.cfx-road::before { top: 0; bottom: 0; left: 29px; right: auto; width: 2px; height: auto; }
+	.cfx-road i { top: 0; inset-inline-start: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .cfx-pill i { animation: none; } .cfx-icon, .cfx-road::before { transition: none; } }
+
+/* Classic draws square boxes; only the stops of the picture, the dots and the radio buttons stay round. */
+body.admin-theme-classic :is(.cfx-live, .cfx-panel, .cfx-pill, .cfx-place, .cfx-problem, .cfx-mode, .cfx-mode em, .cfx-perms li, .cfx-dots i),
+body.admin-theme-classic .cfx :is(.cfx-problem, .cfx-perms li),
+body.admin-theme-classic .cfx-key::before { border-radius: 0; }

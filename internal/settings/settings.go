@@ -88,11 +88,17 @@ var Defaults = map[string]any{
 	"wpgo_cache_query_strings":      "", // extra query parameters that are part of the cache key
 	"wpgo_cache_exclude_cookies":    "",
 	"wpgo_cache_exclude_ua":         "",
-	"wpgo_cache_browser_ttl":        0,   // seconds, Cache-Control for static assets; 0 leaves them alone
-	"wpgo_cache_redirect_ttl":       0,   // seconds, 301 responses; 0 does not cache them
-	"wpgo_cache_max_mb":             256, // memory limit of the in-process cache
-	"wpgo_cache_purge_url":          "",  // front proxy/CDN endpoint that receives purge requests
-	"wpgo_cache_proxy_ttl":          300, // seconds a front proxy may keep a page while no purge URL is set
+	"wpgo_cache_browser_ttl":        0,     // seconds, Cache-Control for static assets; 0 leaves them alone
+	"wpgo_cache_redirect_ttl":       0,     // seconds, 301 responses; 0 does not cache them
+	"wpgo_cache_max_mb":             256,   // memory limit of the in-process cache
+	"wpgo_cache_purge_url":          "",    // front proxy/CDN endpoint that receives purge requests
+	"wpgo_cache_proxy_ttl":          300,   // seconds a front proxy may keep a page while no purge URL is set
+	"wpgo_cf_mode":                  "off", // Cloudflare tab: off, proxy, manual or api (wpgocache_cloudflare.go)
+	"wpgo_cf_ttl":                   300,   // manual mode: seconds Cloudflare may keep a page, as nothing purges it
+	"wpgo_cf_stale":                 true,  // Cloudflare may show the last page while this server fails
+	"wpgo_cf_lock":                  false, // refuse visitors who do not come through Cloudflare
+	"wpgo_cf_token":                 "",    // API token, sealed
+	"wpgo_cf_state":                 "",    // JSON: the connected zone and the rule Pursae created
 	"wpgo_cache_preload_purge":      false,
 	"wpgo_cache_preload_daily":      false,
 	"wpgo_cache_warm_result":        "",

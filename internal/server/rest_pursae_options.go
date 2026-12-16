@@ -21,6 +21,7 @@ import (
 
 func (s *Server) pursaeCacheStatus(c *gin.Context, _ *restRequest) {
 	out := map[string]any{"enabled": s.settings.Bool("wpgo_cache_enabled"), "server": s.settings.String("wpgo_cache_server")}
+	out["cloudflare"] = s.cfRESTStatus()
 	if cc := s.currentCache(); cc != nil {
 		st := cc.Stats()
 		out["stats"] = map[string]any{"entries": st.Entries, "bytes": st.Bytes, "hits": st.Hits, "misses": st.Misses, "hit_ratio": st.HitRatio}

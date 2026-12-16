@@ -7,9 +7,7 @@ import (
 	"encoding/json"
 	"errors"
 	"log/slog"
-	"net"
 	"net/http"
-	"strings"
 	"time"
 
 	"github.com/gin-gonic/gin"
@@ -335,15 +333,7 @@ func (s *Server) httpsRequest(r *http.Request) bool {
 	if r.Header.Get("X-Forwarded-Proto") != "https" {
 		return false
 	}
-	if la, ok := r.Context().Value(http.LocalAddrContextKey).(net.Addr); ok && strings.HasPrefix(la.Network(), "unix") {
-		return true
-	}
-	peer, _, err := net.SplitHostPort(r.RemoteAddr)
-	if err != nil {
-		peer = r.RemoteAddr
-	}
-	ip := net.ParseIP(strings.TrimSpace(peer))
-	return ip != nil && s.isTrustedProxy(ip)
+	return s.protoTrusted(r)
 }
 
 // gooCartHash is the cart's content hash (the cart fragments' cache key).

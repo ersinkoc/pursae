@@ -696,7 +696,8 @@ func normalizePermalinkStructure(s string) string {
 // itself (configureCache, language packs, plugin start/stop, trusted keys).
 func optionNeedsRestart(key string) bool {
 	return strings.HasPrefix(key, "wpgo_cache_") || strings.HasPrefix(key, "wpgo_opt_") || strings.HasPrefix(key, "native_") ||
-		key == "WPLANG" || key == "plugin_trusted_keys"
+		key == "WPLANG" || key == "plugin_trusted_keys" ||
+		key == "wpgo_cf_mode" || key == "wpgo_cf_ttl" || key == "wpgo_cf_stale"
 }
 
 // globToLike turns a shell glob (*, ?) into a LIKE pattern with '\' as the escape character.

@@ -68,6 +68,9 @@ type Server struct {
 	onPostSaved func(ctx context.Context, p *store.Post)
 	onPurgeAll  func(ctx context.Context)
 
+	cfSeen  cfTraffic // requests of the last minute, by how they arrived (wpgocache_cloudflare.go)
+	cfStats cfStatsCache
+
 	cache        atomic.Pointer[pageCache] // wpgo-cache, rebuilt when its options change
 	cacheBuildMu sync.Mutex                // orders retirement and installation of caches
 	longJobs     sync.WaitGroup            // long jobs running beside the scheduler loop (scheduler.go)
@@ -172,6 +175,7 @@ func newServer(ctx context.Context, cfg config.Config, d db.DB, sb *sandboxInfo)
 		}
 	}
 	s.configureCache()
+	s.cfStartClean()         // purges that were waiting when the last process ended are lost: start clean
 	s.startThemeRestore(ctx) // theme packages recorded in the database but missing on this disk (theme_restore.go)
 	if s.acfgoOn() {
 		s.acfgoStart(ctx) // ACF-Go: content types, post types and taxonomies
@@ -192,10 +196,10 @@ func newServer(ctx context.Context, cfg config.Config, d db.DB, sb *sandboxInfo)
 // calls aimed at the old paths still succeed.
 func (s *Server) Handler() http.Handler {
 	app := s.appHandler()
-	// Outermost: probes and the request ID (ops_http.go); then the panic recovery and access log of
+	// Outermost: who a request through Cloudflare is from (wpgocache_cloudflare.go); then probes and the request ID (ops_http.go); then the panic recovery and access log of
 	// what is answered before gin (outerGuard); then gzip for what Pursae Cache does not serve
 	// compressed itself (compress.go).
-	return s.opsHandler(s.outerGuard(s.instrument(gzipResponses(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+	return s.cfFront(s.opsHandler(s.outerGuard(s.instrument(gzipResponses(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		nw := newNonceWriter(w) // the response's CSP nonce (csp_nonce.go); every request, a websocket handshake too
 		defer nw.close()
 		w = nw
@@ -222,7 +226,7 @@ func (s *Server) Handler() http.Handler {
 			return
 		}
 		app.ServeHTTP(w, r)
-	})))))
+	}))))))
 }
 
 // appHandler is the app without the page cache.
@@ -864,6 +868,9 @@ func (s *Server) loc() *time.Location {
 // clientIP is the visitor's address: the connection's peer, or the address a trusted proxy forwarded
 // (see applyTrustedProxies). The login throttle, comment flood check and audit logs key on it.
 func clientIP(c *gin.Context) string {
+	if v := cfVisitOf(c.Request); v != nil {
+		return v.ip
+	}
 	if ip := c.ClientIP(); ip != "" {
 		return ip
 	}
@@ -961,7 +968,7 @@ func (s *Server) requestHTTPS(r *http.Request) bool {
 	if r.TLS != nil {
 		return true
 	}
-	return s.peerTrusted(r) && r.Header.Get("X-Forwarded-Proto") == "https"
+	return s.protoTrusted(r) && r.Header.Get("X-Forwarded-Proto") == "https"
 }
 
 // requestIP is clientIP for the http.Handler-level gates that run before gin (the Pursae Security site block
@@ -969,6 +976,9 @@ func (s *Server) requestHTTPS(r *http.Request) bool {
 // trusted proxy may report the visitor in X-Forwarded-For (then X-Real-IP), read right to left up to the first
 // untrusted hop; any other peer is the visitor.
 func (s *Server) requestIP(r *http.Request) string {
+	if v := cfVisitOf(r); v != nil {
+		return v.ip
+	}
 	peer, _, err := net.SplitHostPort(r.RemoteAddr)
 	if err != nil {
 		peer = r.RemoteAddr
