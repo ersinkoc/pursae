@@ -10,6 +10,21 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 ## [Unreleased]
 
+### Added
+
+- **Themes can bring their own admin panel.** `theme.json` takes an `admin` object: cards that open the
+  screens the site's editors need, settings pages that edit the theme's Customizer settings in a plain
+  form, and `simple_menu`, which makes the cards the start screen and shortens the sidebar to them until an
+  administrator opens **Advanced settings**. It is declarative (no Wasm plugin, no theme code in the admin)
+  and grants nothing: a card shows only when the user's role may open its screen. See
+  [Admin panel](docs/theme-package.md#admin-panel).
+
+### Fixed
+
+- **Post titles stay readable in the Classic posts list.** With Pursae SEO and several languages on, the other
+  columns left the Title column no room on smaller windows. Author and Tags, then the SEO details, now make
+  room for it.
+
 ## [0.8.5] - 2026-12-13
 
 ### Security

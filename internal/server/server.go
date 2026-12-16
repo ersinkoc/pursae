@@ -372,6 +372,8 @@ func (s *Server) routes() *gin.Engine {
 	admin.GET("/admin-ajax", s.adminAjax)
 	admin.POST("/admin-ajax", s.adminAjax)
 	admin.GET("/themes", s.themesScreen)
+	admin.GET("/theme-panel", s.themePanelScreen) // the active theme's panel and settings pages (theme_admin_panel.go)
+	admin.POST("/theme-panel", s.themePanelScreen)
 	admin.POST("/themes", s.wbStartPost)         // Web Builder › Get Started: skip, create the AI key (webbuilder_start.go)
 	admin.GET("/"+wbWizPageSlug, s.wbWizScreen)  // Web Builder › Import HTML site (webbuilder_siteimport_admin.go)
 	admin.POST("/"+wbWizPageSlug, s.wbWizScreen) // upload, import, publish, remove

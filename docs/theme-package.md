@@ -143,6 +143,53 @@ Rules:
   bundled defaults (`title-tag`, `post-thumbnails`, `html5`, `responsive-embeds`,
   `wp-block-styles`) apply unless overridden.
 
+## Admin panel
+
+A theme can give the people who run the site a short start screen instead of the whole admin. The
+optional `admin` object in theme.json declares it; no plugin and no code is involved.
+
+```json
+"admin": {
+  "title": "Gopher Co. panel",
+  "welcome": "Welcome! Choose what you want to edit.",
+  "simple_menu": true,
+  "cards": [
+    {"title": "Home page", "description": "Slider and texts", "icon": "dashicons-admin-home", "color": "#1d4ed8", "link": "settings:home"},
+    {"title": "About us", "icon": "dashicons-groups", "link": "page:about"},
+    {"title": "Products", "icon": "dashicons-cart", "link": "edit"},
+    {"title": "Messages", "icon": "dashicons-email", "link": "admin?page=wpcf7-entries"}
+  ],
+  "pages": [
+    {"id": "home", "title": "Home page", "sections": ["starter_slider"], "settings": ["accent"], "capability": "edit_pages"}
+  ]
+}
+```
+
+- `title` (1-80 characters) names the panel, `welcome` (at most 200) is the line under it.
+- `cards` (1-40): `title` (1-60), `description` (at most 160), `icon` (a dashicon) and `color` (hex).
+  `link` is one of
+  - `settings:<id>`: a page of `pages`;
+  - `page:<slug>`: that page of the site in the editor, `page:front` for the static front page. The card
+    is left out while the page does not exist or the user may not edit it;
+  - an admin address as the admin menu links it, without `/wp-admin/`: `edit?post_type=page`,
+    `nav-menus`, `upload`, `admin?page=wpcf7`. The card is left out when the user's menu does not have
+    that address (the plugin is off, the role lacks it). For a screen that is not in the menu, name the
+    `capability` it needs.
+- `pages`: settings pages at `/wp-admin/theme-panel?page=<id>`. `sections` lists ids of
+  `customizer.sections`, `settings` ids of single settings (shown first). They edit the same theme mods
+  as the Customizer with the same checks, so templates read them with `theme_mod` as usual. An emptied
+  field returns to its default. `capability` is `edit_theme_options` (default, administrators),
+  `edit_pages` or `edit_others_posts` (editors too) or `manage_options`.
+- `simple_menu`: the cards replace the Dashboard as the start screen and the sidebar lists only them.
+  Administrators (`manage_options`) get an **Advanced settings** entry that opens the full menu and a
+  **Simple menu** entry that closes it; the choice is kept per user. Without `simple_menu` the panel is
+  one more menu entry after Dashboard.
+
+The panel tidies the admin, it is not a permission: a screen without a card still opens by its address
+when the user's role allows it. Give someone who must not change plugins or settings the Editor role.
+Older Pursae versions ignore `admin`. For repeating content (a list of references, a team) use a Custom
+Fields options page and link it: `"link": "admin?page=<menu slug>"`.
+
 ## Templates
 
 The templates directory follows the WordPress template hierarchy with Go templates: every

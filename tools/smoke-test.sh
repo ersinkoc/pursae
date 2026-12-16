@@ -54,7 +54,7 @@ code=$(curl -s -o /dev/null -w '%{http_code}' "$site/wp-admin/install")
 [[ $code == 403 ]] || fail "/wp-admin/install without the setup token: $code, want 403"
 
 step "installer with the setup-token link"
-link=$("$bin" setup-token | head -1)
+link=$("$bin" setup-token | sed -n 1p) # not head: it closes the pipe early, and pipefail turns the SIGPIPE into exit 141
 [[ $link == *"/wp-admin/install?token="* ]] || fail "setup-token printed: $link"
 jar="$work/cookies.txt"
 body=$(curl -s -L -c "$jar" -b "$jar" "$link")

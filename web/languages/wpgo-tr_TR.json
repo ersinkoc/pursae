@@ -1,4 +1,10 @@
 {
+ "Simple menu": "Sade menü",
+ "View site": "Siteyi görüntüle",
+ "Select image": "Görsel seç",
+ "Your account cannot open any section of this panel.": "Hesabınız bu panelin hiçbir bölümünü açamıyor.",
+ "<strong>Nothing was saved. Check these fields:</strong>": "<strong>Hiçbir şey kaydedilmedi. Şu alanları denetleyin:</strong>",
+ "Nothing was saved. Check these fields:": "Hiçbir şey kaydedilmedi. Şu alanları denetleyin:",
  "Pursae keeps this address to send you Pursae product updates. You can turn this off any time in your user profile.": "Pursae, size Pursae ürün güncellemelerini göndermek için bu adresi saklar. Bunu istediğiniz zaman kullanıcı profilinizden kapatabilirsiniz.",
  "Pursae updates": "Pursae güncellemeleri",
  "Email me Pursae product updates": "Pursae ürün güncellemelerini bana e-postayla gönder",

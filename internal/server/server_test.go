@@ -120,6 +120,7 @@ func closeTestServer(t *testing.T, srv *Server) {
 		ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
 		defer cancel()
 		srv.Close(ctx)
+		srv.forgetProcessState() // the package-level maps keyed by *Server (server_forget.go) kept it alive too
 	})
 }
 
