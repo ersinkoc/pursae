@@ -53,6 +53,9 @@ type Entry struct {
 	NonceGz     []byte
 	NonceGzCuts []int
 	NonceAt     []int
+	// Failed marks a page rendered without the output of a plugin that keeps failing (MarkFailed). It
+	// is kept for failedTTL only, and browsers and front proxies are told not to keep it at all.
+	Failed bool
 }
 
 // NoncePlaceholder is the per-process CSP nonce placeholder (internal/cspnonce). Bodies holding it

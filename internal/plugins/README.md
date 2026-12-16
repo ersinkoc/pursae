@@ -207,7 +207,8 @@ call `wpgo_alloc` from inside a host import.
   hook registrations are de-duplicated. After `MaxFailures` consecutive
   failures (default 5), the plugin is disabled: its hooks are removed and
   `Config.OnDisable` is called. Permission errors returned to the guest do not
-  count as failures.
+  count as failures. Callbacks that render part of a page (`renderCallback`) are
+  also counted one by one, so successes of other callbacks do not hide them.
 - **Re-entrancy:** calls into one plugin are serialised. Suppose a host function
   fires a hook that would call back into the same plugin. If it passes on the
   `ctx` it received, the runtime skips that callback and logs it instead of

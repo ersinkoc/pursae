@@ -149,9 +149,13 @@ Also fired (posts and pages only):
   its value, and the plugin is re-instantiated on the next call.
 - **Failures count.** Five consecutive failures (panic, timeout, malformed response) disable the
   plugin until it is activated again. A call that succeeds but takes 75 % of its budget (1.5 s)
-  counts too: it held up every other request to the plugin. Permission errors do not count.
-- **A skipped call is never cached.** When a callback is skipped because the instance stayed busy for a
-  call timeout, the request is flagged and Pursae Cache does not store that (incomplete) page.
+  counts too: it held up every other request to the plugin. Permission errors do not count. A
+  shortcode, block, Web Builder widget or content hook is also counted by itself: five failures in a
+  row of that callback disable the plugin even when its other callbacks succeed in between.
+- **An incomplete page is not cached.** When a callback is skipped because the instance stayed busy for a
+  call timeout, or is cut off because the visitor left, Pursae Cache does not store that page. When a
+  callback fails, the page is not stored either, unless it fails on the next render too: then the page is
+  kept for 30 seconds.
 - **One call at a time.** A plugin instance runs one callback at a time (its memory is its state,
   so there is no pool of instances). A request that finds the plugin busy waits at most one call
   timeout, or less if the request's own deadline is nearer, then skips the callback (logged) and

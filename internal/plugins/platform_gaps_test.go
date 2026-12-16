@@ -6,6 +6,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"testing"
+	"time"
 
 	"wpgo/internal/cache"
 )
@@ -71,4 +72,58 @@ func TestDegradedRenderIsNotCached(t *testing.T) {
 	}
 	cache.MarkDegraded(context.Background()) // no flag: must not panic
 	_ = http.StatusOK
+}
+
+// A callback that was started but did not finish (it ran out of time, crashed or returned an
+// error) leaves its output out of the page just like a skipped one.
+func TestFailedCallMarksRenderDegraded(t *testing.T) {
+	rt := newTestRuntime(t, Config{CallTimeout: 150 * time.Millisecond, MaxFailures: 10})
+	loadPlugin(t, rt, "internal/plugins/testdata/probe", NewMemoryHost())
+	hooks := rt.Hooks()
+
+	r := cache.WithDegradedFlag(httptest.NewRequest(http.MethodGet, "/p/", nil))
+	if got := hooks.ApplyFilters(r.Context(), "probe_echo", "v"); got != "v!" || cache.Degraded(r) {
+		t.Fatalf("a finished call: %q degraded=%v", got, cache.Degraded(r))
+	}
+	for _, hook := range []string{"probe_loop", "probe_exit"} {
+		r := cache.WithDegradedFlag(httptest.NewRequest(http.MethodGet, "/p/", nil))
+		hooks.ApplyFilters(r.Context(), hook, "v")
+		if !cache.Degraded(r) {
+			t.Errorf("%s failed but the page may still be cached", hook)
+		}
+	}
+}
+
+// A callback that renders part of a page and always fails disables the plugin although its other
+// callbacks work; one a visitor can make fail (REST, forms) is protected by those successes.
+func TestRenderCallbackFailuresCountByThemselves(t *testing.T) {
+	for _, tc := range []struct {
+		typ, hook string
+		disabled  bool
+	}{
+		{"shortcode", "broken", true},
+		{"block", "probe/broken", true},
+		{"filter", "the_content", true},
+		{"rest", "/probe/v1/broken", false},
+		{"filter", "preprocess_comment", false},
+	} {
+		t.Run(tc.typ+" "+tc.hook, func(t *testing.T) {
+			rt := newTestRuntime(t, Config{MaxFailures: 3})
+			p := loadPlugin(t, rt, "internal/plugins/testdata/probe", NewMemoryHost())
+			for i := range 3 {
+				if d, _ := p.Disabled(); d {
+					t.Fatalf("disabled after %d failures", i)
+				}
+				if got := rt.Hooks().ApplyFilters(context.Background(), "probe_echo", "v"); got != "v!" {
+					t.Fatalf("working callback: %q", got)
+				}
+				if _, err := p.call(context.Background(), &handleRequest{Plugin: "probe", Type: tc.typ, Hook: tc.hook, Callback: "missing"}); err == nil {
+					t.Fatal("the broken callback did not fail")
+				}
+			}
+			if d, reason := p.Disabled(); d != tc.disabled {
+				t.Fatalf("disabled = %v (%s), want %v", d, reason, tc.disabled)
+			}
+		})
+	}
 }
