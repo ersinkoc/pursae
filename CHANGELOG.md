@@ -10,6 +10,33 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 ## [Unreleased]
 
+## [0.8.5] - 2026-12-13
+
+### Security
+
+- **One-time sign-in links ask for the second factor.** With Pursae Security on, a link for a user who has
+  an enabled second factor opens that challenge instead of a session (a remembered device counts as it
+  does for a password login; a passkey the role requires is always asked). The link's answer keeps
+  `Referrer-Policy: no-referrer`, which the security headers used to replace, so the token is not sent as
+  `Referer` on the next request.
+- **Theme restore refuses a different package.** When Pursae Manager no longer has the recorded version of
+  a marketplace theme, its current package is installed only when its SHA-256 is the one recorded at
+  install (rows from before the checksum was stored still take it), the same rule as plugins. Otherwise
+  the theme shows as one that could not be loaded, with the reason.
+- **Vercel Blob OIDC: a token from another project cannot replace this deployment's.** A longer-lived
+  header token is kept only for the same project as the one already held, also when `VERCEL_PROJECT_ID`
+  is not set.
+- **Webhooks with no owner no longer deliver.** A row with `user_id` 0 (from before owner tracking) goes
+  through the same owner check as every other row, so it is refused and disabled. Re-enabling it in
+  WooCommerce › Settings › Advanced › Webhooks makes the admin who saves it the owner.
+
+### Fixed
+
+- **Hosted payments: a later matching confirmation is applied after an amount mismatch.** A verified
+  payment that did not match the order still puts it on hold for review, but a later signed confirmation
+  of the same attempt for the amount and currency it was started with now marks the order paid instead of
+  being ignored.
+
 ## [0.8.4] - 2026-12-13
 
 ### Added
