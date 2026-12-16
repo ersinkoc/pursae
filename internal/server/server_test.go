@@ -10,11 +10,13 @@ import (
 	"net/http/httptest"
 	"net/url"
 	"regexp"
+	"runtime"
 	"runtime/pprof"
 	"strings"
 	"sync"
 	"testing"
 	"time"
+	"weak"
 
 	"wpgo/internal/config"
 	"wpgo/internal/db"
@@ -161,6 +163,40 @@ func TestTestServerReleasesBackground(t *testing.T) {
 			t.Fatalf("background loop still running after its test ended:\n%s", g)
 		}
 		time.Sleep(20 * time.Millisecond)
+	}
+}
+
+// A test Server is garbage once its test ended. A package-level map that still held it would pin its
+// templates, gin engine and catalogs: the package's 640 or so Servers then took 20 GB, more than the 16 GB of
+// a CI runner, which died without a test failure.
+func TestTestServerIsCollected(t *testing.T) {
+	var servers []weak.Pointer[Server]
+	for i := range 3 {
+		t.Run(fmt.Sprint(i), func(t *testing.T) {
+			ts, c, srv := newTestServer(t, true)
+			installAndLogin(t, ts, c)
+			for _, p := range []string{"/", "/wp-admin/"} {
+				if code, _, _ := get(t, c, ts.URL+p); code != http.StatusOK {
+					t.Fatalf("GET %s: %d", p, code)
+				}
+			}
+			servers = append(servers, weak.Make(srv))
+		})
+	}
+	if len(servers) == 0 {
+		t.Skip("no test database (see testServer)")
+	}
+	// The newest Server may stay reachable until the next one replaces it (single-slot state); what must not
+	// happen is that they add up.
+	deadline := time.Now().Add(15 * time.Second)
+	for i, p := range servers[:len(servers)-1] {
+		for p.Value() != nil {
+			if time.Now().After(deadline) {
+				t.Fatalf("server %d is still reachable after its test ended", i)
+			}
+			runtime.GC()
+			time.Sleep(20 * time.Millisecond)
+		}
 	}
 }
 
