@@ -1,0 +1,50 @@
+# Publishes a release from GitHub instead of a developer's machine: tools/release.sh builds every platform,
+# tags the head of main and creates the GitHub release. Its gate stays on: CI green on the commit, main only,
+# a CHANGELOG section. See docs/developer/operations/releases.md.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish, already set in internal/server/server.go (e.g. 0.8.6)
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write # the tag and the release
+      actions: write # read the CI run, start the Image workflow
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the release tags
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+      - name: the source has this version
+        run: grep -qxF "var Version = \"$VERSION\"" internal/server/server.go
+      - name: build and publish
+        env:
+          RELEASE_REPO: ${{ github.repository }}
+          RELEASE_REMOTES: origin
+          YES: "1"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tools/release.sh "$VERSION"
+      # A tag pushed with the workflow's own token does not start other workflows.
+      - name: start the Image workflow
+        run: gh workflow run image.yml -R "$GITHUB_REPOSITORY" --ref main -f tag="v$VERSION"

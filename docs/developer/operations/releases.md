@@ -56,6 +56,11 @@ make release VERSION=0.2.0 DRY_RUN=1   # only build and check, into dist/release
    (assets named exactly `pursae-<os>-<arch>[.exe]`); the archives are for people
    [installing by hand](../getting-started/install-binary.md#install-a-release).
 
+To keep the build off your machine, start the same script on GitHub: **Actions › Release › Run
+workflow** on `main` with the version (`.github/workflows/release.yml`). Set `Version` in
+`internal/server/server.go` in the release pull request first: the workflow only pushes the tag, not
+to `main`. It then starts the `Image` workflow, because a tag pushed by a workflow does not.
+
 It needs Go, git and the GitHub CLI (`gh auth login`). Settings: `RELEASE_REPO` (default
 `pursae/pursae`; it must be public, sites download without credentials; the CI runs are looked up
 there too), `RELEASE_REMOTES`, `TARGETS`, `NOTES_FILE` (release notes; default the version's

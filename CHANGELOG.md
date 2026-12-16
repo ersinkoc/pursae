@@ -10,20 +10,78 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 ## [Unreleased]
 
+## [0.8.6] - 2026-12-16
+
 ### Added
 
+- **Web Builder: device and state styles on every section.** In Studio mode, the Advanced tab styles one
+  element for desktop, tablet or mobile and for hover, focus or pressed, and the canvas shows the state being
+  edited. Pages without such styles render the same bytes as before.
+- **Web Builder: global classes.** Named style sets are applied to elements and edited in one place; a change
+  shows on every page that uses the class without publishing those pages again.
+- **Web Builder: ready-made sections inside container cells.** A cell can hold a hero, features, steps,
+  media, quote, FAQ, call to action, text, image or form section, with its own design; containers nest up to
+  8 levels (was 4).
+- **Web Builder: site layout template.** One template holds the header, a slot for the page and the footer.
+  Theme Builder offers to turn a site-wide header and footer into one layout and keeps both as drafts. The
+  slot sets a sticky or overlay header and keeps the footer at the bottom of short pages.
+- **Web Builder: header and footer per page.** Page settings choose the site's, none, or one published
+  template.
+- **Web Builder: zoom and multi-select.** The canvas lays the page out at a real screen width (up to
+  2560 x 1440) and scales it to fit. Cmd/Ctrl+A selects every section, Shift or Cmd/Ctrl click selects
+  several; hide, duplicate and delete apply to all of them in one undo step.
+- **Theme Builder opens on a site map.** The front page is on top, the other pages are below it, and
+  alternatives sit side by side with live previews and "Use this one". The table is the List view.
+- **Ten new library themes:** Olive & Ember, Morning Crumb, Harbor & Vale Law, Clearwater Dental,
+  Northbound Studio, Still Frame, Summit Week, Quiet Mat, Atelier Line and Taskline.
+- **MCP:** `web_builder_build_page` and `web_builder_edit_page` take `local` styles and classes (`cls`), and
+  `web_builder_edit_page` can put a section in an empty container cell (`nest`).
 - **Themes can bring their own admin panel.** `theme.json` takes an `admin` object: cards that open the
   screens the site's editors need, settings pages that edit the theme's Customizer settings in a plain
   form, and `simple_menu`, which makes the cards the start screen and shortens the sidebar to them until an
   administrator opens **Advanced settings**. It is declarative (no Wasm plugin, no theme code in the admin)
   and grants nothing: a card shows only when the user's role may open its screen. See
   [Admin panel](docs/theme-package.md#admin-panel).
+- **Pursae Cache › Cloudflare.** A new tab, off by default, with three ways to put Cloudflare in front of a
+  site: the orange cloud alone (files come from Cloudflare), the orange cloud with a cache rule you paste
+  yourself (pages too, for a few minutes), or with an API token (Pursae creates the rule, keeps pages there
+  for days and purges the changed ones by tag). A live picture shows who answered the last visit:
+  Cloudflare, Pursae Cache or the page builder. While a mode is on, Pursae reads the visitor's address from
+  Cloudflare, believing it only from Cloudflare's own addresses, and can refuse visitors who go around it.
+  It is new and was tested against a simulated Cloudflare, not yet a live zone.
+  See [Caching](docs/developer/operations/caching.md#cloudflare).
+
+### Changed
+
+- **Library themes with Theme Builder parts ship one site layout** instead of a header and a footer. Replacing
+  the site's design with one also disables the published Header and Footer; the import dialog lists them first.
+- Contrast, overflow and sample-copy problems are fixed in the 15 library themes with Theme Builder parts.
+
+### Removed
+
+- **The 1:1 Web Builder pages of the 62 classic library themes,** with `POST web-builder/v2/themes/{slug}/site`
+  and the editor's "1:1" card. The classic themes themselves are unchanged, sites that imported such pages keep
+  them, and an older package with `web_builder_site` installs as a plain theme. Importing your own HTML site
+  works as before.
 
 ### Fixed
 
+- A Web Builder template with its own navigation or footer no longer also gets the theme's minimal header and
+  footer.
 - **Post titles stay readable in the Classic posts list.** With Pursae SEO and several languages on, the other
   columns left the Title column no room on smaller windows. Author and Tags, then the SEO details, now make
   room for it.
+- **Generic front proxy: pages older than *Front Server Lifetime* are cached again.** Without a purge URL an
+  entry older than that lifetime was sent with its full `Age`, so a proxy saw it as expired on arrival and
+  asked the server every time.
+- **A page cut off while it rendered is no longer cached.** When a visitor left during a render, or a
+  plugin callback timed out or failed, Pursae Cache could store the page without that plugin's output and
+  serve the blank page to every later visitor until a purge. Such renders are now not stored.
+- **A plugin that keeps failing no longer makes every visit render the page.** From the second failed
+  render in a row, Pursae Cache keeps the page for 30 seconds (browsers and proxies are told not to keep
+  it), so it is complete again within 30 seconds of the plugin recovering.
+- **A shortcode, block or content hook that always fails now disables its plugin.** Its failures were
+  forgotten whenever another callback of the plugin succeeded, so the limit of five was never reached.
 
 ## [0.8.5] - 2026-12-13
 
