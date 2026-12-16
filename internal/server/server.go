@@ -35,7 +35,7 @@ import (
 // Version is shown in the admin footer and the generator meta tag, sent to Pursae Manager and compared
 // with its core releases. It is a variable so release builds set it:
 // go build -ldflags "-X wpgo/internal/server.Version=0.2.0" ./cmd/wpgo
-var Version = "0.8.6"
+var Version = "0.8.7"
 
 type Server struct {
 	cfg      config.Config
@@ -1043,6 +1043,7 @@ func queryPart(u string) string {
 
 // purgeAll drops every cached page (settings changes affect the whole site).
 func (s *Server) purgeAll(ctx context.Context) {
+	s.seogoRT().llms.clear()
 	if s.onPurgeAll != nil {
 		s.onPurgeAll(ctx)
 	}

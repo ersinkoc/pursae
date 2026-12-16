@@ -10,6 +10,22 @@ under a new `## [x.y.z] - YYYY-MM-DD` heading, which `tools/release.sh` publishe
 
 ## [Unreleased]
 
+## [0.8.7] - 2026-12-17
+
+### Added
+
+- **Pursae SEO: `llms.txt` and `llms-full.txt`.** AI assistants get a Markdown list of the site's pages, posts,
+  products and custom post types at `/llms.txt`, and the same list with each entry's text at `/llms-full.txt`.
+  Both follow the sitemap's rules (noindexed, password-protected and excluded content is left out), show
+  members-only content by title only, and work per language (`/tr/llms.txt`). The module is on by default while
+  Pursae SEO is active; Sitemaps has an introduction, the number of entries and a switch for the full text, and
+  the Dashboard turns the module off.
+
+### Fixed
+
+- **Releases: the CI check no longer misses a finished run.** `tools/release.sh` reads every CI run of the commit
+  and checks the result itself, because GitHub's own "successful runs" list can be over an hour behind.
+
 ## [0.8.6] - 2026-12-16
 
 ### Added

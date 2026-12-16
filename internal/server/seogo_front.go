@@ -47,6 +47,14 @@ func (s *Server) seogoIntercept(c *gin.Context, path string) bool {
 		c.Data(http.StatusOK, "text/plain; charset=utf-8", []byte(o.IndexNowKey))
 		return true
 	}
+	if o.Modules["llms"] { // /fr/llms.txt lists the French content (Pursae Multi Language)
+		switch s.golylangSitePath(c, path) {
+		case "llms.txt":
+			return s.seogoLLMS(c, false)
+		case "llms-full.txt":
+			return s.seogoLLMS(c, true)
+		}
+	}
 	if !o.Modules["sitemap"] {
 		return false
 	}

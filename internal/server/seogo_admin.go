@@ -815,6 +815,11 @@ func (s *Server) seogoAdminPost(c *gin.Context, page string) (string, error) {
 		o.SitemapImages = seogoFormBool(c, "sitemap_images")
 		o.SitemapExclude, o.SitemapExcludeT = c.PostForm("sitemap_exclude"), c.PostForm("sitemap_exclude_terms")
 		o.SitemapNewsTypes = c.PostForm("sitemap_news_name")
+		if c.PostForm("llms") == "1" { // the fields are on the screen while the module is on
+			o.LLMSLimit, _ = strconv.Atoi(c.PostForm("llms_limit"))
+			o.LLMSFull = seogoFormBool(c, "llms_full")
+			o.LLMSIntro = strings.TrimSpace(strings.ReplaceAll(c.PostForm("llms_intro"), "\r\n", "\n"))
+		}
 		return save("Sitemap settings saved.")
 	case "redirections":
 		return s.seogoRedirectionsPost(c)

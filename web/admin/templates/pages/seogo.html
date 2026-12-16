@@ -274,6 +274,14 @@
 <tr><th scope="row"><label for="sitemap_exclude_terms">Exclude terms</label></th><td><input name="sitemap_exclude_terms" id="sitemap_exclude_terms" type="text" class="regular-text code" value="{{.Opts.SitemapExcludeT}}" /></td></tr>
 <tr><th scope="row"><label for="sitemap_news_name">News publication name</label></th><td><input name="sitemap_news_name" id="sitemap_news_name" type="text" class="regular-text" value="{{.Opts.SitemapNewsTypes}}" placeholder="{{settingStr "blogname"}}" /><p class="description">For the News Sitemap module (<code>news-sitemap.xml</code>).</p></td></tr>
 </table>
+{{if index .Opts.Modules "llms"}}<h2>llms.txt</h2>
+<p>AI assistants can read a list of your content at <a href="{{.Home}}llms.txt" target="_blank" rel="noopener">llms.txt</a>{{if .Opts.LLMSFull}} and its text at <a href="{{.Home}}llms-full.txt" target="_blank" rel="noopener">llms-full.txt</a>{{end}}. They list the same content as the sitemaps, without members-only text.</p>
+<input type="hidden" name="llms" value="1" />
+<table class="form-table" role="presentation">
+<tr><th scope="row"><label for="llms_intro">Introduction</label></th><td><textarea name="llms_intro" id="llms_intro" rows="4" class="large-text code">{{.Opts.LLMSIntro}}</textarea><p class="description">Optional. Shown under the site title and tagline; Markdown is allowed.</p></td></tr>
+<tr><th scope="row"><label for="llms_limit">Entries per content type</label></th><td><input name="llms_limit" id="llms_limit" type="number" min="1" max="1000" class="small-text" value="{{.Opts.LLMSLimit}}" /></td></tr>
+<tr><th scope="row">Full text</th><td><label><input type="checkbox" name="llms_full" value="1"{{if .Opts.LLMSFull}} checked{{end}} /> Serve the text of the content in llms-full.txt</label></td></tr>
+</table>{{end}}
 <p class="description">Which post types and archives are in the sitemap is set under <a href="/wp-admin/seogo?page=titles">Search Appearance</a>.</p>
 <p class="submit"><input type="submit" class="button button-primary" value="Save Changes" /></p>
 </form>

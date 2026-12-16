@@ -33,7 +33,7 @@ Legend: **✓** implemented · **◐** partly (see note) · **✗** left out (se
 |---|---|---|---|
 | Setup wizard | First-time configuration (site representation, social profiles, personal preferences) | Setup Wizard (site type, logo, Search Console, sitemaps, optimization, role manager) | ✓ Five steps: site representation (organization or person, logo, separator), social profiles, search engines (sitemaps, redirections, 404 monitor, breadcrumbs, IndexNow, single-author site, empty terms), import from Yoast/Rank Math, done. It opens on the first activation. |
 | Dashboard | SEO and readability score overview, problems and notifications | Modules grid, Analytics | ✓ SEO and readability distribution of published content, cornerstone count, orphaned content, redirections, logged 404s, SEO problems (search engines discouraged, plain permalinks, default tagline), sitemap link. |
-| Modules on/off | (feature toggles) | Modules screen | ✓ Content Analysis, Schema, XML Sitemaps, Breadcrumbs, Redirections, 404 Monitor, Link Counter, Image SEO, Local SEO, News Sitemap, Video Sitemap, Instant Indexing, Role Manager. A module that is off adds nothing. |
+| Modules on/off | (feature toggles) | Modules screen | ✓ Content Analysis, Schema, XML Sitemaps, Breadcrumbs, Redirections, 404 Monitor, Link Counter, Image SEO, Local SEO, News Sitemap, Video Sitemap, llms.txt, Instant Indexing, Role Manager. A module that is off adds nothing. |
 | Role manager | — | Role Manager (`rank_math_*` capabilities) | ✓ `seogo_*` capabilities per role (Search Appearance, General, Sitemaps, 404 Monitor, Redirections, Link Builder, Role Manager, and On-Page Analysis/General/Advanced/Schema/Social). Administrators always have all of them. The menu, screens, REST routes and editor tabs check them. |
 
 ### Per-post SEO box (classic editor meta box + Pursae Editor sidebar)
@@ -110,6 +110,7 @@ gets comes from `GET web-builder/v2/documents/{id}/plugins` (docs/developer/web-
 | Replace core sitemaps | Disables `wp-sitemap.xml` and redirects | — | ✓ 301 from `/wp-sitemap*.xml` and `/sitemap.xml` to `/sitemap_index.xml`. |
 | News sitemap | News SEO add-on | Pro | ✓ `news-sitemap.xml`: posts of the last 48 hours, publication name and language. |
 | Video sitemap | Video SEO add-on | Pro | ◐ `video-sitemap.xml` for YouTube/Vimeo embeds, with title, description, thumbnail and player URL. Entries are de-duplicated per post, self-hosted `<video>`/core/video files are listed with `content_loc`, and an entry without a thumbnail (Vimeo or file with no featured image) is skipped because `thumbnail_loc` is required. No duration or video metadata lookup. |
+| llms.txt | `llms.txt` | `llms.txt` | ✓ Module (on by default): `/llms.txt` lists pages, posts, products and public custom types in Markdown with their descriptions; `/llms-full.txt` adds each entry's text as a logged-out visitor sees it. Same exclusions as the sitemaps; members-only content by title only. 100 entries per type (configurable, up to 1000); `llms-full.txt` stops at 2 MB. With Pursae Multi Language, `/{lang}/llms.txt` lists that language. Built files are kept for a minute and dropped when content or settings change. |
 | IndexNow | Yoast IndexNow (Premium) | Instant Indexing | ✓ Key file at `/<key>.txt`, automatic submission on publish/update, manual submission, last 20 responses (kept in the `seogo_indexnow_log` option), key regeneration. Only URLs the sitemap lists are submitted (sitemap post types, not noindex/password/excluded); 429, 5xx and network errors are retried up to three times. |
 
 ### Redirections and 404 monitor
@@ -156,7 +157,7 @@ gets comes from `GET web-builder/v2/documents/{id}/plugins` (docs/developer/web-
 - **Yoast Insights, word complexity, inclusive language, text alignment, keyphrase distribution, Premium word forms and synonyms.** The analysis uses simple English stemming. Separate synonym fields and non-English language rules are not implemented.
 - **Visual schema generator and schema templates (Rank Math Pro).** Covered by page/article type, Product, the FAQ and How-to blocks and custom JSON-LD.
 - **`yoast_head` / `yoast_head_json` fields on `wp/v2` responses.** Adding them would change core REST output; headless clients use the get_head endpoints instead.
-- **The admin bar SEO menu, the per-post redirect field, author-profile SEO fields, crawl optimization (removing feeds, shortlinks…), social image overlays, `llms.txt`, multiple local locations / KML.** The rest is small and can follow.
+- **The admin bar SEO menu, the per-post redirect field, author-profile SEO fields, crawl optimization (removing feeds, shortlinks…), social image overlays, multiple local locations / KML.** The rest is small and can follow.
 - **SEO analysis on the term edit screen.** Terms get the fields and head output, not the live traffic lights.
 - **.htaccess editor.** Not applicable to Pursae.
 
@@ -170,6 +171,7 @@ gets comes from `GET web-builder/v2/documents/{id}/plugins` (docs/developer/web-
 | `internal/server/seogo_head.go` | Title, description, robots, canonical, Open Graph, X, verification |
 | `internal/server/seogo_schema.go` | JSON-LD graph, FAQ/How-to blocks, Product, LocalBusiness, custom |
 | `internal/server/seogo_breadcrumbs.go` | Trail, HTML, shortcodes, blocks |
+| `internal/server/seogo_llms.go` | `llms.txt`, `llms-full.txt`, HTML to Markdown |
 | `internal/server/seogo_front.go` | Redirections, robots.txt, sitemaps, 404 monitor, RSS, IndexNow |
 | `internal/server/seogo_analysis.go` | SEO and readability analysis, Rank Math points |
 | `internal/server/seogo_editor.go` | Editor box, REST routes (analyze, meta, link suggestions, get_head), term fields |

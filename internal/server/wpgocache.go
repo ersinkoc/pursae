@@ -341,6 +341,7 @@ func (s *Server) addRenderedCacheDeps(c *gin.Context) {
 // the sidebar widgets and in-content listings of recent posts (whatever the new status: an unpublish
 // must reach them too).
 func (s *Server) purgePost(ctx context.Context, p *store.Post) {
+	s.seogoRT().llms.clear() // kept without page caching too (seogo_llms.go)
 	if p != nil {
 		s.gocdnPurgePostPages(ctx, p) // CDNs that cache HTML (gocdn_housekeeping.go)
 	}

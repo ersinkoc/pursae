@@ -1,4 +1,11 @@
 {
+ "llms.txt": "llms.txt",
+ "Lists the site's content for AI assistants in /llms.txt and, with its text, in /llms-full.txt. Only public, indexable content is listed.": "Sitenin içeriğini yapay zekâ asistanları için /llms.txt dosyasında, metniyle birlikte /llms-full.txt dosyasında listeler. Yalnızca herkese açık ve dizine eklenebilir içerik listelenir.",
+ "Introduction": "Giriş",
+ "Optional. Shown under the site title and tagline; Markdown is allowed.": "İsteğe bağlı. Site başlığı ve sloganının altında gösterilir; Markdown kullanılabilir.",
+ "Entries per content type": "İçerik türü başına kayıt",
+ "Full text": "Tam metin",
+ "Serve the text of the content in llms-full.txt": "İçeriğin metnini llms-full.txt dosyasında sun",
  "Simple menu": "Sade menü",
  "View site": "Siteyi görüntüle",
  "Select image": "Görsel seç",

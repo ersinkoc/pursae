@@ -118,6 +118,11 @@ type seogoOptions struct {
 	SitemapExcludeT  string `json:"sitemap_exclude_terms"` // term IDs
 	SitemapNewsTypes string `json:"sitemap_news_name"`     // publication name of the news sitemap
 
+	// llms.txt and llms-full.txt (seogo_llms.go)
+	LLMSIntro string `json:"llms_intro"` // Markdown under the site's name and tagline
+	LLMSLimit int    `json:"llms_limit"` // entries per content type
+	LLMSFull  bool   `json:"llms_full"`  // serve llms-full.txt too
+
 	// robots.txt (empty: the generated default)
 	RobotsTxt string `json:"robots_txt"`
 
@@ -171,6 +176,7 @@ var seogoModules = []struct{ Key, Name, Desc, Icon string }{
 	{"local", "Local SEO", "LocalBusiness schema with address, opening hours and geo coordinates.", "dashicons-location"},
 	{"news_sitemap", "News Sitemap", "A Google News sitemap of the posts of the last two days.", "dashicons-media-document"},
 	{"video_sitemap", "Video Sitemap", "A video sitemap of posts that embed YouTube or Vimeo videos.", "dashicons-video-alt3"},
+	{"llms", "llms.txt", "Lists the site's content for AI assistants in /llms.txt and, with its text, in /llms-full.txt. Only public, indexable content is listed.", "dashicons-media-text"},
 	{"indexnow", "Instant Indexing (IndexNow)", "Tells Bing, Yandex and other IndexNow engines when content is published or updated.", "dashicons-performance"},
 	{"role_manager", "Role Manager", "Choose which roles may use which Pursae SEO features.", "dashicons-admin-users"},
 }
@@ -195,7 +201,7 @@ func seogoDefaults() *seogoOptions {
 	return &seogoOptions{
 		Modules: map[string]bool{"analysis": true, "schema": true, "sitemap": true, "breadcrumbs": true, "toc": true, "redirections": true,
 			"monitor": true, "links": true, "image_seo": false, "local": false, "news_sitemap": false, "video_sitemap": false,
-			"indexnow": false, "role_manager": true},
+			"llms": true, "indexnow": false, "role_manager": true},
 		Separator: "-",
 		Types: map[string]seogoTypeOpts{
 			"post":     {Title: "%title% %page% %sep% %sitename%", Description: "%excerpt%", Sitemap: true, SchemaPage: "WebPage", SchemaArt: "Article"},
@@ -222,6 +228,7 @@ func seogoDefaults() *seogoOptions {
 		BCShowBlog: true,
 		TOCTitle:   "Table of Contents", TOCLevels: []int{2, 3, 4}, TOCNumbered: true, TOCAutoTypes: []string{"post"}, TOCMin: 3,
 		SitemapPerPage: 1000, SitemapImages: true,
+		LLMSLimit: seogoLLMSLimit, LLMSFull: true,
 		AutoRedirect: true, MonitorLimit: 1000,
 		ImgAlt: "%filename%", ImgTitle: "%filename%",
 		Roles: map[string][]string{
@@ -239,6 +246,7 @@ type seogoRuntime struct {
 	raw  string
 	rev  uint64 // settings.Revision when raw was last compared: equal means no setting changed since
 	opts *seogoOptions
+	llms seogoLLMSCache // the built llms.txt and llms-full.txt
 }
 
 var seogoState sync.Map // *Server → *seogoRuntime
@@ -298,6 +306,10 @@ func (s *Server) seogoOpts() *seogoOptions {
 	if o.SitemapPerPage <= 0 || o.SitemapPerPage > 50000 {
 		o.SitemapPerPage = 1000
 	}
+	if o.LLMSLimit <= 0 {
+		o.LLMSLimit = seogoLLMSLimit
+	}
+	o.LLMSLimit = min(o.LLMSLimit, seogoLLMSMax)
 	rt.raw, rt.rev, rt.opts = string(raw), rev, o
 	return o
 }
