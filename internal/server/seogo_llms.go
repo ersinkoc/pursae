@@ -14,6 +14,7 @@ import (
 	"golang.org/x/net/html/atom"
 
 	"wpgo/internal/store"
+	"wpgo/internal/wp"
 )
 
 // /llms.txt and /llms-full.txt (https://llmstxt.org): a Markdown index of the site for AI assistants,
@@ -107,8 +108,8 @@ func (s *Server) seogoLLMSBuild(ctx context.Context, full bool) string {
 	o := s.seogoOpts()
 	lb := s.links(ctx)
 	var sb strings.Builder
-	sb.WriteString("# " + defaultStr(plainText(s.feedBlogInfo(ctx, "blogname")), lb.HomeURL("/")) + "\n")
-	if d := plainText(s.feedBlogInfo(ctx, "blogdescription")); d != "" {
+	sb.WriteString("# " + defaultStr(llmsText(s.feedBlogInfo(ctx, "blogname")), lb.HomeURL("/")) + "\n")
+	if d := llmsText(s.feedBlogInfo(ctx, "blogdescription")); d != "" {
 		sb.WriteString("\n> " + d + "\n")
 	}
 	if t := strings.TrimSpace(o.LLMSIntro); t != "" {
@@ -152,7 +153,7 @@ func (s *Server) seogoLLMSBuild(ctx context.Context, full bool) string {
 					sb.WriteString("\n")
 				}
 			}
-			title := defaultStr(plainText(p.Title), loc)
+			title := defaultStr(llmsText(p.Title), loc)
 			vp, restricted := s.seogoLLMSPost(ctx, p)
 			desc := ""
 			if view.Kind != "home" { // the posts page describes a listing
@@ -217,7 +218,7 @@ func (s *Server) seogoLLMSLabel(typ string) string {
 	if typ == "product" {
 		return "Products"
 	}
-	return defaultStr(plainText(labelsFor(typ).Name), typ)
+	return defaultStr(llmsText(labelsFor(typ).Name), typ)
 }
 
 // seogoLLMSPost is the post as a logged-out visitor may read it, and whether Memberships keeps its
@@ -252,6 +253,12 @@ func (s *Server) seogoLLMSText(ctx context.Context, p *store.Post) string {
 		content, _ = s.seogoVisibleContent(ctx, p)
 	}
 	return htmlMarkdown(content, s.links(ctx).HomeURL("/"))
+}
+
+// llmsText is a title or name as one line of text. Unlike plainText it keeps "[words in brackets]":
+// titles run no shortcodes.
+func llmsText(t string) string {
+	return strings.Join(strings.Fields(html.UnescapeString(wp.StripTags(t))), " ")
 }
 
 // --- HTML to Markdown --------------------------------------------------------------------------

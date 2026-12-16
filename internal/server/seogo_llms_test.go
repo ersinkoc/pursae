@@ -27,6 +27,12 @@ c</code></pre><table><tr><th>K</th><th>V</th></tr><tr><td>x</td><td>1</td></tr><
 	}
 }
 
+func TestLLMSText(t *testing.T) {
+	if got := llmsText("Open [draft]\n<em>news</em> &amp; more"); got != "Open [draft] news & more" {
+		t.Errorf("title = %q", got)
+	}
+}
+
 func TestSEOGoLLMSCache(t *testing.T) {
 	var l seogoLLMSCache
 	_, gen, _ := l.get("a")
