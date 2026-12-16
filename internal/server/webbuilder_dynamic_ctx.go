@@ -745,6 +745,9 @@ func (s *Server) wbSiteBoot(c *gin.Context, dyn *webbuilder.DynContext) webbuild
 		Locations: []webbuilder.MenuLocation{}, Menus: map[string][]webbuilder.DynMenuItem{},
 		ThemeParts: s.wbOn() && th != nil && th.Slug == webbuilder.HelloPursaeTheme,
 		PostTypes:  []webbuilder.PostTypeInfo{}, Taxonomies: []webbuilder.TaxonomyInfo{}, Roles: s.wbRoleInfos(c.Request.Context())}
+	if out.ThemeParts {
+		out.PartChoices = s.wbPartChoices(c)
+	}
 	if dyn != nil && len(dyn.Locations) > 0 {
 		out.Locations, out.Menus = dyn.Locations, dyn.Menus
 	} else if th != nil {

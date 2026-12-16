@@ -1,0 +1,92 @@
+{
+  "slug": "northbound",
+  "name": "Northbound Studio",
+  "version": "1.0.0",
+  "description": "An independent creative agency on a near-black page: a dark lined menu, a huge type hero, services as big numbers, selected work as photo cards, a collage of the studio, a client quote, the process in arrow strips and a lined contact form. Space Grotesk and Inter, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/northbound",
+  "tags": [
+    "Agency",
+    "Portfolio",
+    "Dark",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "agency",
+  "style": "Dark creative agency, huge grotesk type and signal orange",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "northbound-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/space-grotesk.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#F4F2EE"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#B2360C"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#D9D7D2"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#0E0F12"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#17191E"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#08090B"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

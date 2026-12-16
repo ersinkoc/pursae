@@ -1,7 +1,7 @@
 {
   "slug": "studio-fizz",
   "name": "Studio Fizz",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A bold, colourful theme for creative agencies. A big playful hero with floating shapes, chunky outlined cards with offset shadows, and a static home page with services, team, testimonials and a call to action. Case studies are posts. Colours, corners, shadows, shapes and the header button are all set in the Customizer.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -25,7 +25,6 @@
   "category": "agency",
   "style": "Bold, colourful and playful",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

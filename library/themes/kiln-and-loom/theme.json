@@ -1,7 +1,7 @@
 {
   "slug": "kiln-and-loom",
   "name": "Kiln & Loom",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A warm, editorial handmade-crafts market for Pursae Commerce. A masthead with a serif wordmark, an italic tagline and stitched rules, a split hero (words on sand, picture beside) with a maker's stamp, category tiles with swing tags, product cards that stitch a dashed outline and lift the add-to-basket button on hover, a story-led product page and an indigo footer. Fraunces and Figtree, with an optional Lora pairing, self-hosted, and an optional paper grain. Ships a complete store demo: ceramics, textiles, candles and woodwork, with a candle in three scents, reviews, a coupon and shipping.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -24,7 +24,6 @@
   "category": "shop",
   "style": "Warm editorial crafts market, terracotta and indigo",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

@@ -1,7 +1,7 @@
 {
   "slug": "summit-trails",
   "name": "Summit Trails",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A rugged, map-inspired theme for hiking clubs and outdoor adventure groups: topographic contour patterns, a slate header with a mountain-peak mark and a Join button, a full-bleed mountain hero with an elevation stats strip, trip calendars with date blocks, trail guides with difficulty badges and route stats, gear reviews and a membership call to action.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -28,7 +28,6 @@
   "category": "sports",
   "style": "Hiking club with topographic contours, slate and alpine orange",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

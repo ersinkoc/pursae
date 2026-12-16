@@ -46,12 +46,17 @@ func (s *Server) wbEditorCodeParts(c *gin.Context, p *store.Post, u *store.User,
 	}
 	lb := s.links(c)
 	keepBinds := u != nil && u.Can("edit_theme_options", nil)
-	part := func(loc string) *webbuilder.CodeTemplate {
-		d, id := s.wbPickTemplate(c, loc, q)
-		if d == nil {
+	layout := s.wbLayoutOnce(c, q)
+	part := func(loc, choice string) *webbuilder.CodeTemplate {
+		r, _ := s.wbRegion(c, loc, q, choice, layout)
+		if r == nil {
 			return nil
 		}
-		secs := wbCodeSectionsOf(d.Doc, keepBinds)
+		raw, id := r.doc.Doc, r.id
+		if r.layout {
+			raw = wbLayoutRegionDoc(raw, loc)
+		}
+		secs := wbCodeSectionsOf(raw, keepBinds)
 		if len(secs) == 0 {
 			return nil
 		}
@@ -61,11 +66,47 @@ func (s *Server) wbEditorCodeParts(c *gin.Context, p *store.Post, u *store.User,
 		}
 		return &webbuilder.CodeTemplate{ID: id, Title: title, EditURL: lb.HomeURL(wbEditURL(id)), Sections: secs}
 	}
-	out := &webbuilder.CodeParts{Header: part(webbuilder.LocationHeader), Footer: part(webbuilder.LocationFooter)}
+	out := &webbuilder.CodeParts{Header: part(webbuilder.LocationHeader, ps.Header), Footer: part(webbuilder.LocationFooter, ps.Footer)}
 	if out.Header == nil && out.Footer == nil {
 		return nil
 	}
 	return out
+}
+
+// wbLayoutRegionDoc is a site layout's doc with only the sections of one region: those above its
+// slot (LocationHeader) or below it (LocationFooter); without a slot the whole doc is the header.
+func wbLayoutRegionDoc(raw json.RawMessage, loc string) json.RawMessage {
+	var d struct {
+		Sections []json.RawMessage `json:"sections"`
+	}
+	if len(raw) == 0 || json.Unmarshal(raw, &d) != nil {
+		return nil
+	}
+	slot := -1
+	for i, sec := range d.Sections {
+		var head struct {
+			Kind string `json:"kind"`
+		}
+		if json.Unmarshal(sec, &head) == nil && head.Kind == webbuilder.KindSlot {
+			slot = i
+			break
+		}
+	}
+	var out []json.RawMessage
+	switch {
+	case slot < 0 && loc == webbuilder.LocationHeader:
+		out = d.Sections
+	case slot < 0:
+	case loc == webbuilder.LocationHeader:
+		out = d.Sections[:slot]
+	default:
+		out = d.Sections[slot+1:]
+	}
+	b, err := json.Marshal(map[string]any{"sections": out})
+	if err != nil {
+		return nil
+	}
+	return b
 }
 
 // wbCodeSectionsOf is the visible sections of a stored doc when every one of them is a code

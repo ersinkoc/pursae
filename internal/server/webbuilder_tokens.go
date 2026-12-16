@@ -144,3 +144,19 @@ const wbDropdownCSS = `.wb-menu-group{position:relative;display:inline-flex;alig
 	`details[data-wb-menu] .wb-menu-sub,.wb-menu-col .wb-menu-sub{display:flex;position:static;min-width:0;padding:0 0 0 1em;background:none;border:0;border-radius:0;box-shadow:none}` +
 	`details[data-wb-menu] .wb-menu-sub>a,.wb-menu-col .wb-menu-sub>a{padding:.35em 0}` +
 	`details[data-wb-menu] .wb-menu-sub>a.wb-menu-d2,.wb-menu-col .wb-menu-sub>a.wb-menu-d2{padding-inline-start:1em}` + "\n"
+
+// wbRegionCSS: a site layout's region settings (webbuilder.LayoutSettings, contract §11.13) on
+// Hello Pursae's part wrappers: a sticky / overlay header region, the footer at the bottom of a
+// short page (body.wb-foot-bottom). Printed only on a page where one of them is on.
+const wbRegionCSS = `<style id="wb-regions">
+.wb-part-header.wb-part-sticky{position:sticky;top:0;z-index:40}
+.wb-part-header.wb-part-overlay{position:absolute;left:0;right:0;top:0;z-index:40}
+.wb-part-header.wb-part-overlay.wb-part-sticky{position:fixed}
+.wb-part-overlay>.wb-page>*{background-color:transparent!important;background-image:none!important;box-shadow:none!important}
+.admin-bar .wb-part-sticky,.admin-bar .wb-part-overlay{top:32px}
+@media screen and (max-width:782px){.admin-bar .wb-part-sticky,.admin-bar .wb-part-overlay{top:46px}}
+body.wb-foot-bottom{min-height:100vh;display:flex;flex-direction:column}
+body.admin-bar.wb-foot-bottom{min-height:calc(100vh - 32px)}
+body.wb-foot-bottom>#content{flex:1 0 auto}
+</style>
+`

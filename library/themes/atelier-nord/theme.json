@@ -1,7 +1,7 @@
 {
   "slug": "atelier-nord",
   "name": "Atelier Nord",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A Swiss-style portfolio for designers, architects and studios. A strict twelve-column grid, big grotesk type and a numbered project index; case studies are posts with a facts column, and a static front page presents selected work. Change the type scale, font pairing, work layout and the visible grid in the Customizer.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -24,7 +24,6 @@
   "category": "portfolio",
   "style": "Swiss grid, big grotesk type",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

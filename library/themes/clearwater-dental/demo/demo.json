@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Clearwater Dental",
+  "blogdescription": "Gentle family dentistry"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/clearwater-dental-hero.jpg",
+   "alt": "A bright treatment room with a dental chair, a lamp and a window onto green trees"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/clearwater-dental-about.jpg",
+   "alt": "The clinic waiting room with a plant, soft chairs and a corner for children"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Family dentistry on Willow Street</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Calm, gentle care for every smile in the family.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Check-ups, cleaning, children’s dentistry, whitening and implants in one friendly clinic, with time to explain every step before we start.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A bright treatment room with a dental chair, a lamp and a window onto green trees\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Everything your teeth need, under one roof.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Check-ups and cleaning</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A thorough exam, gentle scaling and polishing, and advice you can actually use at home.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Children’s dentistry</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Short, playful visits that help little ones feel at home in the chair.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Teeth whitening</h3><!-- /wp:heading --><!-- wp:paragraph --><p>In-clinic or take-home whitening, matched to your enamel and sensitivity.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Dental implants</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A natural-looking, lasting replacement for a missing tooth, planned with 3D scans.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "treatments",
+   "title": "Treatments",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Treatments</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Treatments</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Preventive care, children’s dentistry, whitening and implants. We explain every option and its price before we start.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"The clinic waiting room with a plant, soft chairs and a corner for children\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">What we do and what it costs.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Check-up and cleaning · $95</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Exam, scale and polish, and two bite-wing X-rays when needed.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Children’s check-up · $45</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A gentle look, a fluoride varnish and a sticker for the brave.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">White fillings · from $120</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Tooth-coloured composite that blends in with your smile.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Whitening · from $290</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Custom trays for home use, or a one-hour session in the clinic.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Implants · from $2,400</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Implant, abutment and crown, with a 3D scan and a follow-up plan.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Emergency visit · $80</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Same-day relief for pain, swelling, a lost filling or a broken tooth.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "first-visit",
+   "title": "Your first visit",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">What to expect</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Your first visit</h1><!-- /wp:heading --><!-- wp:paragraph --><p>A first visit takes about forty-five minutes: a short chat, a gentle exam and a clear plan. Bring your insurance card and a list of any medicines you take.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Your first visit, step by step.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">A short chat</h3><!-- /wp:heading --><!-- wp:paragraph --><p>We ask about your health, your worries and what you would like to change.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">A gentle exam</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A careful look at teeth and gums, with low-dose digital X-rays if needed.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Your plan</h3><!-- /wp:heading --><!-- wp:paragraph --><p>We show you what we found and agree on the next steps and their cost.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "book",
+   "title": "Book a visit",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Appointments</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Book a visit</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Choose a day and time online, or call us on +1 555 0127. For tooth pain, call in the morning and we will see you the same day.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Clearwater Dental menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Treatments",
+     "page": "treatments"
+    },
+    {
+     "title": "Your first visit",
+     "page": "first-visit"
+    },
+    {
+     "title": "Book a visit",
+     "page": "book"
+    }
+   ]
+  },
+  {
+   "name": "Clearwater Dental footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Treatments",
+     "page": "treatments"
+    },
+    {
+     "title": "Your first visit",
+     "page": "first-visit"
+    },
+    {
+     "title": "Book a visit",
+     "page": "book"
+    }
+   ]
+  }
+ ]
+}

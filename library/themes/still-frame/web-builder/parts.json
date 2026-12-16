@@ -1,0 +1,1622 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_qubbuwh",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "S",
+       "brand": "Still Frame",
+       "primary": "Check a date",
+       "variant": "minimal",
+       "primaryHref": "/contact/",
+       "body": "A few dates are still open for spring and autumn.",
+       "secondary": "See the portfolio",
+       "secondaryHref": "/portfolio/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      }
+     },
+     {
+      "id": "s_p7rqs12",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_nwiryne",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "S",
+       "brand": "Still Frame",
+       "note": "© Still Frame · Photography by Nora Hale · Based in Lisbon, travelling worldwide",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#1D1C1A"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_7e2su8t",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Nora Hale · Photographer",
+       "title": "Quiet pictures",
+       "accent": "of the days that matter.",
+       "body": "Weddings, portraits and travel stories, photographed in natural light and with very little fuss.",
+       "primary": "See the portfolio",
+       "secondary": "Check a date",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "bg-image",
+       "primaryHref": "/portfolio/",
+       "secondaryHref": "/contact/"
+      },
+      "items": [
+       {
+        "id": "i_cejxidj",
+        "title": "Weddings",
+        "text": ""
+       },
+       {
+        "id": "i_sbbuhhk",
+        "title": "Portraits",
+        "text": ""
+       },
+       {
+        "id": "i_a9jkbq3",
+        "title": "Travel stories",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 140,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#1D1C1A"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_e7wf42k",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Selected stories",
+       "title": "Recent work.",
+       "body": "A few of the days, faces and places from the past season.",
+       "variant": "projects"
+      },
+      "items": [
+       {
+        "id": "i_ipo7tp5",
+        "title": "Inês & Tomás",
+        "text": "Wedding · Alentejo",
+        "image": "{{media:wedding}}"
+       },
+       {
+        "id": "i_lqlx1iy",
+        "title": "The northern coast",
+        "text": "Travel story · Galicia",
+        "image": "{{media:coast}}"
+       },
+       {
+        "id": "i_dymvub1",
+        "title": "Lake at dusk",
+        "text": "Landscape · Serra da Estrela",
+        "image": "{{media:hero}}"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "grid": {
+       "gapX": 28,
+       "gapY": 48
+      }
+     },
+     {
+      "id": "s_9oc2qcm",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Weddings",
+       "title": "I stay out of the way and keep my eyes open.",
+       "body": "No long posed sessions. I follow the day as it happens, from getting ready to the last dance, and you get every good frame within four weeks.",
+       "primary": "Wedding collections",
+       "image": "{{media:wedding}}",
+       "imageSide": "right",
+       "variant": "quote",
+       "primaryHref": "/contact/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#ECEAE6"
+      }
+     },
+     {
+      "id": "s_73br9w4",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "How a shoot works",
+       "title": "Simple, from first note to final gallery.",
+       "variant": "minimal-list"
+      },
+      "items": [
+       {
+        "id": "i_3a7vxg8",
+        "title": "Write to me",
+        "text": "Tell me the date, the place and a little about you. I reply within two days."
+       },
+       {
+        "id": "i_zn1ficv",
+        "title": "A short call",
+        "text": "We talk through the plan, the light and the moments you care about most."
+       },
+       {
+        "id": "i_d1ex8mq",
+        "title": "The shoot",
+        "text": "I photograph quietly and mostly unposed, so the pictures look like you."
+       },
+       {
+        "id": "i_n6tjegf",
+        "title": "Your gallery",
+        "text": "A private online gallery of edited photographs, ready to download and print."
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": []
+      },
+      "grid": {
+       "gapY": 0
+      }
+     },
+     {
+      "id": "s_etzpk0e",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "We hardly noticed Nora on the day, and then the photographs arrived and every one of them felt like us.",
+       "author": "Inês and Tomás",
+       "role": "Married in the Alentejo, May",
+       "variant": "minimal-line"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": [],
+       "bg": "#ECEAE6"
+      }
+     },
+     {
+      "id": "s_xhjfuao",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Booking weddings and portraits for next season.",
+       "body": "A few dates are still open for spring and autumn.",
+       "primary": "Check a date",
+       "secondary": "See the portfolio",
+       "variant": "strip",
+       "primaryHref": "/contact/",
+       "secondaryHref": "/portfolio/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 48,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#9A4E2B"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_xbzogiz",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_io52ytx",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_1kkx0o3",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_4or78uq",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_cvmbbya",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_7iepj3s",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_j3w95vf",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_497r535",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_x0hxe67",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_jy75l65",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_45ajd3c",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_7pr5eat",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_nthvfs0",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_1v6k0uy",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_yrsrddm",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_cb8nt73",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_bq2cfq3",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_ioso7uh",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_aoadzbc",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_wlrkw5p",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_ar77964",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_am02244",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_3hw6bmy",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_h7veolf",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_6azcvyn",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_7lhqbv6",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_dsp5rhh",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_e0i2dp9",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_ikkj774",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_s3zi3f5",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_3odq8wm",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_9ocmwk0",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_zinnc8s",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_u10uu0p",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_76qar10",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_30zd575",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_fb53jiy",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Out of frame",
+       "accent": "",
+       "body": "The page you were looking for is not in this gallery.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_7z6n32k",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Back to the pictures?",
+       "body": "The portfolio and the contact form are one click away.",
+       "primary": "See the portfolio",
+       "secondary": "Back to the home page",
+       "primaryHref": "/portfolio/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#9A4E2B"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "portfolio",
+   "slug": "portfolio",
+   "title": "Portfolio",
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_yf0uiag",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Portfolio",
+       "accent": "",
+       "body": "Weddings, portraits and travel stories from the last few seasons, photographed in natural light.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_2xww15o",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Portfolio",
+       "title": "Days, faces and places.",
+       "body": "Each story is shown in full in a private gallery; these are a few frames from each.",
+       "variant": "projects"
+      },
+      "items": [
+       {
+        "id": "i_r0q1g7l",
+        "title": "Inês & Tomás",
+        "text": "Wedding · Alentejo",
+        "image": "{{media:wedding}}"
+       },
+       {
+        "id": "i_d68f6s2",
+        "title": "The northern coast",
+        "text": "Travel story · Galicia",
+        "image": "{{media:coast}}"
+       },
+       {
+        "id": "i_xsq8wr7",
+        "title": "Studio portraits",
+        "text": "Portraits · Lisbon",
+        "image": "{{media:about}}"
+       },
+       {
+        "id": "i_0vormt9",
+        "title": "Lake at dusk",
+        "text": "Landscape · Serra da Estrela",
+        "image": "{{media:hero}}"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "grid": {
+       "gapX": 28,
+       "gapY": 48
+      }
+     },
+     {
+      "id": "s_f3jxldo",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "She found the light in a grey January afternoon and made our family portrait feel warm.",
+       "author": "Marta Ribeiro",
+       "role": "Family portrait session",
+       "image": "{{media:about}}",
+       "variant": "portrait"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": [],
+       "bg": "#ECEAE6"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "about",
+   "slug": "about",
+   "title": "About",
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_bti6omc",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "About",
+       "accent": "",
+       "body": "I am Nora Hale, a photographer based in Lisbon. I photograph weddings, portraits and the places in between.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_gy0hocv",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "About",
+       "title": "Hello, I am Nora.",
+       "body": "I started with a borrowed film camera on long train journeys, and I still work the same way: patient, in natural light, with as few words as possible. Today I photograph around twenty weddings a year, portraits in my Lisbon studio and a travel story each winter.",
+       "primary": "Get in touch",
+       "image": "{{media:about}}",
+       "imageSide": "left",
+       "variant": "full-bleed",
+       "primaryHref": "/contact/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#ECEAE6"
+      }
+     },
+     {
+      "id": "s_3nvwz6i",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Planning a wedding or a portrait session?",
+       "body": "Tell me the date and the place; I reply within two days.",
+       "primary": "Write to me",
+       "secondary": "See the portfolio",
+       "variant": "strip",
+       "primaryHref": "/contact/",
+       "secondaryHref": "/portfolio/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 48,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#9A4E2B"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "doc": {
+    "site": {
+     "brand": "#9A4E2B",
+     "fontPair": "elegant",
+     "corners": "sharp",
+     "headingFont": "Instrument Serif",
+     "headingWeight": 400,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_vixo44q",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Contact",
+       "accent": "",
+       "body": "Write with your date, place and a few words about what you have in mind. I answer every message within two days.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_qa1u06j",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Contact",
+       "title": "Tell me about your day.",
+       "body": "Your date, the place and a few words about you. I reply within two days.",
+       "primary": "Send",
+       "nameLabel": "Your names",
+       "emailLabel": "Email",
+       "messageLabel": "Date, place and a little about you",
+       "email": "hello@still-frame.test",
+       "variant": "underline"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#F8F5EF"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

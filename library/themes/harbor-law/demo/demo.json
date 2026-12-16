@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Harbor & Vale Law",
+  "blogdescription": "Plain-language legal advice for families, tenants and workers"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/harbor-law-hero.jpg",
+   "alt": "A harbour-side office window with law books, a brass desk lamp and the scales of justice"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/harbor-law-about.jpg",
+   "alt": "A quiet meeting room with two chairs, a table with papers and a view of the harbour"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">A small firm by the harbour</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Clear legal advice, in plain language.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>We help families, tenants, landlords and employees with the legal moments that matter. The first call is free, and you always know what the next step will cost.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A harbour-side office window with law books, a brass desk lamp and the scales of justice\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Four areas, done carefully.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Family law</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Separation, divorce, child arrangements and agreements made before or during a marriage.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Property and leases</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Buying and selling homes, residential and shop leases, deposit and repair disputes.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Employment</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Contracts, dismissals, settlement agreements and workplace grievances, for staff and small employers.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Wills and estates</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Wills, powers of attorney and guiding families through probate after a loss.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "practice-areas",
+   "title": "Practice areas",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Practice areas</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Practice areas</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Harbor &amp; Vale Law advises on family law, property and leases, employment, and wills and estates. Every matter starts with a free first call.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"A quiet meeting room with two chairs, a table with papers and a view of the harbour\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Where we can help.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Separation and divorce</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Financial settlements and child arrangements, by agreement wherever we can.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Home purchases and sales · from $1,200</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Contracts, searches and completion, handled by one person start to finish.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Leases and tenancy disputes</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Drafting and reviewing leases, deposits, repairs and notices for tenants and landlords.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Dismissal and grievances</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Advice on unfair dismissal, discrimination and workplace complaints.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Settlement agreements · from $450</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A clear review of your agreement, often paid for by your employer.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Wills and probate · wills from $350</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Simple and complex wills, powers of attorney and estate administration.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "about",
+   "title": "About the firm",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">The firm</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">About the firm</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Harbor &amp; Vale Law was founded in 2011 by two lawyers who wanted a firm where clients understand every letter they sign.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Two partners, one small team.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Mara Harbor, partner</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Property and leases, employment. Twenty years of practice and a habit of reading the small print aloud.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Thomas Vale, partner</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Family law, wills and estates. Trained mediator, known for keeping difficult talks calm.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Our paralegal team</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Three paralegals who prepare your documents and keep you updated every two weeks.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">How we work</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Plain language, written quotes and one named person for every file.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "contact",
+   "title": "Contact",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Contact</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Contact</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Find us at 8 Wharf Street, Suite 3. Call +1 555 0162 on weekdays from 9 am to 6 pm, or write to hello@harbor-law.test.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Harbor & Vale Law menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Practice areas",
+     "page": "practice-areas"
+    },
+    {
+     "title": "About",
+     "page": "about"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  },
+  {
+   "name": "Harbor & Vale Law footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Practice areas",
+     "page": "practice-areas"
+    },
+    {
+     "title": "About",
+     "page": "about"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  }
+ ]
+}

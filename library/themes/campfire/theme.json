@@ -1,7 +1,7 @@
 {
   "slug": "campfire",
   "name": "Campfire",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A warm community board for makers and hobbyists, built for Pursae Forum: category cards on the forum home, friendly topic pages, a join-the-circle front page with the latest topics and member counts, and an optional community sidebar. Ember and moss on warm paper; Fraunces and Albert Sans, self-hosted. Works without JavaScript.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -23,7 +23,6 @@
   "category": "personal",
   "style": "Warm maker community forum, ember and moss on paper",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "menu_locations": [
     {
       "id": "primary",

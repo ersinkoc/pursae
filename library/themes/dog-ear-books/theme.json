@@ -1,7 +1,7 @@
 {
   "slug": "dog-ear-books",
   "name": "Dog-Ear Books",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "An independent bookshop for Pursae Commerce with an editorial soul. A thin strip with search, account and basket above a newspaper masthead (a big Playfair Display title between double rules, sections in small capitals), a bookplate hero, numbered section tiles, books standing on shelves with a folded dog-ear corner for sale badges, staff-pick product pages with a drop cap, and a quiet, paper-coloured checkout. Playfair Display, Crimson Pro and Libre Franklin, self-hosted. Ships a complete bookshop demo with invented titles, a notebook in three colours and a downloadable e-book.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -24,7 +24,6 @@
   "category": "shop",
   "style": "Indie bookshop, newspaper masthead and shelves",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

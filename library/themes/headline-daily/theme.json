@@ -1,7 +1,7 @@
 {
   "slug": "headline-daily",
   "name": "Headline Daily",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A bold news magazine theme: a scrolling headline ticker, a dense front page with a lead story, side stories, a numbered Top Stories rail, a story grid and category rows, condensed headlines over a readable serif, and strong red-on-black accents. Header style, grid density, section rows, sidebar position and colors are all set in the Customizer.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -27,7 +27,6 @@
   "category": "magazine",
   "style": "Dense news front page, red and black",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

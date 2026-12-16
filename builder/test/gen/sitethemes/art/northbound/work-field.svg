@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D2520"/><stop offset="1" stop-color="#0E120F"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB07A"/><stop offset="1" stop-color="#E0561E"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1600" height="1200" fill="url(#bg)"/>
+<rect x="0" y="930" width="1600" height="270" fill="#0A0C0B"/>
+<path d="M260 270 h900 a20 20 0 0 1 20 20 v560 h-940 v-560 a20 20 0 0 1 20 -20z" fill="#2A2D33"/>
+<rect x="280" y="290" width="860" height="540" fill="#F4F2EE"/>
+<rect x="280" y="290" width="860" height="330" fill="url(#sky)"/>
+<circle cx="900" cy="420" r="60" fill="#FFE7CF"/>
+<path d="M280 620 L480 430 L600 540 L760 380 L960 580 L1140 470 V620 Z" fill="#1D2520"/>
+<path d="M280 620 L420 520 L560 620 Z" fill="#2E3A33"/>
+<rect x="320" y="320" width="120" height="16" fill="#0E0F12"/>
+<rect x="320" y="660" width="340" height="30" fill="#0E0F12"/><rect x="320" y="705" width="420" height="12" fill="#9A9890"/><rect x="320" y="728" width="360" height="12" fill="#9A9890"/>
+<rect x="320" y="760" width="150" height="44" fill="#C93D0E"/>
+<rect x="780" y="660" width="160" height="140" fill="#2E3A33"/><rect x="960" y="660" width="160" height="140" fill="#C93D0E" opacity=".8"/>
+<path d="M180 850 h1060 l-60 50 h-940 z" fill="#3A3D44"/>
+<rect x="1220" y="430" width="250" height="500" rx="34" fill="#0B0C0F"/>
+<rect x="1236" y="460" width="218" height="440" rx="18" fill="#F4F2EE"/>
+<rect x="1236" y="460" width="218" height="220" rx="18" fill="url(#sky)"/>
+<path d="M1236 680 L1300 600 L1350 640 L1410 570 L1454 620 V680 Z" fill="#1D2520"/>
+<rect x="1256" y="700" width="140" height="18" fill="#0E0F12"/><rect x="1256" y="730" width="170" height="10" fill="#9A9890"/><rect x="1256" y="770" width="100" height="36" fill="#C93D0E"/>
+<rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

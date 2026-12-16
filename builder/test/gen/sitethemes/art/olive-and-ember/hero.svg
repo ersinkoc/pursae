@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EADFC9"/><stop offset="1" stop-color="#DCCDB0"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.62" r="0.55"><stop offset="0" stop-color="#FFB25B"/><stop offset="0.45" stop-color="#E0662F"/><stop offset="1" stop-color="#5A2414"/></radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFB25B" stop-opacity=".55"/><stop offset="1" stop-color="#FFB25B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5A36"/><stop offset="1" stop-color="#6B4327"/></linearGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9C3A2"/><stop offset="1" stop-color="#BFA37C"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#wall)"/>
+  <!-- the oven dome -->
+  <circle cx="800" cy="560" r="520" fill="url(#halo)"/>
+  <path d="M330 760 Q330 300 800 260 Q1270 300 1270 760 Z" fill="url(#dome)"/>
+  <path d="M330 760 Q330 300 800 260 Q1270 300 1270 760" fill="none" stroke="#A98A62" stroke-width="10"/>
+  <g fill="#C9B08B" opacity=".7">
+    <rect x="420" y="430" width="90" height="34" rx="6"/><rect x="530" y="380" width="90" height="34" rx="6"/><rect x="1090" y="430" width="90" height="34" rx="6"/><rect x="980" y="380" width="90" height="34" rx="6"/>
+    <rect x="380" y="560" width="90" height="34" rx="6"/><rect x="1130" y="560" width="90" height="34" rx="6"/><rect x="680" y="320" width="100" height="30" rx="6"/><rect x="820" y="320" width="100" height="30" rx="6"/>
+  </g>
+  <!-- the mouth with the fire -->
+  <path d="M560 760 Q560 500 800 490 Q1040 500 1040 760 Z" fill="url(#glow)"/>
+  <path d="M560 760 Q560 500 800 490 Q1040 500 1040 760" fill="none" stroke="#7A3C1F" stroke-width="14"/>
+  <g>
+    <path d="M700 760 Q690 660 740 610 Q730 680 780 700 Q770 620 830 570 Q820 650 870 680 Q900 630 890 590 Q950 660 920 760 Z" fill="#FFD27A"/>
+    <path d="M740 760 Q740 700 780 670 Q790 720 820 730 Q830 680 860 660 Q880 720 860 760 Z" fill="#FFF0C2"/>
+    <rect x="640" y="738" width="320" height="26" rx="12" fill="#3B1D12"/>
+    <rect x="690" y="724" width="230" height="22" rx="10" fill="#4C2617" transform="rotate(-6 800 735)"/>
+  </g>
+  <!-- the table -->
+  <rect x="0" y="790" width="1600" height="410" fill="url(#table)"/>
+  <rect x="0" y="790" width="1600" height="16" fill="#9C6A43"/>
+  <!-- linen runner -->
+  <path d="M220 820 L1380 820 L1440 1200 L160 1200 Z" fill="#F4ECDD"/>
+  <path d="M220 820 L1380 820" stroke="#E2D6BF" stroke-width="6"/>
+  <g stroke="#C4532D" stroke-width="5" opacity=".55"><path d="M200 900 L1400 900"/><path d="M190 916 L1410 916"/></g>
+  <!-- bread board -->
+  <ellipse cx="560" cy="1010" rx="230" ry="62" fill="#B98455"/>
+  <ellipse cx="560" cy="998" rx="230" ry="62" fill="#CF9C69"/>
+  <path d="M400 990 Q560 900 720 990 Q560 1040 400 990 Z" fill="#E6B573"/>
+  <path d="M430 985 Q560 930 690 985" fill="none" stroke="#B9824A" stroke-width="6" stroke-dasharray="20 18"/>
+  <!-- olive bowl -->
+  <ellipse cx="1000" cy="1030" rx="150" ry="40" fill="#2F3B22" opacity=".25"/>
+  <path d="M860 990 Q1000 1100 1140 990 Z" fill="#F7F2E8"/>
+  <ellipse cx="1000" cy="990" rx="140" ry="34" fill="#E9E0CF"/>
+  <g fill="#556B2F"><ellipse cx="950" cy="985" rx="24" ry="16"/><ellipse cx="995" cy="978" rx="24" ry="16"/><ellipse cx="1040" cy="986" rx="24" ry="16"/><ellipse cx="972" cy="996" rx="22" ry="14"/><ellipse cx="1020" cy="998" rx="22" ry="14"/></g>
+  <g fill="#3A2A2E"><ellipse cx="1000" cy="990" rx="20" ry="13"/><ellipse cx="930" cy="995" rx="18" ry="12"/></g>
+  <!-- wine glasses -->
+  <g>
+    <path d="M1230 850 Q1230 950 1290 960 Q1350 950 1350 850 Z" fill="#F4ECDD" opacity=".55"/>
+    <path d="M1236 900 Q1240 952 1290 958 Q1340 952 1344 900 Z" fill="#7B1E2B"/>
+    <rect x="1285" y="958" width="10" height="90" fill="#F4ECDD" opacity=".7"/>
+    <ellipse cx="1290" cy="1050" rx="48" ry="10" fill="#F4ECDD" opacity=".7"/>
+  </g>
+  <!-- olive branch -->
+  <g transform="translate(150 980) rotate(-18)">
+    <path d="M0 0 Q140 -30 300 10" fill="none" stroke="#5E5233" stroke-width="7"/>
+    <g fill="#7C8F55"><ellipse cx="60" cy="-22" rx="44" ry="12" transform="rotate(-20 60 -22)"/><ellipse cx="120" cy="14" rx="44" ry="12" transform="rotate(25 120 14)"/><ellipse cx="180" cy="-26" rx="44" ry="12" transform="rotate(-15 180 -26)"/><ellipse cx="240" cy="22" rx="44" ry="12" transform="rotate(20 240 22)"/></g>
+    <ellipse cx="150" cy="-4" rx="14" ry="10" fill="#3F4F22"/>
+  </g>
+  <rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

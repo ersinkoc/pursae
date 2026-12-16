@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9DCC3"/><stop offset="1" stop-color="#D8C6A6"/></linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E08A57"/><stop offset="1" stop-color="#A9502C"/></linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C4A2C"/><stop offset="1" stop-color="#26301D"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#wall)"/>
+  <!-- tiles -->
+  <g fill="none" stroke="#CDB894" stroke-width="3" opacity=".7">
+    <path d="M0 760 H1200 M0 840 H1200 M0 920 H1200"/>
+    <path d="M100 760 V920 M260 760 V920 M420 760 V920 M580 760 V920 M740 760 V920 M900 760 V920 M1060 760 V920"/>
+  </g>
+  <!-- rail with copper pans -->
+  <rect x="120" y="300" width="960" height="14" rx="7" fill="#5B4632"/>
+  <g>
+    <path d="M230 314 V380" stroke="#5B4632" stroke-width="6"/><circle cx="230" cy="470" r="95" fill="url(#copper)"/><circle cx="230" cy="470" r="70" fill="#C46A3D"/><rect x="222" y="370" width="16" height="40" fill="#8C4A2A"/>
+    <path d="M470 314 V360" stroke="#5B4632" stroke-width="6"/><circle cx="470" cy="430" r="70" fill="url(#copper)"/><circle cx="470" cy="430" r="50" fill="#C46A3D"/>
+    <path d="M700 314 V400" stroke="#5B4632" stroke-width="6"/><circle cx="700" cy="520" r="115" fill="url(#copper)"/><circle cx="700" cy="520" r="88" fill="#C46A3D"/>
+    <path d="M950 314 V350" stroke="#5B4632" stroke-width="6"/><path d="M890 350 H1010 L990 470 H910 Z" fill="url(#copper)"/>
+  </g>
+  <!-- herb bunches -->
+  <g transform="translate(160 120)">
+    <path d="M40 0 V180" stroke="#6B5A3A" stroke-width="5"/>
+    <g fill="#6F8A4A"><ellipse cx="20" cy="150" rx="16" ry="44"/><ellipse cx="60" cy="150" rx="16" ry="44"/><ellipse cx="40" cy="170" rx="16" ry="48"/></g>
+  </g>
+  <g transform="translate(980 110)">
+    <path d="M40 0 V190" stroke="#6B5A3A" stroke-width="5"/>
+    <g fill="#8EA36A"><ellipse cx="22" cy="160" rx="14" ry="40"/><ellipse cx="58" cy="160" rx="14" ry="40"/><ellipse cx="40" cy="182" rx="14" ry="44"/></g>
+  </g>
+  <!-- counter -->
+  <rect x="0" y="980" width="1200" height="520" fill="url(#counter)"/>
+  <rect x="0" y="960" width="1200" height="40" fill="#8A5A36"/>
+  <!-- chopping board with lemons and herbs -->
+  <rect x="160" y="900" width="420" height="70" rx="20" fill="#C9935F"/>
+  <g fill="#F2C94C"><ellipse cx="250" cy="890" rx="48" ry="38"/><ellipse cx="340" cy="896" rx="44" ry="34"/></g>
+  <ellipse cx="460" cy="894" rx="56" ry="20" fill="#7C8F55"/>
+  <!-- pot with steam -->
+  <rect x="700" y="820" width="280" height="150" rx="18" fill="#F4ECDD"/>
+  <rect x="680" y="806" width="320" height="26" rx="13" fill="#E2D6BF"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity=".75">
+    <path d="M780 780 Q750 720 790 670 Q830 620 800 560"/>
+    <path d="M880 780 Q850 720 890 670 Q930 620 900 560"/>
+  </g>
+  <!-- bottles -->
+  <g>
+    <rect x="1040" y="770" width="70" height="200" rx="16" fill="#556B2F"/><rect x="1060" y="720" width="30" height="60" fill="#556B2F"/><rect x="1050" y="840" width="50" height="60" fill="#F4ECDD"/>
+  </g>
+  <rect width="1200" height="1500" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Olive & Ember",
+  "blogdescription": "Wood-fired Mediterranean kitchen"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/olive-and-ember-hero.jpg",
+   "alt": "A wood-fired oven glowing behind a table set with olives, bread and wine"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/olive-and-ember-about.jpg",
+   "alt": "The open kitchen with copper pans and bunches of herbs"
+  },
+  {
+   "id": "table",
+   "file": "demo/images/olive-and-ember-table.jpg",
+   "alt": "A long table under a pergola with lanterns at dusk"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Wood-fired Mediterranean kitchen</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Slow fire, good olive oil and a long table.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Seasonal plates from the coasts of Greece, Turkey and southern Italy, cooked over oak embers and meant for sharing.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A wood-fired oven glowing behind a table set with olives, bread and wine\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Plates we are known for.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Ember-roasted aubergine</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Charred whole, finished with tahini, pomegranate and toasted pine nuts.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Grilled octopus</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Slow-braised, then crisped over the coals with lemon and oregano.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Flatbread from the oven</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Baked to order and brushed with our own olive oil and za’atar.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Lamb shoulder for two</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Twelve hours in the cooling oven, served with herbs and yogurt.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "our-story",
+   "title": "Our story",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Our story</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Our story</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Olive &amp; Ember began as a summer supper club in a courtyard. Today it is a forty-seat restaurant built around one oak-fired oven.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"The open kitchen with copper pans and bunches of herbs\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">From the market to the fire.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Morning market</h3><!-- /wp:heading --><!-- wp:paragraph --><p>We buy fish, vegetables and herbs from the same growers every day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Lighting the oven</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Oak goes in at three; by six the embers are glowing.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Service</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Plates come out to share as they are ready, hot from the fire.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "menu",
+   "title": "Menu",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Tonight</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Menu</h1><!-- /wp:heading --><!-- wp:paragraph --><p>A short menu that changes with the market. Everything is cooked over oak embers and meant for sharing.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Small plates and big ones.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Olives, bread and oil · 7</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Warm flatbread, marinated olives and our estate olive oil.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Ember-roasted aubergine · 14</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Tahini, pomegranate, pine nuts and mint.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Grilled octopus · 22</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Lemon, oregano and fava purée.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Whole sea bream · 29</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Grilled on the bone with fennel and capers.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Lamb shoulder for two · 58</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Twelve-hour roast, yogurt, herbs and flatbread.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Honey and orange semolina cake · 9</h3><!-- /wp:heading --><!-- wp:paragraph --><p>With thick yogurt and pistachios.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "reservations",
+   "title": "Reservations",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Reservations</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Reservations</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Book a table for up to eight guests online. For larger groups and private dinners, write to us and we will plan it together.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Olive & Ember menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Menu",
+     "page": "menu"
+    },
+    {
+     "title": "Our story",
+     "page": "our-story"
+    },
+    {
+     "title": "Reservations",
+     "page": "reservations"
+    }
+   ]
+  },
+  {
+   "name": "Olive & Ember footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Menu",
+     "page": "menu"
+    },
+    {
+     "title": "Our story",
+     "page": "our-story"
+    },
+    {
+     "title": "Reservations",
+     "page": "reservations"
+    }
+   ]
+  }
+ ]
+}

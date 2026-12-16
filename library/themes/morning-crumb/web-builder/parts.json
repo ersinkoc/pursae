@@ -1,0 +1,1655 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_3j2tjpf",
+      "kind": "banner",
+      "name": "Announcement bar",
+      "hidden": false,
+      "content": {
+       "text": "Weekend brunch every Saturday and Sunday, 9 am to 2 pm",
+       "link": "Order a cake",
+       "linkHref": "/visit/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 0,
+       "titleSize": 16,
+       "hideOn": [],
+       "bg": "#3A2620"
+      }
+     },
+     {
+      "id": "s_cer94dv",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "M",
+       "brand": "Morning Crumb",
+       "primary": "Order a cake",
+       "tagline": "Bakery · Coffee · Brunch",
+       "hours": "Tue–Sun · 7:00 – 17:00",
+       "variant": "bistro",
+       "primaryHref": "/visit/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      }
+     },
+     {
+      "id": "s_amlbxse",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_29kr1n8",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "M",
+       "brand": "Morning Crumb",
+       "note": "© Morning Crumb · Baked fresh every morning",
+       "tagline": "A small bakery and café on the corner of Linden Street. Bread from 7 am, until it runs out.",
+       "address": "27 Linden Street\nOld Mill Quarter",
+       "hoursList": "Tuesday – Friday | 7:00 – 17:00\nSaturday – Sunday | 8:00 – 16:00\nMonday | Closed",
+       "email": "hello@morning-crumb.test",
+       "social": "instagram, facebook",
+       "visitTitle": "Find us",
+       "mapLink": "Get directions",
+       "hoursTitle": "Opening hours",
+       "contactTitle": "Say hello",
+       "phone": "+1 555 0127",
+       "variant": "hours",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#3A2620"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_h5f81z7",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Neighbourhood bakery & café",
+       "title": "Bread worth getting up for",
+       "accent": "and coffee to go with it.",
+       "body": "Slow-fermented sourdough, flaky pastries and cakes made by hand every morning on Linden Street. Stay for a cup or take a warm loaf home.",
+       "primary": "See what’s baked today",
+       "secondary": "Plan your visit",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "split-right",
+       "primaryHref": "/menu/",
+       "secondaryHref": "/visit/"
+      },
+      "items": [
+       {
+        "id": "i_8sohlrb",
+        "title": "Out of the oven at 7",
+        "text": ""
+       },
+       {
+        "id": "i_k1elier",
+        "title": "Weekend brunch",
+        "text": ""
+       },
+       {
+        "id": "i_f7vmtde",
+        "title": "Cakes to order",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F7EBD3"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_mdiqxg6",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "On the counter",
+       "title": "Baked this morning.",
+       "body": "Everything is made in the back of the shop, a few steps from where you order. When it is gone, it is gone.",
+       "image": "{{media:counter}}",
+       "variant": "image-list",
+       "primary": "See the full menu",
+       "primaryHref": "/menu/"
+      },
+      "items": [
+       {
+        "id": "i_uwxhdgw",
+        "title": "Country sourdough",
+        "text": "A 36-hour rise, a dark crackling crust and an open, tangy crumb.",
+        "icon": "flame"
+       },
+       {
+        "id": "i_w5oswod",
+        "title": "Butter croissants",
+        "text": "Laminated over two days with cultured butter. Plain, almond or chocolate.",
+        "icon": "sun"
+       },
+       {
+        "id": "i_wk3d9hr",
+        "title": "Cardamom buns",
+        "text": "Our Saturday favourite, knotted by hand and brushed with syrup.",
+        "icon": "heart"
+       },
+       {
+        "id": "i_7rl9jdr",
+        "title": "Coffee from the corner roaster",
+        "text": "Espresso, filter and oat flat whites from beans roasted two streets away.",
+        "icon": "coffee"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "grid": {
+       "gapX": 28,
+       "gapY": 28,
+       "iconSize": 36
+      }
+     },
+     {
+      "id": "s_mutosju",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Our bakery",
+       "title": "The ovens are warm before the street lights go off.",
+       "body": "Two bakers, one deck oven and a sourdough starter we have fed every day since we opened. We bake in small batches through the morning, so the shelves are full when you come in.",
+       "primary": "Meet the bakers",
+       "image": "{{media:about}}",
+       "imageSide": "left",
+       "variant": "overlap-card",
+       "primaryHref": "/our-bakery/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#F7EBD3"
+      }
+     },
+     {
+      "id": "s_wgzewmh",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "The almond croissant ruined every other croissant for me. I come for the bread on Saturdays and somehow always leave with a box of buns too.",
+       "author": "Hannah W.",
+       "role": "Regular since the first week",
+       "variant": "stars-card"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_hyp7dzo",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "A cake for your celebration?",
+       "body": "Birthday layer cakes, tarts and pastry boxes, made to order with three days’ notice.",
+       "primary": "Order a cake",
+       "secondary": "Call the bakery",
+       "variant": "card",
+       "primaryHref": "/visit/",
+       "secondaryHref": "tel:+15550127"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_zxy3kzj",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_rhb64pu",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_l9shc64",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_541kaip",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_skpn6y2",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_v3ii2u6",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_5qe2you",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_f4msg6v",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_7eezqyz",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_8uyb27f",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_09ed7gl",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_sf56cl9",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_zo8iu2o",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_2a6ucd5",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_xzjsc1b",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_k8n6yd6",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_x7ba6ij",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_7wdyhkr",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_dnw8b02",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_upknyv6",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_9g9we5i",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_xaz83sp",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_f0fvrbr",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_6jb55av",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_6b4vrd7",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_oov4w3y",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_dmm3gcp",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_zu9v9n3",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_410bivt",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_qlq0sw3",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_tltt96o",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_rskcac4",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_w6qz5pv",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_yjo1ckq",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_8wfwe5l",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_fyfywii",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_ivmejfw",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Only crumbs here",
+       "accent": "",
+       "body": "This page has sold out, or perhaps it was never baked.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_03bd3f5",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "The counter is still full.",
+       "body": "See what came out of the oven this morning, or find your way to the bakery.",
+       "primary": "See the menu",
+       "secondary": "Back to the home page",
+       "primaryHref": "/menu/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A14837"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "menu",
+   "slug": "menu",
+   "title": "Menu",
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_5ko3aqu",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Menu",
+       "accent": "",
+       "body": "Bread, pastries and cakes baked every morning, with coffee from a roaster down the street. The counter changes a little each day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_o1305xz",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Baked daily",
+       "title": "From the oven this morning.",
+       "body": "Prices are per piece or per loaf. Ask at the counter what has just come out.",
+       "variant": "minimal"
+      },
+      "items": [
+       {
+        "id": "i_69d11c0",
+        "title": "Country sourdough · 7",
+        "text": "Our everyday loaf, wheat and a little rye, 36 hours from mixing to oven.",
+        "icon": "flame"
+       },
+       {
+        "id": "i_4eqhtbz",
+        "title": "Seeded rye · 8",
+        "text": "Dense, dark and full of sunflower, flax and pumpkin seeds.",
+        "icon": "leaf"
+       },
+       {
+        "id": "i_njxpup0",
+        "title": "Butter croissant · 3.5",
+        "text": "Also almond (4.5) and pain au chocolat (4).",
+        "icon": "sun"
+       },
+       {
+        "id": "i_bpfzu5x",
+        "title": "Cardamom bun · 4",
+        "text": "Knotted by hand, brushed with syrup and pearl sugar.",
+        "icon": "heart"
+       },
+       {
+        "id": "i_najzi9p",
+        "title": "Seasonal fruit tart · 5",
+        "text": "Vanilla custard and whatever the market has: berries, plums or apples.",
+        "icon": "gift"
+       },
+       {
+        "id": "i_ya1c294",
+        "title": "Flat white · 4",
+        "text": "Espresso, filter coffee, chai and hot chocolate too; oat milk at no extra cost.",
+        "icon": "coffee"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F7EBD3"
+      },
+      "grid": {
+       "iconSize": 64,
+       "gapX": 40,
+       "gapY": 56
+      }
+     },
+     {
+      "id": "s_q29vk6d",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Weekend brunch, 9 am to 2 pm.",
+       "body": "Shakshuka with sourdough, French toast from yesterday’s brioche and our granola bowl. No bookings, a few tables, worth the short wait.",
+       "primary": "Plan your visit",
+       "secondary": "Order a cake",
+       "variant": "card",
+       "primaryHref": "/visit/",
+       "secondaryHref": "/visit/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "our-bakery",
+   "slug": "our-bakery",
+   "title": "Our bakery",
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_47tpddn",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Our bakery",
+       "accent": "",
+       "body": "Morning Crumb opened in an old corner shop on Linden Street with one oven and a jar of sourdough starter. We still bake everything in the room behind the counter.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_ktjzssp",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Our story",
+       "title": "A corner shop, an oven and a jar of starter.",
+       "body": "Mara and Tom met working night shifts in a city bakery and wanted somewhere they could bake for their own street. The old corner shop came with high windows and room for one deck oven. Five years on, the starter is the same and the queue on Saturdays is a little longer.",
+       "primary": "See the menu",
+       "image": "{{media:about}}",
+       "imageSide": "right",
+       "variant": "overlap-card",
+       "primaryHref": "/menu/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#F7EBD3"
+      }
+     },
+     {
+      "id": "s_1ojrh50",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "The bakers’ day",
+       "title": "From dough to counter.",
+       "variant": "zigzag"
+      },
+      "items": [
+       {
+        "id": "i_fa541rs",
+        "title": "4 am · Shaping",
+        "text": "Yesterday’s dough comes out of the cold room and is shaped by hand."
+       },
+       {
+        "id": "i_qwhfrs3",
+        "title": "6 am · Baking",
+        "text": "Loaves first, then croissants and buns while the oven is hottest."
+       },
+       {
+        "id": "i_jx4uoab",
+        "title": "7 am · Doors open",
+        "text": "The first bread is still warm when the first neighbours come in."
+       },
+       {
+        "id": "i_yfymgf2",
+        "title": "2 pm · Tomorrow’s dough",
+        "text": "We mix and fold for the next morning and feed the starter."
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": []
+      },
+      "grid": {
+       "gapY": 28
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "visit",
+   "slug": "visit",
+   "title": "Visit & cake orders",
+   "doc": {
+    "site": {
+     "brand": "#A14837",
+     "fontPair": "elegant",
+     "corners": "round",
+     "headingFont": "Fraunces",
+     "headingWeight": 600,
+     "bodyFont": "Figtree",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_sfms3rr",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Visit & cake orders",
+       "accent": "",
+       "body": "Find us at 27 Linden Street, Tuesday to Sunday. Cakes and pastry boxes can be ordered with three days’ notice.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFBF2"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_7s54lcx",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Visit & cake orders",
+       "title": "Order a cake or say hello.",
+       "body": "Tell us the date, how many people and what you have in mind. We reply within a day with ideas and a price.",
+       "primary": "Send my order",
+       "nameLabel": "Your name",
+       "emailLabel": "Email",
+       "messageLabel": "Cake, date and number of guests",
+       "address": "27 Linden Street, Old Mill Quarter",
+       "phone": "+1 555 0127",
+       "email": "hello@morning-crumb.test",
+       "hours": "Tue–Fri 7:00 – 17:00 · Sat–Sun 8:00 – 16:00",
+       "variant": "contact-list"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#F7EBD3"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

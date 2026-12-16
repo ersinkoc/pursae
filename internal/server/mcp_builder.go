@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"net/http"
+	"sort"
 	"strconv"
 	"strings"
 	"time"
@@ -234,6 +235,48 @@ func (d *wbDocJSON) marshal() map[string]any {
 	}
 	out["site"] = site
 	return out
+}
+
+// wbSectionRef is a section found at any depth: the section, and for a nested one the cell
+// (item map) holding it in "sub".
+type wbSectionRef struct {
+	sec  map[string]any
+	cell map[string]any // nil for a top-level section
+}
+
+// find is a section by id at any depth (sections in container cells, patch 0045), depth first.
+func (d *wbDocJSON) find(id string) (wbSectionRef, bool) {
+	var walk func(secs []any, depth int) (wbSectionRef, bool)
+	walk = func(secs []any, depth int) (wbSectionRef, bool) {
+		if depth > webbuilder.MaxDepth+1 {
+			return wbSectionRef{}, false
+		}
+		for _, x := range secs {
+			sec, _ := x.(map[string]any)
+			for _, y := range asList(sec["items"]) {
+				it, _ := y.(map[string]any)
+				sub, _ := it["sub"].(map[string]any)
+				if sub == nil {
+					continue
+				}
+				if sid, _ := sub["id"].(string); sid == id {
+					return wbSectionRef{sec: sub, cell: it}, true
+				}
+				if r, ok := walk([]any{sub}, depth+1); ok {
+					return r, true
+				}
+			}
+		}
+		return wbSectionRef{}, false
+	}
+	if i := d.index(id); i >= 0 {
+		return wbSectionRef{sec: d.Sections[i]}, true
+	}
+	top := make([]any, len(d.Sections))
+	for i, s := range d.Sections {
+		top[i] = s
+	}
+	return walk(top, 0)
 }
 
 func (d *wbDocJSON) index(id string) int {
@@ -624,6 +667,20 @@ func mcpWBCatalog(s *Server, c *gin.Context, args map[string]any) (any, error) {
 	cat["kinds"] = brief
 	cat["icons"] = fmt.Sprintf("%d icon names; featureIcons are the usual card icons", len(asList(cat["icons"])))
 	cat["guide"] = mcpBuilderGuide
+	// The site's global classes (patch 0049), applied per element with cls on update.
+	var classes []any
+	siteClasses := s.wbSiteClasses()
+	classIDs := make([]string, 0, len(siteClasses))
+	for id := range siteClasses {
+		classIDs = append(classIDs, id)
+	}
+	sort.Strings(classIDs)
+	for _, id := range classIDs {
+		classes = append(classes, map[string]any{"id": id, "name": siteClasses[id].Label})
+	}
+	if len(classes) > 0 {
+		cat["classes"] = classes
+	}
 	return cat, nil
 }
 
@@ -673,6 +730,14 @@ func mcpSectionBrief(sec map[string]any) map[string]any {
 	}
 	if c, ok := sec["content"].(map[string]any); ok {
 		o["content"] = c
+	}
+	// Local styles (patch 0043) so an agent sees what it set; usually small or absent.
+	if l, ok := sec["local"].(map[string]any); ok && len(l) > 0 {
+		o["local"] = l
+	}
+	// Global classes of the elements (patch 0049): class ids per element key.
+	if l, ok := sec["cls"].(map[string]any); ok && len(l) > 0 {
+		o["cls"] = l
 	}
 	var items []any
 	for _, x := range asList(sec["items"]) {
@@ -898,11 +963,16 @@ func mcpApplyOp(ctx context.Context, r *webbuilder.ServerRenderer, doc *wbDocJSO
 		insert(at, secs)
 		return warnings, nil
 	case "update":
-		i, err := find()
-		if err != nil {
+		// Any depth: a ready-made section in a container cell too (patch 0046).
+		if sid == "" {
+			return nil, errors.New("section_id is required")
+		}
+		ref, ok := doc.find(sid)
+		if !ok {
+			_, err := find()
 			return nil, err
 		}
-		sec := doc.Sections[i]
+		sec := ref.sec
 		if d := argStr(op, "design"); d != "" {
 			b, _ := json.Marshal(sec)
 			nb, err := r.ApplyDesignContext(ctx, b, d)
@@ -914,7 +984,7 @@ func mcpApplyOp(ctx context.Context, r *webbuilder.ServerRenderer, doc *wbDocJSO
 				return nil, err
 			}
 		}
-		for _, k := range []string{"content", "style", "bg", "grid", "box", "els"} {
+		for _, k := range []string{"content", "style", "bg", "grid", "box", "els", "local", "cls"} {
 			patch := argObj(op, k)
 			if patch == nil {
 				continue
@@ -969,13 +1039,67 @@ func mcpApplyOp(ctx context.Context, r *webbuilder.ServerRenderer, doc *wbDocJSO
 				return nil, fmt.Errorf("section %s has no item %q", sid, iid)
 			}
 		}
-		doc.Sections[i] = sec
+		if ref.cell != nil {
+			ref.cell["sub"] = sec
+		} else {
+			doc.Sections[doc.index(sid)] = sec
+		}
 	case "remove":
+		// A nested section leaves its cell empty (patch 0046).
+		if ref, ok := doc.find(sid); ok && ref.cell != nil {
+			delete(ref.cell, "sub")
+			ref.cell["title"] = ""
+			ref.cell["text"] = ""
+			return nil, nil
+		}
 		i, err := find()
 		if err != nil {
 			return nil, err
 		}
 		doc.Sections = append(doc.Sections[:i], doc.Sections[i+1:]...)
+	case "nest":
+		// A section into an empty cell of a container (patch 0046): section_id is the container,
+		// item_id the cell, section the spec (a ready-made kind or a layout).
+		ref, ok := doc.find(sid)
+		if !ok {
+			_, err := find()
+			return nil, err
+		}
+		if k, _ := ref.sec["kind"].(string); k != "layout" {
+			return nil, fmt.Errorf("section %s is a %s, not a container (layout)", sid, k)
+		}
+		iid := argStr(op, "item_id")
+		var cell map[string]any
+		for _, y := range asList(ref.sec["items"]) {
+			it, _ := y.(map[string]any)
+			if it["id"] == iid {
+				cell = it
+			}
+		}
+		if cell == nil {
+			return nil, fmt.Errorf("container %s has no cell %q", sid, iid)
+		}
+		if t, _ := cell["title"].(string); t != "" {
+			return nil, fmt.Errorf("cell %s is not empty (%s); remove its content first", iid, t)
+		}
+		sp := argObj(op, "section")
+		if sp == nil {
+			return nil, errors.New("section (a spec) is required")
+		}
+		if k, _ := sp["kind"].(string); k == "nav" || k == "footer" || k == "code" || k == "html" {
+			return nil, fmt.Errorf("a %s section cannot go in a cell", k)
+		}
+		secs, warnings, _, err := mcpCreateSections(ctx, r, []any{sp}, "")
+		if err != nil {
+			return nil, err
+		}
+		if len(secs) != 1 {
+			return nil, errors.New("section must make exactly one section")
+		}
+		cell["title"] = "layout"
+		cell["text"] = ""
+		cell["sub"] = secs[0]
+		return warnings, nil
 	case "move":
 		i, err := find()
 		if err != nil {
@@ -1007,7 +1131,7 @@ func mcpApplyOp(ctx context.Context, r *webbuilder.ServerRenderer, doc *wbDocJSO
 		_ = json.Unmarshal(fresh, &m)
 		insert(i+1, []map[string]any{m})
 	default:
-		return nil, errors.New("op must be add, update, remove, move or duplicate")
+		return nil, errors.New("op must be add, update, remove, move, duplicate or nest")
 	}
 	return nil, nil
 }
@@ -1038,15 +1162,20 @@ func mcpClearIDs(sec map[string]any) {
 			it["parent"] = ren[p]
 		}
 	}
-	if els, ok := sec["els"].(map[string]any); ok {
+	// Element keys of els, local (patch 0043) and cls (patch 0049) follow the renamed items.
+	for _, field := range []string{"els", "local", "cls"} {
+		m, ok := sec[field].(map[string]any)
+		if !ok {
+			continue
+		}
 		next := map[string]any{}
-		for k, v := range els {
+		for k, v := range m {
 			for old, nid := range ren {
 				k = strings.Replace(k, "items."+old+".", "items."+nid+".", 1)
 			}
 			next[k] = v
 		}
-		sec["els"] = next
+		sec[field] = next
 	}
 }
 
@@ -1143,18 +1272,6 @@ func mcpWBImportThemeKit(s *Server, c *gin.Context, args map[string]any) (any, e
 		Pages     []item `json:"pages"`
 	}
 	base := "/web-builder/v2/themes/" + slug
-	// A classic theme kept 1:1 (web_builder_site) goes through the HTML site import: its analysis
-	// page shows what will be created and imports on the user's confirmation.
-	if lt := s.libraryTheme(c.Request.Context(), slug); lt != nil && lt.Manifest.WebBuilderSite != "" {
-		var st struct {
-			URL string `json:"url"`
-		}
-		if err := s.mcpREST(c, http.MethodPost, base+"/site", nil, &st); err != nil {
-			return nil, err
-		}
-		return map[string]any{"slug": slug, "site": true, "import_url": st.URL,
-			"next": "This theme is an exact copy of a classic theme. Open import_url in a browser and confirm the import there; it creates the pages, the header and footer templates and the menu."}, nil
-	}
 	if err := s.mcpREST(c, http.MethodPost, base+"/import", map[string]any{"mode": mode, "pages": pages}, &imp); err != nil {
 		return nil, err
 	}
@@ -1232,7 +1349,7 @@ func mcpBuilderTools() []*mcpTool {
 		"status": statusProp, "front_page": flag("Also make this page the site's front page."),
 	})
 	ops := map[string]any{"type": "array", "items": map[string]any{"type": "object"},
-		"description": "Operations in order. {op: add, section: spec | sections: [spec] | html, before?|after?: section id, index?}; {op: update, section_id, content?, items?, item_updates?: [{id, title?, text?, icon?, href?}], style?, bg?, grid?, box?, els?, name?, hidden?, design?} (objects are merged; null removes a key); {op: remove, section_id}; {op: move, section_id, before?|after?|index?}; {op: duplicate, section_id}."}
+		"description": "Operations in order. {op: add, section: spec | sections: [spec] | html, before?|after?: section id, index?}; {op: update, section_id, content?, items?, item_updates?: [{id, title?, text?, icon?, href?}], style?, bg?, grid?, box?, els?, local?, name?, hidden?, design?} (objects are merged; null removes a key; local: per element key of els, {v: [{bp: ''|tablet|mobile, st: ''|hover|focus|focus-visible|active, p: {css-property: value}}]}, raw CSS per device and state, e.g. local: {title: {v: [{bp: 'mobile', st: '', p: {'font-size': '32px'}}]}}; cls: per element key the site's global class ids, e.g. cls: {title: ['c_btn01']}, from web_builder_catalog classes); {op: remove, section_id}; {op: move, section_id, before?|after?|index?}; {op: duplicate, section_id}; {op: nest, section_id: a container (layout), item_id: one of its empty cells, section: spec} puts a ready-made section (hero, features, steps, media, quote, faq, cta, text, image, form) or an inner layout in that cell. update and remove reach sections in cells too (get_page lists them under items[].sub); move and duplicate are for top-level sections."}
 	run := func(f mcpRun) mcpRun { return f }
 	return []*mcpTool{
 		{Name: "web_builder_catalog", Desc: "What Pursae Web Builder can draw: section kinds with fields and ready-made designs, palettes, fonts, corners, icons, plus a short authoring guide. Read it before building pages; pass kind for one kind's full detail (fields, design extras, defaults).",
@@ -1294,7 +1411,7 @@ func mcpBuilderTools() []*mcpTool {
 			Method: http.MethodPost, Path: "/web-builder/v2/templates", Props: map[string]any{"type": str("Template type."), "title": str("Title (default: the type's label)."), "starter": str("Starter design (optional)."), "postType": str("Custom post type (single only).")}, Required: []string{"type"}},
 		{Name: "web_builder_set_template_conditions", Desc: "Set where a Theme Builder template applies. conditions are rule strings \"<include|exclude>/<scope>\": include/general (every view), include/singular/page, include/singular/post, include/archive, include/archive/category/12, include/singular/front_page, exclude/singular/page/42, include/404 … (most specific wins; priority −100…100 breaks ties). New header and footer templates already apply to the whole site.",
 			Method: http.MethodPut, Path: "/web-builder/v2/templates/{id}/conditions", Props: map[string]any{"id": num("Template ID."), "conditions": strList("Rules, e.g. [\"include/general\"]."), "priority": num("Priority (default 0).")}, Required: []string{"id", "conditions"}},
-		{Name: "web_builder_list_theme_kits", Desc: "List the ready-made full-site themes of the theme library (header, footer, page templates, demo pages, menus). site: true marks an exact copy of a classic theme, imported through the HTML site import in a browser.",
+		{Name: "web_builder_list_theme_kits", Desc: "List the ready-made full-site themes of the theme library (header, footer, page templates, demo pages, menus).",
 			Method: http.MethodGet, Path: "/web-builder/v2/themes"},
 		{Name: "web_builder_import_theme_kit", Desc: "Import a full-site theme kit from the theme library and publish it: Theme Builder templates, demo pages and menus. mode replace (default) makes its templates live; keep saves them as drafts.",
 			Path: "/web-builder/v2/themes/x/import", Props: map[string]any{"slug": str("Theme kit slug (web_builder_list_theme_kits)."), "mode": str("replace or keep."), "pages": flag("Also import the demo pages (default true).")},

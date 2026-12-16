@@ -15,6 +15,7 @@ import { t } from './i18n'
 /** The part type's name in the editor's language (the server sends the English label). */
 function partLabel(p: SitePart): string {
   const labels: Record<string, () => string> = {
+    layout: () => t('Site Layout'),
     header: () => t('Header'),
     footer: () => t('Footer'),
     'front-page': () => t('Front Page'),

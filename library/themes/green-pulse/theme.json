@@ -1,7 +1,7 @@
 {
   "slug": "green-pulse",
   "name": "Green Pulse",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A climate and environmental news magazine: a live-pulse ticker over a deep forest header, bold Epilogue headlines, electric lime highlights, a magazine grid that leads with the top story, data callouts with huge numbers, numbered action guides, campaign bands, a newsletter signup and an optional dark mode.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -29,7 +29,6 @@
   "category": "environment",
   "style": "Climate news magazine, deep forest and electric lime, data callouts",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

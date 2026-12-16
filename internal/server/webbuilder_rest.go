@@ -98,6 +98,7 @@ func (s *Server) registerWebBuilderREST() {
 	reg(`/web-builder/v2/prefs`, map[string]restHandler{http.MethodGet: s.wbRESTPrefs, http.MethodPut: s.wbRESTPrefsSave}, true)
 	reg(`/web-builder/v2/fonts/css2`, map[string]restHandler{http.MethodGet: s.wbRESTFontsCSS}, false) // a stylesheet: nonce in ?_wpnonce=
 	reg(`/web-builder/v2/site-settings`, map[string]restHandler{http.MethodGet: s.wbRESTSiteSettings, http.MethodPut: s.wbRESTSiteSettingsSave}, true)
+	reg(`/web-builder/v2/classes`, map[string]restHandler{http.MethodGet: s.wbRESTClasses, http.MethodPut: s.wbRESTClassesSave}, true)
 	reg(`/web-builder/v2/outdated`, map[string]restHandler{http.MethodGet: s.wbRESTOutdated}, true)
 	// Widgets of Wasm plugins (plugins_ui.go)
 	reg(`/web-builder/v2/plugin-widgets`, map[string]restHandler{http.MethodGet: s.wbPluginWidgets}, true)
@@ -299,6 +300,17 @@ func wbPage(raw json.RawMessage) (webbuilder.PageSettings, json.RawMessage) {
 	ps.Description = wbClip(strings.TrimSpace(ps.Description), wbDescriptionMax)
 	if _, ok := obj["indexable"]; !ok {
 		ps.Indexable = true // a page is indexable unless it says otherwise
+	}
+	// layout, header and footer: unknown values are dropped (the page then follows the defaults).
+	if !webbuilder.ValidPageLayout(ps.Layout) {
+		ps.Layout = ""
+		delete(obj, "layout")
+	}
+	for k, v := range map[string]*string{"header": &ps.Header, "footer": &ps.Footer} {
+		if _, ok := obj[k]; ok && (*v == "" || !webbuilder.ValidPagePart(*v)) {
+			*v = ""
+			delete(obj, k)
+		}
 	}
 	return ps, wbPageMerge(obj, ps)
 }

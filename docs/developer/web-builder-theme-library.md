@@ -23,8 +23,9 @@ There are two ways in, with the same gallery and the same import:
 
 Pick a theme, read what it contains and press **Import theme**. One import creates:
 
-- the Theme Builder [templates](web-builder-theme-builder.md): Header, Footer, Front Page, Single Post, Single
-  Page, Archive, Search Results and 404 Page, each with display conditions;
+- the Theme Builder [templates](web-builder-theme-builder.md): a Site Layout (the header and the footer
+  around every page, contract §11.13), Front Page, Single Post, Single Page, Archive, Search Results and 404
+  Page, each with display conditions;
 - the theme's demo pages (for example "Our promise" and "Contact"), published, plus their images in the Media
   Library;
 - the theme's menus, assigned to the Primary and Footer menu locations of Hello Pursae.
@@ -33,7 +34,7 @@ When the site already has published templates of the same types, the dialog asks
 
 | Choice | Result |
 |--------|--------|
-| **Replace them** | the theme's templates go live; yours are *disabled* (drafts, never deleted) and stay in the Theme Builder |
+| **Replace them** | the theme's templates go live; yours are *disabled* (drafts, never deleted) and stay in the Theme Builder. A theme's Site Layout also disables your published Header and Footer templates, since it draws both regions |
 | **Keep both** | the theme's templates are saved as drafts; nothing changes on the site until you publish them (no menus) |
 
 Your posts, pages, categories, users and settings are never touched. Importing the same theme again is
@@ -68,33 +69,6 @@ publishes each doc with `serverRender` (the editor's renderer inside the server,
 images, store, imported`) and `existing`, the number of published templates per type. All three routes need
 the `X-WB-Api` handshake and the nonce like the other routes.
 
-## Classic themes as sites
-
-A classic library theme can be offered in the builder's Theme Library as an exact copy of itself: its
-package carries `"web_builder_site": "web-builder/site"`, a folder of its pages rendered with its demo content
-(`index.html`, `<page>/index.html`, `<posts page>/<post>/index.html`, `404.html`). The card shows a `1:1`
-badge (`site: true` in `GET themes`). Its import is `POST /web-builder/v2/themes/{slug}/site`
-(`webbuilder_themesite.go`; edit_theme_options, edit_pages, publish_pages and unfiltered_html): the server
-zips the pages with the package's files (`/_theme/<path in the package>`) and the files of core and the
-built-in plugins the pages link (`/_core/<URL path>`, read from the server's own copy), stages the zip as an upload of the HTML site import and answers
-`{url}`, the import's analysis step. The editor opens it; the user confirms there, and the site import does
-the rest exactly as for an uploaded site: code sections that keep the theme's markup, CSS, fonts and
-scripts, header and footer templates (the WordPress menu's current-page classes become an active-link
-rule), the header menu as a Pursae menu, the 404 template, a design kit named after the theme, and
-"Remove this import". The classic theme itself is not touched.
-
-`tools/themesite/build.sh <pursae binary> <slug>…` makes the folder: a fresh SQLite site per theme, the
-theme active and its demo imported, posts under the posts page's address, every page, post and the 404
-page saved with `crawl.mjs` (the site's URL dropped). Image sizes in `srcset` point to
-`/_theme/demo/<image>-WxH.<ext>` beside the package's original; the package holds the originals only, and
-the import makes each size from its original with the media pipeline, the same way the classic theme's
-demo import made it, so the browser picks the same file and the pages draw the same pixels. It sets
-`web_builder_site` in `theme.json` and, the first time, raises the minor version. Run it again after
-changing a theme.
-
-The MCP tool `web_builder_import_theme_kit` does not import these themes itself: it stages the import and
-returns `import_url`, which the user opens in a browser to confirm.
-
 ## Making a library theme importable
 
 Add `"web_builder": "web-builder/parts.json"` to the package's `theme.json` and ship that file
@@ -104,7 +78,7 @@ Add `"web_builder": "web-builder/parts.json"` to the package's `theme.json` and 
 {
   "format": "web-builder-theme", "version": 1,
   "templates": [
-    {"key": "header", "type": "header", "title": "Header", "conditions": ["include/general"], "priority": 0, "doc": {"site": {}, "sections": []}}
+    {"key": "layout", "type": "layout", "title": "Site layout", "conditions": ["include/general"], "priority": 0, "doc": {"site": {}, "sections": []}}
   ],
   "pages": [
     {"key": "about", "slug": "about", "title": "Our promise", "doc": {}, "page": {"layout": "site"}}
@@ -117,11 +91,38 @@ Add `"web_builder": "web-builder/parts.json"` to the package's `theme.json` and 
 - Menus and images come from the package's `demo/demo.json` (`menus` for locations `primary` / `footer`, `media`):
   the market's demo import and the builder import share them.
 - `type` is any template type except `single`; `key` is `a-z0-9-` and unique; conditions follow contract §11.3.
+- Ship the header and footer as one `layout` template: the header's sections, one `slot` section (where the
+  page goes), then the footer's. While a site-wide layout is live the editor's Site parts list shows it in place
+  of Header and Footer, and activation does not add ready-made ones beside it.
 - Bind the header and footer to the menus (`menu: "primary"`, `logoSource: "site"`) and use the dynamic widgets
   and loops for content, so one theme fits any site.
-- The three store themes (Kite & Crayon, Good Boy Supply, Fernwood) are generated with the editor's own
+- The five builder themes (Kite & Crayon, Good Boy Supply, Fernwood, Guild Hall, Study Circle) are generated with the editor's own
   factories: `cd builder && npm run gen:themes` rewrites `library/themes/<slug>/web-builder/parts.json`.
   Bump the theme's `version` when you change the file.
+- The ten site themes (Olive & Ember, Morning Crumb, Harbor & Vale Law, Clearwater Dental, Northbound Studio,
+  Still Frame, Summit Week, Quiet Mat, Atelier Line, Taskline) are written whole from data: one spec per theme in
+  `builder/test/gen/sitethemes/<slug>.ts` (palette, fonts, the design of every section, the copy, the demo
+  pages and menus) and `builder/test/gen/sitethemes.gen.ts` makes the package: `theme.json`, the classic
+  templates and `style.css` with the self-hosted fonts, `demo/demo.json`, `readme.md` and
+  `web-builder/parts.json`. `SITE_THEME=<slug> npm run gen:themes` writes one theme.
+  - The pictures are original SVG drawings in `sitethemes/art/<slug>/<id>.svg`;
+    `node test/gen/sitethemes/render-art.mjs <slug>` renders them to `demo/images/<slug>-<id>.jpg`.
+  - The generator fails when a field still holds the design library's sample (remote photos, placeholder
+    names), when a `{{media:…}}` names no picture of the theme, and when the slug is a theme the repository
+    already has. Fields the chosen design does not show are left out of the package.
+  - `assets/screenshot.png` is the front page after a real import: import the theme on a local site, then
+    `node test/gen/sitethemes/shoot.mjs <slug> <site URL>`.
+  - A new theme is listed in `library/embed.go`.
+- The quality gate. The generators refuse a palette whose text does not read (WCAG AA, 4.5:1) with the
+  colours the builder actually uses: grey secondary text on the light bands, 82% white on the brand band,
+  the brand colour as eyebrow and link text. Every page opens with a hero, the only section that writes an h1.
+  On a live local site, `test/gen/sitethemes/audit.mjs` imports each theme and opens its front page, the
+  pages its menu links, a search and a missing page at 1280 and 390 pixels wide. It reports text contrast
+  against the colour behind it, pictures that do not load or have no alt, links, buttons and form fields
+  without a name, the h1, a page wider than the screen, empty sections, the design library's sample text,
+  console errors and failed requests, and fails on any of them (a skipped heading level is a warning):
+  `WB_LOGIN_CMD='wpgo user login-link admin' node test/gen/sitethemes/audit.mjs http://localhost:8080 /tmp/audit fernwood …`.
+  Turn Pursae Forum on first for the forum themes: their menus link the forum.
 
 The package validator checks the manifest key (a `.json` file under `web-builder/`); the parts file is checked
 when the theme is listed in the editor, and a theme whose file is invalid shows its error on its card.

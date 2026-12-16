@@ -41,7 +41,16 @@
     "0039-carousel.patch": "b06e830337041e95c31a6712ef7a626635afc6347125b482e5095283def90c18",
     "0040-custom-fonts.patch": "2f99a66b68794147b52502c970725ec54832bb892086e1048e7ef0bf0e3fe135",
     "0041-library-designs.patch": "d78a3fc0d2b946ead682e5bea8a73ab19943b72aefccad1387a998cd838f04d1",
-    "0042-restored-draft-publish.patch": "4c5abc0dd031c44833e4069565a0e5e39750b71e565cbd1bafe6752e49bfa776"
+    "0042-restored-draft-publish.patch": "4c5abc0dd031c44833e4069565a0e5e39750b71e565cbd1bafe6752e49bfa776",
+    "0043-native-local-styles.patch": "79946dffe4fc369c93e03c9fa329a25001d1d1dc9ad4408ab24b87ba54ed0e3e",
+    "0044-local-styles-panel.patch": "e0342b25941b79406d4de3ff8be9fdfe876aa735ee33a4270307f97c9f01bacb",
+    "0045-nested-widgets.patch": "c2162db11fc38b857c8bf8b8233c8f48dc58f66c2465b5c97e5bf498d4a96161",
+    "0046-nested-designs.patch": "a73ef453de0ab82e3cdb90c3f8770303d4216525cb553e78dac91333153d9201",
+    "0047-page-header-footer.patch": "64408e812a70093b4ed35a8530d1ce31038e32c30df0287eed096fefdb35a4b5",
+    "0048-site-layout.patch": "8d0863c6ae4db42ca0838ff79ccb2b6e9a7743402999e196ef1b46edd9eead75",
+    "0049-global-classes.patch": "06318f979f256ce4cb8f460ee19e45ba9703c348f2eab49ab48e965bc1c4ae50",
+    "0050-theme-quality.patch": "8e8f874e5351ab80cbbe0bebc784798069dc8f2689c5ab65aeb5c2d14235311e",
+    "0051-canvas-zoom-multiselect.patch": "a022fa5b1c1e7e15047cd56a436464c65e468abb790ca4e6033e4a7224072153"
   },
   "apiVersion": 2,
   "rendererVersion": 1

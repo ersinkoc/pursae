@@ -1,0 +1,1651 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_ecah8ux",
+      "kind": "banner",
+      "name": "Announcement bar",
+      "hidden": false,
+      "content": {
+       "text": "Open Tuesday to Sunday from 5 pm · walk-ins welcome at the bar",
+       "link": "Book a table",
+       "linkHref": "/reservations/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 0,
+       "titleSize": 16,
+       "hideOn": [],
+       "bg": "#26301D"
+      }
+     },
+     {
+      "id": "s_66lbo8s",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "O",
+       "brand": "Olive & Ember",
+       "primary": "Book a table",
+       "variant": "centered-logo",
+       "primaryHref": "/reservations/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      }
+     },
+     {
+      "id": "s_9g5yv2p",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_zlg2luu",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "O",
+       "brand": "Olive & Ember",
+       "note": "© Olive & Ember · 14 Harbour Lane · Open Tuesday to Sunday, 5 pm to 11 pm",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#26301D"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_xz4cfoe",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Wood-fired Mediterranean kitchen",
+       "title": "Slow fire, good olive oil",
+       "accent": "and a long table.",
+       "body": "Seasonal plates from the coasts of Greece, Turkey and southern Italy, cooked over oak embers and meant for sharing.",
+       "primary": "Book a table",
+       "secondary": "See the menu",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "split-left",
+       "primaryHref": "/reservations/",
+       "secondaryHref": "/menu/"
+      },
+      "items": [
+       {
+        "id": "i_smmzlv8",
+        "title": "Oak-fired oven",
+        "text": ""
+       },
+       {
+        "id": "i_tt2lg8v",
+        "title": "Natural wines",
+        "text": ""
+       },
+       {
+        "id": "i_tkvvzdo",
+        "title": "Terrace seating",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F1EADB"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_ziuzf4b",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "From the menu",
+       "title": "Plates we are known for.",
+       "body": "The menu follows the market. These stay all year because our guests would not let us take them off.",
+       "variant": "icon-list"
+      },
+      "items": [
+       {
+        "id": "i_1ddzowu",
+        "title": "Ember-roasted aubergine",
+        "text": "Charred whole, finished with tahini, pomegranate and toasted pine nuts.",
+        "icon": "flame"
+       },
+       {
+        "id": "i_yxa6dvm",
+        "title": "Grilled octopus",
+        "text": "Slow-braised, then crisped over the coals with lemon and oregano.",
+        "icon": "droplet"
+       },
+       {
+        "id": "i_iog81np",
+        "title": "Flatbread from the oven",
+        "text": "Baked to order and brushed with our own olive oil and za’atar.",
+        "icon": "sun"
+       },
+       {
+        "id": "i_s9j6og1",
+        "title": "Lamb shoulder for two",
+        "text": "Twelve hours in the cooling oven, served with herbs and yogurt.",
+        "icon": "utensils"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "grid": {
+       "gapX": 56,
+       "gapY": 0
+      }
+     },
+     {
+      "id": "s_ucymffs",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Our kitchen",
+       "title": "Cooked over fire, the way it was always done.",
+       "body": "Every evening we light the oven with oak at three o’clock. By service the embers are ready, and everything from bread to fish passes over them. No gas, no shortcuts, a lot of olive oil.",
+       "primary": "Our story",
+       "image": "{{media:about}}",
+       "imageSide": "right",
+       "variant": "arch",
+       "primaryHref": "/our-story/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#F1EADB"
+      }
+     },
+     {
+      "id": "s_63ses7t",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "The aubergine alone is worth the trip. We sat on the terrace until they turned the lanterns off, and nobody wanted to leave.",
+       "author": "Selin A.",
+       "role": "Dinner guest, July",
+       "variant": "pull-quote"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_x9t6on3",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Gather around our long table.",
+       "body": "Private dinners for 10 to 24 guests, with a set menu from the fire and wines chosen with you.",
+       "primary": "Plan a private dinner",
+       "secondary": "Call us",
+       "image": "{{media:table}}",
+       "variant": "image",
+       "primaryHref": "/reservations/",
+       "secondaryHref": "tel:+15550144"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 96,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#26301D"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_xalqso5",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_kqcwbxv",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_woy5zbx",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_w94eg8a",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_ke0s6ta",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_6jm34ap",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_a98irtt",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_jhy8xrm",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_u3kg9jj",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_ai8ua77",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_gwd5j8o",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_tntacv1",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_j6lrk7p",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_0sfhgu4",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_vr0651p",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_wl7k885",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_nzbgcvo",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_5c37axo",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_fq3nfim",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_gaxqcmz",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_3ggwb67",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_h9h0g1h",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_i0zrm79",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_suynf4e",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_n9fb2k1",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_quji8t5",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_s5nuzri",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_sf8xolg",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_t7q47o9",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_lb2g550",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_r2ur8kb",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_hg1hpe2",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_1nk8wv5",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_it0ed5y",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_uo6v0bv",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_n48ys07",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_6kd04yy",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "This table is empty",
+       "accent": "",
+       "body": "The page you were looking for is not on the menu any more.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_776yx4o",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Still hungry?",
+       "body": "The menu and the booking form are one click away.",
+       "primary": "See the menu",
+       "secondary": "Back to the home page",
+       "primaryHref": "/menu/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A34525"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "our-story",
+   "slug": "our-story",
+   "title": "Our story",
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_033i97w",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Our story",
+       "accent": "",
+       "body": "Olive & Ember began as a summer supper club in a courtyard. Today it is a forty-seat restaurant built around one oak-fired oven.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_5c01ji9",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Our story",
+       "title": "A supper club that never went home.",
+       "body": "We started with twelve guests, one borrowed oven and recipes from our grandmothers on both sides of the Aegean. The guests kept coming back, so we found a room, built a bigger oven and kept the long table.",
+       "primary": "",
+       "image": "{{media:about}}",
+       "imageSide": "left",
+       "variant": "arch"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#F1EADB"
+      }
+     },
+     {
+      "id": "s_1mdkm6z",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "How a day goes",
+       "title": "From the market to the fire.",
+       "variant": "timeline-h"
+      },
+      "items": [
+       {
+        "id": "i_sxepp16",
+        "title": "Morning market",
+        "text": "We buy fish, vegetables and herbs from the same growers every day."
+       },
+       {
+        "id": "i_fil42qe",
+        "title": "Lighting the oven",
+        "text": "Oak goes in at three; by six the embers are glowing."
+       },
+       {
+        "id": "i_x0udj6w",
+        "title": "Service",
+        "text": "Plates come out to share as they are ready, hot from the fire."
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": []
+      },
+      "grid": {
+       "gapX": 40,
+       "gapY": 48
+      }
+     },
+     {
+      "id": "s_67gdgv9",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Come and eat with us.",
+       "body": "Book online or call; we keep the bar for walk-ins.",
+       "primary": "Book a table",
+       "secondary": "See the menu",
+       "primaryHref": "/reservations/",
+       "secondaryHref": "/menu/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A34525"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "menu",
+   "slug": "menu",
+   "title": "Menu",
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_aiho1ys",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Menu",
+       "accent": "",
+       "body": "A short menu that changes with the market. Everything is cooked over oak embers and meant for sharing.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_xm9k7hp",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Tonight",
+       "title": "Small plates and big ones.",
+       "body": "Order two or three plates each and let them come as they are ready.",
+       "variant": "icon-list"
+      },
+      "items": [
+       {
+        "id": "i_4sjplxb",
+        "title": "Olives, bread and oil · 7",
+        "text": "Warm flatbread, marinated olives and our estate olive oil.",
+        "icon": "sun"
+       },
+       {
+        "id": "i_r2nelrn",
+        "title": "Ember-roasted aubergine · 14",
+        "text": "Tahini, pomegranate, pine nuts and mint.",
+        "icon": "flame"
+       },
+       {
+        "id": "i_163sjsg",
+        "title": "Grilled octopus · 22",
+        "text": "Lemon, oregano and fava purée.",
+        "icon": "droplet"
+       },
+       {
+        "id": "i_yf334lr",
+        "title": "Whole sea bream · 29",
+        "text": "Grilled on the bone with fennel and capers.",
+        "icon": "utensils"
+       },
+       {
+        "id": "i_307j4nt",
+        "title": "Lamb shoulder for two · 58",
+        "text": "Twelve-hour roast, yogurt, herbs and flatbread.",
+        "icon": "flame"
+       },
+       {
+        "id": "i_119h2iz",
+        "title": "Honey and orange semolina cake · 9",
+        "text": "With thick yogurt and pistachios.",
+        "icon": "heart"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F1EADB"
+      },
+      "grid": {
+       "gapX": 56,
+       "gapY": 0
+      }
+     },
+     {
+      "id": "s_sotdqcz",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "Order the flatbread twice. You will want the second one for the last of the sauces.",
+       "author": "Our head chef",
+       "role": "Advice to first-timers",
+       "variant": "pull-quote"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "reservations",
+   "slug": "reservations",
+   "title": "Reservations",
+   "doc": {
+    "site": {
+     "brand": "#A34525",
+     "fontPair": "elegant",
+     "corners": "soft",
+     "headingFont": "Cormorant",
+     "headingWeight": 600,
+     "bodyFont": "Work Sans",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_5to2dsh",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Reservations",
+       "accent": "",
+       "body": "Book a table for up to eight guests online. For larger groups and private dinners, write to us and we will plan it together.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FBF7F0"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_gfapedk",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Reservations",
+       "title": "Book a table.",
+       "body": "Tables for up to eight guests. We hold a table for fifteen minutes; call us if you are running late.",
+       "primary": "Request a table",
+       "nameLabel": "Your name",
+       "emailLabel": "Email",
+       "dateLabel": "Date",
+       "timeLabel": "Time",
+       "hours": "Tuesday to Sunday, 5 pm to 11 pm",
+       "phone": "+1 555 0144",
+       "variant": "booking"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#F1EADB"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

@@ -48,6 +48,7 @@ export interface SaveResult {
 /** The type's label (TEMPLATE_TYPE_LABELS) in the editor's language. */
 export function typeLabel(type: TemplateType): string {
   const labels: Record<TemplateType, string> = {
+    layout: t('Site Layout'),
     header: t('Header'),
     footer: t('Footer'),
     'single-post': t('Single Post'),

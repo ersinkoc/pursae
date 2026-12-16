@@ -1,0 +1,1684 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_t62uqwr",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "A",
+       "brand": "Atelier Line",
+       "primary": "Start a project",
+       "variant": "boxed",
+       "primaryHref": "/contact/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      }
+     },
+     {
+      "id": "s_0q2hp8j",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_mxe821c",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "A",
+       "brand": "Atelier Line",
+       "note": "© Atelier Line · 9 Foundry Yard, Studio 3 · Architecture and interiors",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#24262A"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_bm9dtk0",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Architecture and interiors",
+       "title": "Calm buildings,",
+       "accent": "drawn with care.",
+       "body": "We design houses, renovations and small commercial spaces where light, proportion and good materials do most of the work.",
+       "primary": "See our projects",
+       "secondary": "Talk to the studio",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "issue": "Studio practice · since 2012",
+       "variant": "editorial",
+       "primaryHref": "/projects/",
+       "secondaryHref": "/contact/"
+      },
+      "items": [
+       {
+        "id": "i_breztcl",
+        "title": "New houses",
+        "text": ""
+       },
+       {
+        "id": "i_vt0aam7",
+        "title": "Renovations",
+        "text": ""
+       },
+       {
+        "id": "i_m94lyvh",
+        "title": "Interiors",
+        "text": ""
+       }
+      ],
+      "style": {
+       "palette": "sand",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": []
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_c1s6dis",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "What we do",
+       "title": "Six kinds of work, one way of drawing.",
+       "body": "Every project gets the same attention, whether it is a whole house or one well-made room.",
+       "variant": "divided"
+      },
+      "items": [
+       {
+        "id": "i_jf5k819",
+        "title": "New houses",
+        "text": "Private homes from the first site visit to the handover of the keys.",
+        "icon": "home"
+       },
+       {
+        "id": "i_gwcljew",
+        "title": "Renovations and extensions",
+        "text": "Older buildings opened up to light, with their character kept intact.",
+        "icon": "hammer"
+       },
+       {
+        "id": "i_ns0llmv",
+        "title": "Interior design",
+        "text": "Joinery, lighting and materials chosen together, down to the door handles.",
+        "icon": "layers"
+       },
+       {
+        "id": "i_n3xnf2v",
+        "title": "Small commercial spaces",
+        "text": "Cafés, shops and studios that work hard and still feel quiet.",
+        "icon": "store"
+       },
+       {
+        "id": "i_d9tmdhw",
+        "title": "Furniture and joinery",
+        "text": "Built-in shelves, kitchens and tables drawn for the room they stand in.",
+        "icon": "pen"
+       },
+       {
+        "id": "i_2av295z",
+        "title": "Planning and permits",
+        "text": "Drawings, applications and talks with the council, handled for you.",
+        "icon": "file"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#E7E4DD"
+      },
+      "grid": {
+       "gapX": 1,
+       "gapY": 1
+      }
+     },
+     {
+      "id": "s_fc8vlh9",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Light first",
+       "title": "We start every plan with the sun.",
+       "body": "Before we draw a single wall we map where the light falls through the day and the year. Rooms follow from it: a breakfast table facing east, a reading corner held in the late afternoon.",
+       "primary": "Meet the studio",
+       "image": "{{media:interior}}",
+       "imageSide": "right",
+       "variant": "full-bleed",
+       "primaryHref": "/studio/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#24262A"
+      }
+     },
+     {
+      "id": "s_sbnlbrz",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "How we work",
+       "title": "From first sketch to the last fitting.",
+       "variant": "zigzag"
+      },
+      "items": [
+       {
+        "id": "i_xnby05t",
+        "title": "Listen and survey",
+        "text": "We visit the site, measure what is there and learn how you want to live or work."
+       },
+       {
+        "id": "i_usdcz8q",
+        "title": "Design and drawings",
+        "text": "Sketches, models and a full set of drawings, with a clear budget at every stage."
+       },
+       {
+        "id": "i_9ryorjw",
+        "title": "Build and finish",
+        "text": "We stay on site with the builders until the last shelf is fitted."
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": []
+      },
+      "grid": {
+       "gapY": 28
+      }
+     },
+     {
+      "id": "s_nnh2ryz",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "They turned a dark terrace house into the brightest home on the street, and never once lost sight of our budget.",
+       "author": "Hannah and Tomas R.",
+       "role": "Rear extension, Elm Row",
+       "variant": "pull-quote"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": [],
+       "bg": "#E7E4DD"
+      }
+     },
+     {
+      "id": "s_tf83x48",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Have a site, a house or a room in mind?",
+       "body": "Book a first consultation at the studio. We will look at your plans, talk about budget and tell you honestly what is possible.",
+       "primary": "Book a consultation",
+       "secondary": "Call the studio",
+       "variant": "split",
+       "primaryHref": "/contact/",
+       "secondaryHref": "tel:+15550162"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A24628"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_aocfuhu",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_orie2oi",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_tpn76wi",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_m2afw38",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_wp2w18r",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_prdvfar",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_vp4u0v7",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_yz6pfsm",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_sxvyrpi",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_g9v0k33",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_zhqfz6r",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_a88ggbu",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_1tin9op",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_17iburb",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_2t2jv8r",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_2gr9yr6",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_6mxksqu",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_y3o06e3",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_hi3q5xl",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_d7gf01l",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_ylr98nb",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_3tf215q",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_wjdkf0r",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_ptionk1",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_nnt2o29",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_hxt47xs",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_yewgaws",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_xmg2bex",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_v6fxynv",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_trc280n",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_vng5tua",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_ijvn9bl",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_fc8ciba",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_69aho48",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_cc8mglk",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_0c5r2xw",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_agds1lz",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "This room is not on the plan",
+       "accent": "",
+       "body": "The page you were looking for has moved or was never drawn.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_o60cko2",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Find your way back.",
+       "body": "Our projects and the studio are one click away.",
+       "primary": "See our projects",
+       "secondary": "Back to the home page",
+       "primaryHref": "/projects/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#A24628"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "projects",
+   "slug": "projects",
+   "title": "Projects",
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_jdvqvg0",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Projects",
+       "accent": "",
+       "body": "A selection of recent houses, renovations and interiors. Each one began with a site visit and a long conversation.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_vrg01ph",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Selected work",
+       "title": "Recent projects.",
+       "body": "Houses, renovations and small commercial spaces completed over the last five years.",
+       "image": "{{media:plan}}",
+       "variant": "image-list"
+      },
+      "items": [
+       {
+        "id": "i_rp4bu3n",
+        "title": "Pine Ridge House · 2025",
+        "text": "A single-storey family home with a flat roof and a glazed courtyard.",
+        "icon": "home"
+       },
+       {
+        "id": "i_mlnm58p",
+        "title": "Elm Row Extension · 2024",
+        "text": "A rear extension that brought daylight deep into a Victorian terrace.",
+        "icon": "sun"
+       },
+       {
+        "id": "i_2tpdsxu",
+        "title": "Foundry Café · 2023",
+        "text": "A forty-seat café in a former workshop, oak counters and polished concrete.",
+        "icon": "coffee"
+       },
+       {
+        "id": "i_xmygjs6",
+        "title": "Harbour Loft · 2022",
+        "text": "A warehouse floor turned into a home with sliding timber screens.",
+        "icon": "building"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "grid": {
+       "gapX": 28,
+       "gapY": 28,
+       "iconSize": 36
+      }
+     },
+     {
+      "id": "s_6b8zz4m",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "In focus",
+       "title": "Pine Ridge House.",
+       "body": "A low house set between old pines. The roof floats on slim steel columns, the living room opens on three sides, and the bedrooms sit behind a thick wall of local stone.",
+       "primary": "Ask about a similar project",
+       "image": "{{media:interior}}",
+       "imageSide": "left",
+       "caption": "Pine Ridge House, living room at four in the afternoon",
+       "variant": "editorial",
+       "primaryHref": "/contact/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#E7E4DD"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "studio",
+   "slug": "studio",
+   "title": "Studio",
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_paisgpr",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Studio",
+       "accent": "",
+       "body": "Atelier Line is a studio of six architects and designers. We take on a few projects a year so each one gets our full attention.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_wnzf05s",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "The studio",
+       "title": "Small on purpose.",
+       "body": "We founded Atelier Line in 2012 to work closely with the people who live in our buildings. Six of us share one long table, one model workshop and every project.",
+       "primary": "",
+       "image": "{{media:about}}",
+       "imageSide": "right",
+       "caption": "A reading corner drawn around the afternoon light",
+       "variant": "editorial"
+      },
+      "items": [],
+      "style": {
+       "palette": "soft",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_oszmk63",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Approach and team",
+       "title": "The people behind the drawings.",
+       "body": "Every project is led by a partner from the first visit to the handover.",
+       "variant": "divided"
+      },
+      "items": [
+       {
+        "id": "i_zbk2b4f",
+        "title": "Mara Lind · Founding architect",
+        "text": "Leads new houses and the studio’s work with light and timber.",
+        "icon": "pen"
+       },
+       {
+        "id": "i_lm01j2s",
+        "title": "Jonas Okafor · Partner, renovations",
+        "text": "Specialist in older buildings, planning and careful structural work.",
+        "icon": "building"
+       },
+       {
+        "id": "i_udh8iu7",
+        "title": "Elif Sarı · Interior designer",
+        "text": "Joinery, lighting and materials, from samples to the final fitting.",
+        "icon": "palette"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#E7E4DD"
+      },
+      "grid": {
+       "gapX": 1,
+       "gapY": 1
+      }
+     },
+     {
+      "id": "s_oac159y",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Visit the studio.",
+       "body": "Come by for coffee and see the models and samples of current projects.",
+       "primary": "Arrange a visit",
+       "secondary": "See our projects",
+       "variant": "split",
+       "primaryHref": "/contact/",
+       "secondaryHref": "/projects/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 88,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#24262A"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "contact",
+   "slug": "contact",
+   "title": "Contact",
+   "doc": {
+    "site": {
+     "brand": "#A24628",
+     "fontPair": "modern",
+     "corners": "sharp",
+     "headingFont": "Outfit",
+     "headingWeight": 500,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_wk3z17i",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Contact",
+       "accent": "",
+       "body": "Tell us about your site, house or space. We answer every enquiry within two working days.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#F6F4EF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_vuc28aq",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Contact",
+       "title": "Tell us about your project.",
+       "body": "A few lines about the site, the rooms and your timing are enough to start. We reply within two working days.",
+       "primary": "Send enquiry",
+       "nameLabel": "Your name",
+       "emailLabel": "Email",
+       "messageLabel": "About your project",
+       "address": "9 Foundry Yard, Studio 3, Riverside",
+       "phone": "+1 555 0162",
+       "email": "hello@atelier-line.test",
+       "hours": "Monday to Friday, 9 am to 6 pm",
+       "variant": "contact-list"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#E7E4DD"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

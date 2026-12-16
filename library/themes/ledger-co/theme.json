@@ -1,7 +1,7 @@
 {
   "slug": "ledger-co",
   "name": "Ledger & Co.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A trustworthy corporate theme for consultancies, advisory firms and professional services: a navy and slate palette with a brass accent, a split hero, service cards, a figures band, client wordmarks and an Insights blog with grid or list layouts.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -29,7 +29,6 @@
   "category": "business",
   "style": "Corporate navy and slate, serif headings, brass accent",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

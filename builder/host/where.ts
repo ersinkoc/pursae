@@ -87,6 +87,7 @@ function place(id: PlaceId): Place {
 }
 
 const PLACES_BY_TYPE: Record<TemplateType, PlaceId[]> = {
+  layout: ['everywhere', 'not-front', 'front', 'pages', 'posts', 'one-page'],
   header: ['everywhere', 'not-front', 'front', 'pages', 'posts', 'one-page'],
   footer: ['everywhere', 'not-front', 'front', 'pages', 'posts', 'one-page'],
   popup: ['everywhere', 'front', 'pages', 'posts', 'one-page'],

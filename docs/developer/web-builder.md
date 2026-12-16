@@ -249,6 +249,19 @@ Builder** link. It can also turn an HTML mock-up into free-form sections. Everyt
 editable by drag and drop, with history and revisions like your own changes; a page it saved as a draft
 waits in the editor until you (or it) publish.
 
+### The canvas: screen size, zoom and several layers
+
+The editor lays the page out at a real screen width and shows it scaled (a CSS transform, so line
+breaks and breakpoints are those of that screen). The bar at the bottom left picks the desktop screen
+(Auto, 1280 × 720 to 2560 × 1440; a dashed line marks where the first screen ends) and the zoom: fit
+width, fit the whole page, or a percentage. Cmd / Ctrl with `+`, `-` and `0`, and Cmd / Ctrl + wheel
+zoom too. The choice is kept per user (`canvas-view`).
+
+Cmd / Ctrl + A selects every section. In the Structure panel, and on the page, Cmd / Ctrl + click adds
+a layer to the selection or takes it out; Shift + click in the panel selects the rows in between.
+Hide, Duplicate and Delete then apply to all of them in one undo step. Pages of code sections have the
+screen size only: their element editor selects one element at a time.
+
 ## For developers
 
 ### Code map

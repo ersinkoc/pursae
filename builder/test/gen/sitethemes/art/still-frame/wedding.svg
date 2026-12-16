@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7C7A8"/><stop offset=".6" stop-color="#F4DDBF"/><stop offset="1" stop-color="#F8E9D2"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9B07A"/><stop offset="1" stop-color="#8E7548"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6E2"/><stop offset="1" stop-color="#FFF6E2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <circle cx="800" cy="640" r="420" fill="url(#glow)"/>
+  <path d="M0 760 C300 720 600 740 900 730 C1200 720 1400 740 1600 730 V1200 H0Z" fill="#B7A27A" opacity=".6"/>
+  <path d="M0 820 C400 790 1200 800 1600 810 V1200 H0Z" fill="url(#field)"/>
+  <g fill="none" stroke="#5B4A3A" stroke-width="22" stroke-linecap="round">
+    <path d="M560 1000 V560 C560 360 1040 360 1040 560 V1000"/>
+  </g>
+  <g fill="#7E8E5C">
+    <circle cx="560" cy="560" r="34"/><circle cx="590" cy="490" r="30"/><circle cx="640" cy="430" r="28"/><circle cx="700" cy="395" r="24"/>
+    <circle cx="1040" cy="580" r="34"/><circle cx="1010" cy="500" r="28"/><circle cx="960" cy="440" r="26"/>
+    <circle cx="560" cy="980" r="40"/><circle cx="1040" cy="980" r="40"/>
+  </g>
+  <g fill="#EED9CC"><circle cx="612" cy="470" r="14"/><circle cx="676" cy="410" r="12"/><circle cx="1000" cy="470" r="14"/><circle cx="545" cy="590" r="12"/><circle cx="1055" cy="610" r="13"/><circle cx="585" cy="960" r="14"/><circle cx="1020" cy="955" r="14"/></g>
+  <g fill="#A4532E"><circle cx="575" cy="525" r="9"/><circle cx="985" cy="530" r="9"/><circle cx="1060" cy="975" r="10"/></g>
+  <!-- groom -->
+  <g fill="#2B2724">
+    <circle cx="742" cy="590" r="32"/>
+    <path d="M700 640 C700 625 784 625 784 640 L796 800 L770 800 L766 1010 L746 1010 L742 840 L738 1010 L718 1010 L714 800 L688 800Z"/>
+  </g>
+  <!-- bride -->
+  <g>
+    <circle cx="852" cy="600" r="29" fill="#2B2724"/>
+    <path d="M822 600 C820 640 850 660 880 650 C900 700 920 760 940 780" fill="none" stroke="#FBF5EC" stroke-width="10" opacity=".8"/>
+    <path d="M830 640 C830 630 874 630 874 640 L884 760 C930 860 960 950 980 1010 L740 1010 C780 940 810 860 820 760Z" fill="#FBF6EE"/>
+    <path d="M790 700 L830 660" stroke="#2B2724" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="786" cy="702" r="20" fill="#A4532E"/><circle cx="800" cy="690" r="11" fill="#EED9CC"/>
+  </g>
+  <path d="M0 1010 H1600 V1200 H0Z" fill="#6F5A3C" opacity=".35"/>
+  <rect width="1600" height="1200" fill="url(#vig)"/>
+  <rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

@@ -1,7 +1,7 @@
 {
   "slug": "velvet-runway",
   "name": "Velvet Runway",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "An elegant fashion and lifestyle magazine. A centred serif masthead, a cover story with an editorial mosaic below it, articles with standfirsts, drop caps and pull quotes, and a muted luxury palette with an optional evening (dark) edition. Bodoni Moda and Karla, self-hosted.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -25,7 +25,6 @@
   "category": "fashion",
   "style": "Editorial serif magazine, muted luxury",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

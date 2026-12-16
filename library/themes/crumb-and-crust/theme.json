@@ -1,7 +1,7 @@
 {
   "slug": "crumb-and-crust",
   "name": "Crumb & Crust",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A bright, appetizing recipe blog theme: coral and butter-yellow on cream, rounded cards with category stickers, category tiles on the home page, and recipe cards inside posts with timing facts, tickable ingredients and big numbered steps.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -26,7 +26,6 @@
   "category": "food",
   "style": "Bright recipe blog, rounded cards, coral and butter yellow",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

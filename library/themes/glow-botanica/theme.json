@@ -1,7 +1,7 @@
 {
   "slug": "glow-botanica",
   "name": "Glow Botanica",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A soft, clean skincare and cosmetics store for Pursae Commerce. A floating capsule header over an inset, rounded hero with a frosted cream card, round 'shop by ritual' category bubbles, blush product tiles whose add-to-cart button rises on hover, arch-framed product photos and a calm, airy checkout. Cormorant Garamond and Jost, self-hosted. Ships a complete beauty store demo: serums, creams, lipstick shades, a grouped ritual set, reviews, a coupon and shipping.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -23,7 +23,6 @@
   "category": "shop",
   "style": "Soft skincare boutique, blush tiles and arches",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

@@ -9,6 +9,7 @@
 {{if .Search}}<span class="subtitle">Search results for: <strong>{{.Search}}</strong></span>{{end}}
 <hr class="wp-header-end">
 {{template "notices" $}}
+{{if .LayoutURL}}<div class="notice notice-info" id="web-builder-layout-offer"><p>Your header and footer can become one <strong>site layout</strong>: the top and the bottom of every page in one design, with the page in between. The current header and footer are disabled, not deleted. <a href="{{.LayoutURL}}" class="button" id="web-builder-make-layout">Make a site layout</a></p></div>{{end}}
 {{if .ThemeNotice}}<div class="notice notice-warning" id="web-builder-theme-notice"><p>Theme Builder templates are shown by the <strong>Hello Pursae</strong> theme{{if .ThemeName}}; your active theme is <strong>{{.ThemeName}}</strong>{{end}}. Headers, footers and templates you design here appear on the site once Hello Pursae is active.{{if .ActivateURL}} <a href="{{.ActivateURL}}" class="button button-primary" id="web-builder-activate-hello">Activate</a>{{end}}</p></div>{{end}}
 {{if .StartCards}}
 <div class="web-builder-start-cards">
@@ -21,13 +22,16 @@
 <p class="description">Prefer to set up each part yourself? <a href="#web-builder-add-template" class="web-builder-add-template-link">Add a template</a></p>
 </div>
 {{end}}
-{{if or .Rows (not .StartCards)}}
+{{if .Map}}{{template "wb-templates-map" .}}{{end}}
+{{if .List}}
+<p class="web-builder-view-switch"><a href="{{.MapURL}}"><span class="dashicons dashicons-networking" aria-hidden="true"></span> Site map</a> <span aria-current="true"><span class="dashicons dashicons-list-view" aria-hidden="true"></span> List</span></p>
 <h2 class="screen-reader-text">Filter templates list</h2>
 <ul class="subsubsub">
 {{range $i, $v := .Views}}	<li class="{{$v.Key}}">{{if $i}} |{{end}}<a href="{{$v.URL}}"{{if $v.Current}} class="current" aria-current="page"{{end}}>{{$v.Label}} <span class="count">({{num $v.Count}})</span></a></li>
 {{end}}</ul>
 <form id="posts-filter" method="get" action="/wp-admin/themes">
 <input type="hidden" name="page" value="web-builder-templates" />
+<input type="hidden" name="view" value="list" />
 <p class="search-box">
 	<label class="screen-reader-text" for="post-search-input">Search Templates:</label>
 	<input type="search" id="post-search-input" name="s" value="{{.Search}}" />

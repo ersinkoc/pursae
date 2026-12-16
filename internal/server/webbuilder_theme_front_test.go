@@ -436,6 +436,24 @@ func TestWBThemeFrontRender(t *testing.T) {
 	_ = canvasPage
 	_ = own
 
+	// --- a page's own header / footer choice (PageSettings.Header / Footer) ------------------------
+	alt := wbtfTemplate(t, srv, webbuilder.TemplateHeader, "Alt header", []string{}, `<header>ALT-HEADER-MARK</header>`, "", "", nil)
+	picked := wbtfPage(t, srv, "page", "Picked Parts", `<section>PICKED-MARK</section>`, "", `{"layout":"site","header":"`+itoa64(alt.ID)+`","footer":"none"}`)
+	_, body = wbtfGet(t, base+"/picked-parts/")
+	wbtfWant(t, "picked parts", body, "PICKED-MARK", "ALT-HEADER-MARK", `<div class="wb-part wb-part-header">`)
+	wbtfBad(t, "picked parts", body, "</nav>HEADER-MARK", "FOOTER-MARK", `id="site-footer"`, "wb-part-footer", `id="site-header"`)
+	// A footer template's id as the header, or a gone id, falls back to the conditions' winner.
+	wrong := wbtfPage(t, srv, "page", "Wrong Part", `<section>WRONG-MARK</section>`, "", `{"layout":"site","header":"`+itoa64(ftr.ID)+`","footer":"999999"}`)
+	_, body = wbtfGet(t, base+"/wrong-part/")
+	wbtfWant(t, "wrong part", body, "WRONG-MARK", "HEADER-MARK", "FOOTER-MARK")
+	wbtfBad(t, "wrong part", body, "ALT-HEADER-MARK")
+	// No header at all: neither a part nor Hello Pursae's default.
+	bare := wbtfPage(t, srv, "page", "Bare Top", `<section>BARE-MARK</section>`, "", `{"layout":"site","header":"none"}`)
+	_, body = wbtfGet(t, base+"/bare-top/")
+	wbtfWant(t, "no header", body, "BARE-MARK", "FOOTER-MARK")
+	wbtfBad(t, "no header", body, "</nav>HEADER-MARK", `id="site-header"`, "wb-part-header")
+	_, _, _ = picked, wrong, bare
+
 	// --- the admin bar ------------------------------------------------------------------------------
 	_, abody, _ := get(t, admin, base+"/"+p1.Slug+"/")
 	wbtfWant(t, "admin bar", abody, "wp-admin-bar-web_builder_edit_header", "wp-admin-bar-web_builder_edit_footer", "wp-admin-bar-web_builder_edit_template",
@@ -478,6 +496,29 @@ func TestWBThemeFrontRender(t *testing.T) {
 
 // A front page template, custom post type single and archive templates, and the fallbacks of the
 // theme without a matching template.
+// A main template with its own menu section is the whole page in the editor: the theme's minimal
+// header and footer stay out on the site too. A published header or footer template still shows,
+// and a template without its own menu keeps the theme's defaults.
+func TestWBThemeFrontTemplateOwnNav(t *testing.T) {
+	srv, base, _ := wbtfStart(t)
+	const themeHead, themeFoot = `id="site-header"`, `id="site-footer"`
+	front := wbtfTemplate(t, srv, webbuilder.TemplateFrontPage, "Home page", []string{"include/general"}, `<p>FRONT-MAIN</p>`,
+		`{"sections":[{"id":"h1","kind":"hero","content":{}}],"site":{}}`, "", nil)
+	_, body := wbtfGet(t, base+"/")
+	wbtfWant(t, "template without a menu", body, "FRONT-MAIN", themeHead, themeFoot)
+
+	wbtfPublish(t, srv, front.ID, `<nav>OWN-NAV</nav><p>FRONT-MAIN</p>`,
+		`{"sections":[{"id":"n1","kind":"nav","content":{}},{"id":"h1","kind":"hero","content":{}}],"site":{}}`, "", nil)
+	_, body = wbtfGet(t, base+"/?own=1")
+	wbtfWant(t, "template with its own menu", body, "OWN-NAV", "FRONT-MAIN")
+	wbtfBad(t, "template with its own menu", body, themeHead, themeFoot)
+
+	wbtfTemplate(t, srv, webbuilder.TemplateFooter, "Footer", []string{"include/general"}, `<p>SITE-FOOT</p>`, "", "", nil)
+	_, body = wbtfGet(t, base+"/?own=2")
+	wbtfWant(t, "with a footer template", body, "OWN-NAV", "SITE-FOOT")
+	wbtfBad(t, "with a footer template", body, themeHead, themeFoot)
+}
+
 func TestWBThemeFrontViews(t *testing.T) {
 	srv, base, admin := wbtfStart(t)
 	ctx := context.Background()

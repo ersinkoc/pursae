@@ -14,6 +14,7 @@ export const NOTICES_TR: Readonly<Record<string, string>> = {
   "{n} images": "{n} görsel", // i18n-ignore
   "Another user": "Başka bir kullanıcı", // i18n-ignore
   "Cancel": "Vazgeç", // i18n-ignore
+  "The classes could not be saved: {m}": "Class'lar kaydedilemedi: {m}", // i18n-ignore
   "Close": "Kapat", // i18n-ignore
   "Changes could not be saved": "Değişiklikler kaydedilemedi", // i18n-ignore
   "Changes could not be saved. Check your connection; saving is retried.": "Değişiklikler kaydedilemedi. Bağlantınızı kontrol edin; kaydetme yeniden denenecek.", // i18n-ignore

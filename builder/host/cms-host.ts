@@ -21,7 +21,9 @@ import type { BuilderHost, BuilderHostAi, NavItem, BuilderHostStorage, FormResul
 import type { DocState, PageSettings, SavedComponent } from '@/builder/types'
 import { API_VERSION, ERR, LIMITS, PREF_KEY_PATTERN, routes, type AutosaveResponse, type Boot, type DraftState, type NavigatorResponse, type LibraryItem, type LockResponse, type MediaItem, type Prefs } from './contract'
 import { publishDocument, loadLiveRenderer, type RendererLoader } from './publish'
+import type { LocalStyles as BuilderHostClasses } from '@/builder/localStyles'
 import { publishKitOverrides, withoutKits } from './elements/kitstyle'
+import { ClassesController, withoutClasses } from './classes'
 import { ScheduleController } from './tools'
 import { createRest, isRestError, uploadMedia, type FetchLike, type RestClient } from './rest'
 import { DynStore } from './dynamic'
@@ -463,7 +465,7 @@ export class Autosaver {
  * ==================================================================================== */
 
 /** Upstream storage keys that are per user (prefs on the server); every other key is per post. */
-export const USER_KEYS = new Set(['recent-fonts', 'layout-width'])
+export const USER_KEYS = new Set(['recent-fonts', 'layout-width', 'canvas-view'])
 /** Saved components live in the site library (web-builder/v2/library). */
 export const SAVED_KEY = 'saved'
 /** Upstream's localStorage prefix; prefs keys on the server keep it (contract §3.2). */
@@ -747,6 +749,7 @@ export function createCmsHost(boot: Boot, deps: CmsHostDeps = {}): CmsHost {
   const template = readTemplate(boot)
   const templates = template ? new TemplateController(rest, dyn, boot, template) : null
   const schedule = new ScheduleController(boot)
+  const classes = new ClassesController({ rest, notify: (n) => void ui.notify(n), editable: !!boot.site?.classesEditable, initial: boot.site?.classes as BuilderHostClasses | undefined })
   // What the editor sees of the template: live tells it whether Publish is needed although a
   // stored doc or a restored draft is loaded (a duplicate, a disabled or never published template).
   const templateBoot = template ? { ...template, live: templateLive(boot) } : null
@@ -820,14 +823,15 @@ export function createCmsHost(boot: Boot, deps: CmsHostDeps = {}): CmsHost {
     dyn,
     templates,
     schedule,
-    loadDoc: () => (initial.doc ? withoutKits(initial.doc) : initial.doc),
+    loadDoc: () => (initial.doc ? withoutClasses(withoutKits(initial.doc)) : initial.doc),
     loadPage: () => initial.page,
     // A page written in the WordPress editor starts from its own content (patch 0026), not empty.
     startContent: () => (initial.doc ? null : boot.document.startContent || null),
     pageStatus: boot.document.status,
     restoredDraft: !!initial.draft,
     // The element editor's class and variable edits (doc.wbKits) are kit drafts, not page content.
-    saveDraft: (doc, page) => autosaver.save(withoutKits(doc), page),
+    // The global classes (doc.wbClasses) are the site's, saved on publish (publishClasses).
+    saveDraft: (doc, page) => autosaver.save(withoutClasses(withoutKits(doc)), page),
     // The builder hands every change over at once; the Autosaver debounces (AUTOSAVE_MIN_MS), so an
     // edit counts as pending (unload warning, flush) from the moment it is made.
     autosaveDelay: 0,
@@ -835,10 +839,12 @@ export function createCmsHost(boot: Boot, deps: CmsHostDeps = {}): CmsHost {
       await autosaver.flush()
       autosaver.hold(true)
       try {
-        const out = await publishDocument({ boot, rest, ui, session, loadRenderer, navigate, reload, previewUrl: templates ? () => templates.getState().preview?.url ?? '' : undefined, scheduleAt: () => (schedule.available ? schedule.pending() : ''), onPublished: (st, date) => schedule.published(st, date) }, { ...input, doc: withoutKits(input.doc) })
+        const out = await publishDocument({ boot, rest, ui, session, loadRenderer, navigate, reload, previewUrl: templates ? () => templates.getState().preview?.url ?? '' : undefined, scheduleAt: () => (schedule.available ? schedule.pending() : ''), onPublished: (st, date) => schedule.published(st, date) }, { ...input, doc: withoutClasses(withoutKits(input.doc)) })
         templates?.markPublished()
         // The design's class and variable edits of this page's kits go live with it (element editor).
         await publishKitOverrides()
+        // The site's global classes, when this editor changed them (patch 0049).
+        await classes.publish(input.doc)
         return { message: out.message, permalink: out.permalink, status: out.status }
       } finally {
         // Edits made while publishing were held back; one that differs from the published input
@@ -857,6 +863,9 @@ export function createCmsHost(boot: Boot, deps: CmsHostDeps = {}): CmsHost {
     onDynamic: (cb) => dyn.subscribe(cb),
     template: () => templateBoot,
     themeParts: !template && !!boot.site?.themeParts,
+    partChoices: template ? undefined : boot.site?.partChoices,
+    classes: boot.site?.classes as BuilderHostClasses | undefined,
+    classesEditable: !!boot.site?.classesEditable,
     beforePublish: templates ? () => templates.beforePublish() : undefined,
     currentId: postId,
     navigator: async () => navItems((await rest.request<NavigatorResponse>('GET', routes.navigator())).data),

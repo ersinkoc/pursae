@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3EADA"/><stop offset="1" stop-color="#E6D8BE"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EA"/><stop offset="1" stop-color="#F2E3C4"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A97E"/><stop offset="1" stop-color="#A9875E"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#wall)"/>
+  <path d="M640 160 H1040 V900 H640 Z" fill="url(#win)"/>
+  <path d="M840 160 V900 M640 530 H1040" stroke="#E2D2B2" stroke-width="12"/>
+  <path d="M640 900 L1040 900 L700 1500 L180 1500 Z" fill="#FFF6E2" opacity=".35"/>
+  <rect y="1040" width="1200" height="460" fill="url(#floor)"/>
+  <g stroke="#B8966B" stroke-width="3" opacity=".6"><path d="M0 1130 H1200 M0 1250 H1200 M0 1390 H1200"/></g>
+  <!-- plant -->
+  <path d="M150 1040 h170 l-25 -170 h-120 z" fill="#A9553A"/>
+  <g fill="#7D8F62"><ellipse cx="200" cy="760" rx="34" ry="110" transform="rotate(-25 200 760)"/><ellipse cx="270" cy="740" rx="34" ry="120" transform="rotate(18 270 740)"/><ellipse cx="235" cy="700" rx="30" ry="130"/><ellipse cx="160" cy="820" rx="28" ry="80" transform="rotate(-55 160 820)"/><ellipse cx="310" cy="810" rx="28" ry="80" transform="rotate(50 310 810)"/></g>
+  <!-- mat -->
+  <path d="M280 1180 L1000 1180 L1080 1320 L200 1320 Z" fill="#A9553A"/>
+  <path d="M200 1320 H1080 V1340 H200 Z" fill="#7E3D28"/>
+  <!-- seated figure -->
+  <g>
+    <ellipse cx="640" cy="1232" rx="250" ry="30" fill="#7E3D28" opacity=".35"/>
+    <path d="M410 1220 Q430 1140 560 1130 L720 1130 Q850 1140 870 1220 Q760 1245 640 1240 Q520 1245 410 1220 Z" fill="#5F6B47"/>
+    <path d="M470 1205 Q560 1170 660 1190 L660 1215 Q560 1222 470 1205 Z" fill="#6E7B53"/>
+    <ellipse cx="455" cy="1212" rx="28" ry="14" fill="#D9B08C"/><ellipse cx="830" cy="1212" rx="28" ry="14" fill="#D9B08C"/>
+    <path d="M575 1150 Q565 1020 590 930 Q640 900 700 930 Q725 1020 712 1150 Z" fill="#3A3527"/>
+    <path d="M598 945 Q540 1030 520 1120 Q540 1140 560 1125 Q575 1050 620 990 Z" fill="#D9B08C"/>
+    <path d="M692 945 Q750 1030 770 1120 Q750 1140 730 1125 Q715 1050 670 990 Z" fill="#D9B08C"/>
+    <rect x="628" y="850" width="34" height="70" rx="15" fill="#D9B08C"/>
+    <circle cx="645" cy="805" r="58" fill="#D9B08C"/>
+    <path d="M587 805 Q590 742 645 740 Q702 742 703 800 Q686 765 645 766 Q604 768 587 805 Z" fill="#4A3324"/>
+    <circle cx="645" cy="728" r="28" fill="#4A3324"/>
+  </g>
+  <!-- props -->
+  <rect x="900" y="1100" width="120" height="70" rx="12" fill="#B9C3A0"/>
+  <rect x="920" y="1060" width="100" height="44" rx="10" fill="#D7DDC4"/>
+  <rect width="1200" height="1500" filter="url(#grain)"/>
+</svg>

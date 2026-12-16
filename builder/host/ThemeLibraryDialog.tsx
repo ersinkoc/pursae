@@ -125,16 +125,11 @@ function Gallery({ c, blank }: { c: ThemeLibraryController; blank?: BlankStart }
               <div className="flex items-center gap-2">
                 <h3 className={'text-[14px] font-semibold ' + k.title}>{card.name}</h3>
                 {card.imported && <span className={k.badge}>{t('Imported')}</span>}
-                {card.site && (
-                  <span className={k.badge} title={tl('Exact copy of the classic theme')}>
-                    1:1
-                  </span>
-                )}
               </div>
               <p className={'line-clamp-3 text-[12px] leading-snug ' + k.muted} title={card.description}>
                 {card.style || card.description}
               </p>
-              <p className={'text-[11.5px] ' + k.faint}>{card.site ? tl('Exact copy of the classic theme') : counts(card)}</p>
+              <p className={'text-[11.5px] ' + k.faint}>{counts(card)}</p>
               {card.error ? (
                 <p className={'text-[11.5px] ' + k.error}>{card.error}</p>
               ) : (
@@ -165,13 +160,6 @@ function Confirm({ c, card }: { c: ThemeLibraryController; card: ThemeCard }) {
         </div>
         <div>
           <p className={'mb-1 text-[11.5px] font-semibold uppercase tracking-wide ' + k.faint}>{t('What you get')}</p>
-          {card.site ? (
-            <ul className="list-disc space-y-0.5 pl-5">
-              <li>{tl('The theme’s own design, 1:1, with all its demo pages and posts')}</li>
-              <li>{tl('Header and footer as Theme Builder templates, and the header menu')}</li>
-              <li>{tl('Every text, image and link stays editable in place in the editor.')}</li>
-            </ul>
-          ) : (
           <ul className="list-disc space-y-0.5 pl-5">
             <li>{t('Templates: {list}', { list: card.templates.map((p) => p.label).join(', ') })}</li>
             {card.pages.length > 0 && (
@@ -184,11 +172,8 @@ function Confirm({ c, card }: { c: ThemeLibraryController; card: ThemeCard }) {
             {card.menus > 0 && <li>{t('The theme’s menus, in the Primary and Footer menu locations')}</li>}
             {card.images > 0 && <li>{t('{n} demo images, added to your Media Library', { n: card.images })}</li>}
           </ul>
-          )}
         </div>
-        {card.site ? (
-          <p className={k.muted}>{tl('Next you see what will be created and confirm it; nothing changes on your site before that, and the import can be removed later in one step.')}</p>
-        ) : conflicts.length > 0 ? (
+        {conflicts.length > 0 ? (
           <fieldset className={'space-y-2 p-3 ' + k.warnBox}>
             <legend className={'px-1 text-[12.5px] font-semibold ' + k.warnTitle}>{t('Your site already has templates')}</legend>
             <p className={'text-[12.5px] ' + k.warnText}>
@@ -222,7 +207,7 @@ function Confirm({ c, card }: { c: ThemeLibraryController; card: ThemeCard }) {
             <ArrowLeft size={14} /> {t('Back')}
           </button>
           <button type="button" className={k.primary} onClick={c.run}>
-            {card.site ? tl('Continue') : s.mode === 'keep' && conflicts.length > 0 ? t('Import as drafts') : t('Import theme')}
+            {s.mode === 'keep' && conflicts.length > 0 ? t('Import as drafts') : t('Import theme')}
           </button>
         </div>
       </div>

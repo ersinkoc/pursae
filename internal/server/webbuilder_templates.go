@@ -312,6 +312,125 @@ func (s *Server) wbPickTemplate(c *gin.Context, location string, q *siteQuery) (
 	return &cp, id
 }
 
+// wbRegionPick is the template that fills the header or footer region of a request: a header or
+// footer template (whole), or one region of a site layout (layout: its snapshot is cut at the
+// slot, webbuilder.SplitLayout).
+type wbRegionPick struct {
+	doc    *store.WebBuilderDoc
+	id     int64
+	layout bool
+}
+
+// wbRegion picks the header or footer region (location) of a page whose own settings chose
+// choice (PageSettings.Header / Footer):
+//
+//   - PagePartNone: none (hide: the theme prints no default either), unless a template of this
+//     location or a layout is previewed (?wb_template_preview), which shows anyway;
+//   - a template id: that published header / footer template, or that site layout's region, in the
+//     request language; when it is gone (or of another location) as if nothing was chosen;
+//   - "": a previewed template of this location, else the site layout that wins by its display
+//     conditions (layout), else the header / footer template that wins by its own.
+//
+// layout is the request's site layout (memoized by the caller: both regions ask for it).
+func (s *Server) wbRegion(c *gin.Context, location string, q *siteQuery, choice string, layout func() *wbRegionPick) (*wbRegionPick, bool) {
+	if q == nil || q.Feed != "" || !s.wbOn() {
+		return nil, false
+	}
+	if d, id, ok := s.wbTemplatePreview(c, location); ok {
+		return &wbRegionPick{doc: d, id: id}, false
+	}
+	if choice == webbuilder.PagePartNone {
+		if s.wbTemplatePreviewing(c) {
+			if d, id, ok := s.wbTemplatePreview(c, webbuilder.LocationLayout); ok {
+				return &wbRegionPick{doc: d, id: id, layout: true}, false
+			}
+		}
+		return nil, true
+	}
+	if choice != "" && !s.wbTemplatePreviewing(c) {
+		if want, err := strconv.ParseInt(choice, 10, 64); err == nil && want > 0 {
+			if r := s.wbTemplateByID(c, location, want); r != nil {
+				return r, false
+			}
+		}
+	}
+	if l := layout(); l != nil {
+		return l, false
+	}
+	if d, id := s.wbPickTemplate(c, location, q); d != nil {
+		return &wbRegionPick{doc: d, id: id}, false
+	}
+	return nil, false
+}
+
+// wbLayoutOnce memoizes the request's site layout (wbPickTemplate of LocationLayout) for wbRegion.
+func (s *Server) wbLayoutOnce(c *gin.Context, q *siteQuery) func() *wbRegionPick {
+	var done bool
+	var out *wbRegionPick
+	return func() *wbRegionPick {
+		if !done {
+			done = true
+			if d, id := s.wbPickTemplate(c, webbuilder.LocationLayout, q); d != nil {
+				out = &wbRegionPick{doc: d, id: id, layout: true}
+			}
+		}
+		return out
+	}
+}
+
+// wbTemplateByID is the published template id when it fills location or is a site layout (whose
+// region fills it) and has a snapshot, mapped to its translation in the request language (a copy
+// of its doc), else nil.
+func (s *Server) wbTemplateByID(c *gin.Context, location string, id int64) *wbRegionPick {
+	ctx := c.Request.Context()
+	idx := s.wbTemplateIndex(ctx)
+	if idx.failed {
+		c.Header(cache.HeaderControl, "no-store")
+		return nil
+	}
+	e := idx.entry(id)
+	if e == nil || !e.HasHTML {
+		return nil
+	}
+	loc := webbuilder.TemplateLocation(e.Type)
+	if loc != location && loc != webbuilder.LocationLayout {
+		return nil
+	}
+	if l := s.pllCurrent(ctx); l != nil {
+		if t := idx.translation(id, l.Slug); t != id {
+			if te := idx.entry(t); te != nil && te.HasHTML {
+				id = t
+			}
+		}
+	}
+	d := idx.doc(ctx, s, id)
+	if d == nil {
+		return nil
+	}
+	cp := *d
+	return &wbRegionPick{doc: &cp, id: id, layout: loc == webbuilder.LocationLayout}
+}
+
+// wbPartChoices are the published site layouts, header and footer templates with a snapshot, for
+// the page settings' picker (SiteBoot.PartChoices), titles from the posts, at most 100 of each.
+func (s *Server) wbPartChoices(c *gin.Context) []webbuilder.PartChoice {
+	idx := s.wbTemplateIndex(c.Request.Context())
+	var out []webbuilder.PartChoice
+	n := map[webbuilder.TemplateType]int{}
+	for _, e := range idx.entries {
+		if (e.Type != webbuilder.TemplateHeader && e.Type != webbuilder.TemplateFooter && e.Type != webbuilder.TemplateLayout) || !e.HasHTML || n[e.Type] >= 100 {
+			continue
+		}
+		p, err := s.store.GetPost(c, e.ID)
+		if err != nil || p.Status != "publish" {
+			continue
+		}
+		n[e.Type]++
+		out = append(out, webbuilder.PartChoice{ID: e.ID, Title: p.Title, Type: e.Type})
+	}
+	return out
+}
+
 // wbTemplatePreview applies ?wb_template_preview=<id>: for a user with edit_theme_options the
 // template (any status but trash, with a snapshot) fills its own location whatever its
 // conditions, and the response is never cached. ok is false when the request does not preview a

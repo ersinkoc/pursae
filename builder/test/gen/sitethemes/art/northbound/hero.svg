@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17191E"/><stop offset="1" stop-color="#0B0C0F"/></linearGradient>
+<linearGradient id="or" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A2B"/><stop offset="1" stop-color="#C93D0E"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6A2B" stop-opacity=".35"/><stop offset="1" stop-color="#FF6A2B" stop-opacity="0"/></radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<rect width="1600" height="1200" fill="url(#bg)"/>
+<circle cx="980" cy="560" r="620" fill="url(#glow)"/>
+<g stroke="#2A2D33" stroke-width="2"><path d="M0 300H1600M0 600H1600M0 900H1600M400 0V1200M800 0V1200M1200 0V1200"/></g>
+<rect x="430" y="170" width="740" height="860" fill="#F4F2EE"/>
+<rect x="430" y="170" width="740" height="860" fill="none" stroke="#0E0F12" stroke-width="0"/>
+<circle cx="800" cy="520" r="250" fill="url(#or)"/>
+<path d="M550 900 L800 380 L1050 900 Z" fill="#0E0F12"/>
+<rect x="510" y="250" width="160" height="18" fill="#0E0F12"/>
+<rect x="510" y="282" width="100" height="18" fill="#0E0F12"/>
+<rect x="510" y="950" width="580" height="12" fill="#0E0F12" opacity=".8"/>
+<rect x="510" y="975" width="380" height="12" fill="#0E0F12" opacity=".5"/>
+<rect x="1230" y="240" width="250" height="330" fill="#C93D0E" transform="rotate(8 1355 405)"/>
+<circle cx="1355" cy="405" r="80" fill="#F4F2EE" transform="rotate(8 1355 405)"/>
+<rect x="140" y="640" width="230" height="300" fill="#2A2D33" transform="rotate(-6 255 790)"/>
+<rect x="170" y="680" width="170" height="170" fill="#F4F2EE" transform="rotate(-6 255 790)"/>
+<path d="M200 820 L300 700" stroke="#C93D0E" stroke-width="22" transform="rotate(-6 255 790)"/>
+<path d="M1220 820 h220 M1330 710 v220" stroke="#F4F2EE" stroke-width="18"/>
+<rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

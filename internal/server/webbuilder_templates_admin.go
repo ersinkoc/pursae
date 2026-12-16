@@ -51,6 +51,7 @@ var (
 // wbTBStarterLabels describe the starter designs of the Add New dialog.
 var wbTBStarterLabels = map[webbuilder.StarterID][2]string{
 	webbuilder.StarterBlank:          {"Blank", "An empty template."},
+	webbuilder.StarterLayout:         {"Site Layout", "Header, the page content between, and the footer."},
 	webbuilder.StarterHeader:         {"Header", "Logo, site title and the primary menu."},
 	webbuilder.StarterFooter:         {"Footer", "Footer menu, tagline and copyright."},
 	webbuilder.StarterSingle:         {"Single", "Title, meta, featured image, content and comments."},
@@ -156,6 +157,8 @@ func (s *Server) wbTemplatesScreen(c *gin.Context) {
 		s.wbPopupAdmin(c, action != wbPopupAdminAction)
 	case action == "export-parts":
 		s.wbThemePartsExportAdmin(c)
+	case action == "make-layout":
+		s.wbMakeLayoutAdmin(c)
 	case action == "export" && c.Query("post") != "":
 		s.wbTemplateExportAdmin(c)
 	case action != "" && action != "-1" && c.Query("post") != "":
@@ -218,6 +221,7 @@ var wbTBPurposes = []struct {
 }{
 	{webbuilder.TemplateHeader, "Top of the site", "The menu and logo shown on every page.", "dashicons-table-row-before"},
 	{webbuilder.TemplateFooter, "Bottom of the site", "Contact details, links and copyright at the end of every page.", "dashicons-table-row-after"},
+	{webbuilder.TemplateLayout, "Site layout", "The top and the bottom of every page in one design, the page in between.", "dashicons-layout"},
 	{webbuilder.TemplateSinglePost, "Blog posts", "How each blog post looks.", "dashicons-admin-post"},
 	{webbuilder.TemplateSinglePage, "Pages", "How your pages look, such as About or Contact.", "dashicons-admin-page"},
 	{webbuilder.TemplateArchive, "Blog list", "The list of posts: the blog, categories and tags.", "dashicons-list-view"},
@@ -227,6 +231,9 @@ var wbTBPurposes = []struct {
 }
 
 type wbTemplatesData struct {
+	Map        *wbTBMap // the site map (webbuilder_templates_map.go), nil in the list view
+	List       bool     // the table
+	MapURL     string
 	Views      []wbTBView
 	Rows       []wbTBRow
 	Search     string
@@ -252,6 +259,7 @@ type wbTemplatesData struct {
 	ThemeName   string // the active theme's name
 	ActivateURL string // "" when the user may not switch themes
 	PartsURL    string // "Export Theme Parts": the published templates as a library parts.json
+	LayoutURL   string // "Make a site layout" (webbuilder_layout_convert.go), "" when there is no pair to convert
 }
 
 // wbTemplatesList renders the list table.
@@ -278,7 +286,10 @@ func (s *Server) wbTemplatesList(c *gin.Context) {
 		return
 	}
 	base := wbThemeBuilderURL()
-	d.Views = append(d.Views, wbTBView{Key: "all", Label: "All", URL: base, Count: counts.All, Current: !d.IsTrash && d.Type == ""})
+	d.MapURL = base
+	// The map is the first view; the table is for lists: ?view=list, a search, a filter, the Trash.
+	d.List = c.Query("view") == wbTBListView || d.IsTrash || d.Search != "" || d.Type != "" || c.Query("paged") != ""
+	d.Views = append(d.Views, wbTBView{Key: "all", Label: "All", URL: base + "&view=" + wbTBListView, Count: counts.All, Current: !d.IsTrash && d.Type == ""})
 	for _, t := range webbuilder.TemplateTypes {
 		if !s.wbTemplateTypeOffered(t) && counts.ByType[t] == 0 {
 			continue
@@ -302,9 +313,11 @@ func (s *Server) wbTemplatesList(c *gin.Context) {
 	page, _ := strconv.Atoi(c.Query("paged"))
 	page = max(page, 1)
 	pu, _ := url.Parse(c.Request.URL.RequestURI())
-	d.Pagination = newPagination(len(list), wbTBPerPage, page, *pu)
-	from := min((page-1)*wbTBPerPage, len(list))
-	list = list[from:min(from+wbTBPerPage, len(list))]
+	if d.List {
+		d.Pagination = newPagination(len(list), wbTBPerPage, page, *pu)
+		from := min((page-1)*wbTBPerPage, len(list))
+		list = list[from:min(from+wbTBPerPage, len(list))]
+	}
 
 	site := s.wbSiteBoot(c, nil)
 	names := &wbCondNames{s: s, ctx: ctx, posts: map[int64]string{}, terms: map[int64]string{}, users: map[int64]string{}}
@@ -322,11 +335,22 @@ func (s *Server) wbTemplatesList(c *gin.Context) {
 			d.StartCards = false
 		}
 	}
-	for _, t := range list {
-		d.Rows = append(d.Rows, s.wbTemplateRow(c, u, t, site, names, withHTML[t.ID], loc))
+	row := func(t *store.WBTemplate) wbTBRow { return s.wbTemplateRow(c, u, t, site, names, withHTML[t.ID], loc) }
+	if d.List {
+		for _, t := range list {
+			d.Rows = append(d.Rows, row(t))
+		}
+	} else {
+		d.Map = s.wbTemplatesMap(c, list, d.CreateNonce, row)
+		d.Map.Trash = counts.Trash
 	}
 	s.wbTemplatesDialogs(c, &d, site)
 	d.PartsURL = base + "&action=export-parts&_wpnonce=" + s.nonce(c, "export-wb-theme-parts")
+	if !d.IsTrash {
+		if _, _, err := s.wbLayoutPair(ctx); err == nil {
+			d.LayoutURL = base + "&action=make-layout&_wpnonce=" + url.QueryEscape(s.nonce(c, wbLayoutConvertNonce))
+		}
+	}
 
 	th := s.activeTheme()
 	if th == nil || th.Slug != webbuilder.HelloPursaeTheme {
@@ -515,6 +539,7 @@ func (s *Server) wbTemplatesNotices(c *gin.Context) []notice {
 	n("untrashed", "1 template restored from the Trash. It stays disabled until you enable it.", "templates restored from the Trash. They stay disabled until you enable them.")
 	n("deleted", "1 template permanently deleted.", "templates permanently deleted.")
 	n("enabled", "1 template enabled.", "templates enabled.")
+	n("used", "This design is on the site now. The one it replaced is kept as an alternative.", "designs are on the site now.")
 	n("disabled", "1 template disabled.", "templates disabled.")
 	if id, _ := strconv.ParseInt(c.Query("duplicated"), 10, 64); id > 0 {
 		out = append(out, notice{Type: "success", Dismissible: true, Message: template.HTML(`Template duplicated. The copy is disabled. <a href="` +
@@ -531,6 +556,16 @@ func (s *Server) wbTemplatesNotices(c *gin.Context) []notice {
 		out = append(out, notice{Type: "error", Dismissible: true, Message: "This template has no design yet. Open it in Pursae Web Builder and publish it first."})
 	case "failed":
 		out = append(out, notice{Type: "error", Dismissible: true, Message: "The action could not be completed."})
+	case "layout":
+		out = append(out, notice{Type: "error", Dismissible: true, Message: "The site layout could not be made. It needs one published header and one published footer shown on the entire site, and no published site layout yet."})
+	case "layout-translated":
+		out = append(out, notice{Type: "error", Dismissible: true, Message: "The site layout could not be made: the header or the footer has translations. Translate a site layout instead."})
+	case "layout-stripped":
+		out = append(out, notice{Type: "error", Dismissible: true, Message: "The site layout could not be made: some of the header or footer code may only be published by an administrator. Nothing was changed."})
+	}
+	if id, _ := strconv.ParseInt(c.Query("layout_made"), 10, 64); id > 0 {
+		out = append(out, notice{Type: "success", Dismissible: true, Message: template.HTML(`Site layout made. The header and the footer are now one design; the old ones are disabled and can be enabled again. <a href="` +
+			template.HTMLEscapeString(wbEditURL(id)) + `">Edit with Pursae Web Builder</a>`)})
 	}
 	if id, _ := strconv.ParseInt(c.Query("imported"), 10, 64); id > 0 {
 		out = append(out, notice{Type: "success", Dismissible: true, Message: template.HTML(`Template imported. It stays disabled until you publish it. <a href="` +
@@ -711,6 +746,9 @@ func (s *Server) wbTBRedirect(c *gin.Context, trash bool, args url.Values) {
 			target += "&" + wbTBTypeParam + "=" + t
 		}
 	}
+	if ref, err := url.Parse(c.Request.Referer()); !trash && (c.Query("view") == wbTBListView || err == nil && ref.Query().Get("view") == wbTBListView) {
+		target += "&view=" + wbTBListView // an action of the table stays in the table
+	}
 	if len(args) > 0 {
 		target += "&" + args.Encode()
 	}
@@ -718,7 +756,7 @@ func (s *Server) wbTBRedirect(c *gin.Context, trash bool, args url.Values) {
 }
 
 // wbApplyTemplateAction runs one row action on the template p as u. It answers the result key of
-// the redirect (trashed, untrashed, deleted, enabled, disabled) or, for duplicate, the copy's id.
+// the redirect (trashed, untrashed, deleted, enabled, disabled, used) or, for duplicate, the copy's id.
 func (s *Server) wbApplyTemplateAction(c *gin.Context, u *store.User, p *store.Post, action string) (string, int64, error) {
 	ctx := c.Request.Context()
 	if !u.Can(webbuilder.TemplateCap, nil) {
@@ -743,12 +781,12 @@ func (s *Server) wbApplyTemplateAction(c *gin.Context, u *store.User, p *store.P
 			return "", 0, errWBTForbidden
 		}
 		err, key = s.store.DeletePost(ctx, p.ID), "deleted"
-	case "enable", "disable":
+	case "enable", "disable", "use":
 		if p.Status == "trash" {
 			return "", 0, errWBTUnknown
 		}
 		status, k := webbuilder.StatusDraft, "disabled"
-		if action == "enable" {
+		if action != "disable" {
 			status, k = webbuilder.StatusPublish, "enabled"
 			if !s.wbTemplatesWithHTML(ctx, []int64{p.ID})[p.ID] {
 				return "", 0, errWBTNoSnapshot
@@ -756,8 +794,15 @@ func (s *Server) wbApplyTemplateAction(c *gin.Context, u *store.User, p *store.P
 		}
 		key = k
 		if p.Status != status {
-			_, err = s.store.Pool.Exec(ctx, `UPDATE posts SET status = $2, modified_at = now(), updated_at = now() WHERE id = $1 AND type = $3`,
-				p.ID, status, webbuilder.TemplatePostType)
+			err = s.wbSetTemplateStatus(ctx, p.ID, status)
+		}
+		if action == "use" && err == nil {
+			key = "used"
+			t, terr := wb.Template(ctx, p.ID)
+			if terr != nil {
+				return "", 0, terr
+			}
+			err = s.wbUseTemplate(ctx, t)
 		}
 	case "duplicate":
 		if p.Status == "trash" {
@@ -799,7 +844,7 @@ func wbTBErrorKey(err error) string {
 // wbTemplateRowAction is a row action link (…&action=<a>&post=<id>&_wpnonce=…).
 func (s *Server) wbTemplateRowAction(c *gin.Context, action string) {
 	switch action {
-	case "trash", "untrash", "delete", "enable", "disable", "duplicate":
+	case "trash", "untrash", "delete", "enable", "disable", "use", "duplicate":
 	default:
 		c.String(http.StatusBadRequest, "Unknown action.")
 		return

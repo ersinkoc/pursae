@@ -118,7 +118,7 @@ const (
 	InlineCSSMax        = 24 << 10  // page CSS at or below this is inlined in <style id="wb-css">
 	MaxSections         = 200       // top-level sections
 	MaxItems            = 500       // items per section
-	MaxDepth            = 4         // Item.Sub nesting
+	MaxDepth            = 8         // Item.Sub nesting (4 before patch 0045)
 	MaxStringBytes      = 64 << 10  // any content / item string
 	MaxHTMLSectionLen   = 256 << 10 // content["html"] of a 'html' section
 	MaxCodeSectionLen   = 512 << 10 // content["html"] / content["head"] of a 'code' section
@@ -519,6 +519,9 @@ type Section struct {
 	Bg      *BgSettings        `json:"bg,omitempty"`
 	// Local: a code section's local styles (local.go); privileged like content.html.
 	Local LocalStyles `json:"local,omitempty"`
+	// Cls: the global classes of the section's elements (element key → class ids, classes.go);
+	// builder sections only.
+	Cls map[string][]string `json:"cls,omitempty"`
 }
 
 type SiteSettings struct {
@@ -550,6 +553,11 @@ type PageSettings struct {
 	// Layout is PageLayoutSite or PageLayoutCanvas; "" = the default of DefaultPageLayout. It only
 	// matters while Hello Pursae renders the front (§11.6). Templates ignore it.
 	Layout string `json:"layout,omitempty"`
+	// Header and Footer: this page's own choice for the site header / footer while its layout is
+	// site: "" follows the display conditions, PagePartNone shows none, a template id (decimal, a
+	// published template of that location) shows that one; ValidPagePart.
+	Header string `json:"header,omitempty"`
+	Footer string `json:"footer,omitempty"`
 }
 
 // SavedComponent is a library item; ID is the web_builder_library id as a decimal string.
@@ -560,7 +568,7 @@ type SavedComponent struct {
 }
 
 // SectionKinds is the upstream SectionKind union. KindHTML sections are privileged.
-var SectionKinds = []string{"nav", "hero", "banner", "features", "media", "steps", "quote", "faq", "cta", "footer", "text", "image", "form", "layout", "html", "custom", "loop", "code"}
+var SectionKinds = []string{"nav", "hero", "banner", "features", "media", "steps", "quote", "faq", "cta", "footer", "text", "image", "form", "layout", "html", "custom", "loop", "code", "slot"}
 
 const (
 	KindHTML = "html"
@@ -577,7 +585,14 @@ const (
 	KindLoop   = "loop"
 	KindNav    = "nav"
 	KindFooter = "footer"
+	// KindSlot marks where the page goes in a site layout template (TemplateLayout): top level
+	// only, at most one per doc, no content of its own. The renderer prints LayoutSlotMarkup.
+	KindSlot = "slot"
 )
+
+// LayoutSlotMarkup is what the static renderer prints for a KindSlot section, a direct child of
+// the snapshot root: SplitLayout cuts a layout's snapshot there into its header and footer regions.
+const LayoutSlotMarkup = `<div data-wb-layout-slot=""></div>`
 
 // ---------------------------------------------------------------------------------------------
 // Render result (renderStatic in the editor) and publish.
@@ -1112,6 +1127,9 @@ const (
 type TemplateType string
 
 const (
+	// TemplateLayout is a site layout: one doc whose slot section (KindSlot) is where the page
+	// goes; the sections above it are the header region, those below it the footer region.
+	TemplateLayout     TemplateType = "layout"
 	TemplateHeader     TemplateType = "header"
 	TemplateFooter     TemplateType = "footer"
 	TemplateSinglePost TemplateType = "single-post"
@@ -1130,11 +1148,11 @@ const (
 )
 
 // TemplateTypes in display order (Theme Builder tabs, Add New select).
-var TemplateTypes = []TemplateType{TemplateHeader, TemplateFooter, TemplateSinglePost, TemplateSinglePage, TemplateSingle, TemplateSingleProduct, TemplateFrontPage, TemplateArchive, TemplateProductArchive, TemplateSearch, Template404, TemplatePopup}
+var TemplateTypes = []TemplateType{TemplateLayout, TemplateHeader, TemplateFooter, TemplateSinglePost, TemplateSinglePage, TemplateSingle, TemplateSingleProduct, TemplateFrontPage, TemplateArchive, TemplateProductArchive, TemplateSearch, Template404, TemplatePopup}
 
 // TemplateTypeLabels are the English UI labels (the admin and the editor badge).
 var TemplateTypeLabels = map[TemplateType]string{
-	TemplateHeader: "Header", TemplateFooter: "Footer", TemplateSinglePost: "Single Post",
+	TemplateLayout: "Site Layout", TemplateHeader: "Header", TemplateFooter: "Footer", TemplateSinglePost: "Single Post",
 	TemplateSinglePage: "Single Page", TemplateSingle: "Single", TemplateFrontPage: "Front Page",
 	TemplateArchive: "Archive", TemplateSearch: "Search Results", Template404: "404 Page", TemplatePopup: "Popup",
 	TemplateSingleProduct: "Single Product", TemplateProductArchive: "Product Archive",
@@ -1174,6 +1192,9 @@ const (
 	LocationMain   = "main"
 	LocationFooter = "footer"
 	LocationPopup  = "popup" // popup templates: any number can fill it on one page
+	// LocationLayout: a site layout fills the header and footer regions together; a page or a
+	// header / footer choice of its own can still replace one region (contract §11.12).
+	LocationLayout = "layout"
 )
 
 // TemplateLocation returns the location a template type fills.
@@ -1185,6 +1206,8 @@ func TemplateLocation(t TemplateType) string {
 		return LocationFooter
 	case TemplatePopup:
 		return LocationPopup
+	case TemplateLayout:
+		return LocationLayout
 	}
 	return LocationMain
 }
@@ -1200,6 +1223,7 @@ const (
 // template never renders an archive even with include/general. front-page also renders a
 // front page that is the posts index. Header and footer render on every view.
 var TemplateTypeViews = map[TemplateType][]string{
+	TemplateLayout:     {ViewSingular, ViewArchive, View404},
 	TemplateHeader:     {ViewSingular, ViewArchive, View404},
 	TemplateFooter:     {ViewSingular, ViewArchive, View404},
 	TemplateSinglePost: {ViewSingular},
@@ -1226,6 +1250,7 @@ var TemplateTypeArchives = map[TemplateType][]string{
 // DefaultConditions are written when a template is created. TemplateSingle has none here: its
 // default is "include/singular/<postType>" from the create request.
 var DefaultConditions = map[TemplateType][]string{
+	TemplateLayout:     {"include/general"},
 	TemplateHeader:     {"include/general"},
 	TemplateFooter:     {"include/general"},
 	TemplateSinglePost: {"include/singular/post"},
@@ -1249,6 +1274,7 @@ type StarterID string
 
 const (
 	StarterBlank   StarterID = "blank"
+	StarterLayout  StarterID = "layout"
 	StarterHeader  StarterID = "header"
 	StarterFooter  StarterID = "footer"
 	StarterSingle  StarterID = "single"
@@ -1259,11 +1285,11 @@ const (
 	StarterProductArchive StarterID = "product-archive"
 )
 
-var StarterIDs = []StarterID{StarterBlank, StarterHeader, StarterFooter, StarterSingle, StarterArchive, StarterSearch, StarterProduct, StarterProductArchive}
+var StarterIDs = []StarterID{StarterBlank, StarterLayout, StarterHeader, StarterFooter, StarterSingle, StarterArchive, StarterSearch, StarterProduct, StarterProductArchive}
 
 // DefaultStarters: the starter a create request without `starter` gets.
 var DefaultStarters = map[TemplateType]StarterID{
-	TemplateHeader: StarterHeader, TemplateFooter: StarterFooter, TemplateSinglePost: StarterSingle,
+	TemplateLayout: StarterLayout, TemplateHeader: StarterHeader, TemplateFooter: StarterFooter, TemplateSinglePost: StarterSingle,
 	TemplateSinglePage: StarterSingle, TemplateSingle: StarterSingle, TemplateFrontPage: StarterBlank,
 	TemplateArchive: StarterArchive, TemplateSearch: StarterSearch, Template404: StarterBlank, TemplatePopup: StarterBlank,
 	TemplateSingleProduct: StarterProduct, TemplateProductArchive: StarterProductArchive,
@@ -1327,7 +1353,7 @@ const (
 
 // DefaultPreviews is the preview object when MetaPreview is empty.
 var DefaultPreviews = map[TemplateType]string{
-	TemplateHeader: PreviewFront, TemplateFooter: PreviewFront, TemplateSinglePost: PreviewLatest,
+	TemplateLayout: PreviewFront, TemplateHeader: PreviewFront, TemplateFooter: PreviewFront, TemplateSinglePost: PreviewLatest,
 	TemplateSinglePage: PreviewLatest, TemplateSingle: PreviewLatest, TemplateFrontPage: PreviewFront,
 	TemplateArchive: PreviewHome, TemplateSearch: PreviewSearch + "a", Template404: Preview404, TemplatePopup: PreviewFront,
 	TemplateSingleProduct: PreviewLatest, TemplateProductArchive: PreviewType + "product",
@@ -1337,6 +1363,7 @@ var DefaultPreviews = map[TemplateType]string{
 const (
 	PageLayoutSite   = "site"   // the page shows the header and footer templates around its doc
 	PageLayoutCanvas = "canvas" // the page is the whole document (its own nav/footer sections)
+	PagePartNone     = "none"   // PageSettings.Header / Footer: no header / footer on this page
 )
 
 // DefaultPageLayout is the layout of a page whose PageSettings.Layout is "": canvas when the doc
@@ -1968,6 +1995,20 @@ type SiteBoot struct {
 	// Parts: which site parts (header, footer, single post …) are made, for users who may build
 	// templates (TemplateCap); absent otherwise. The editor shows them as a checklist.
 	Parts []SitePart `json:"parts,omitempty"`
+	// PartChoices: the published header and footer templates a page may pick instead of the
+	// conditions' winner (PageSettings.Header / Footer); only while ThemeParts.
+	PartChoices []PartChoice `json:"partChoices,omitempty"`
+	// Classes: the site's global classes (classes.go), for every editor user; ClassesEditable: the
+	// user may change them (edit_theme_options, PUT web-builder/v2/classes).
+	Classes         LocalStyles `json:"classes,omitempty"`
+	ClassesEditable bool        `json:"classesEditable,omitempty"`
+}
+
+// PartChoice is one published header or footer template in the page settings' picker.
+type PartChoice struct {
+	ID    int64        `json:"id"`
+	Title string       `json:"title"`
+	Type  TemplateType `json:"type"` // TemplateHeader or TemplateFooter
 }
 
 // SitePart is one Theme Builder template type as the editor's "Site parts" checklist shows it.

@@ -1,0 +1,1708 @@
+{
+ "format": "web-builder-theme",
+ "version": 1,
+ "templates": [
+  {
+   "key": "layout",
+   "type": "layout",
+   "title": "Site layout",
+   "conditions": [
+    "include/general"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_dxkuarn",
+      "kind": "banner",
+      "name": "Announcement bar",
+      "hidden": false,
+      "content": {
+       "text": "Early-bird tickets end soon · save 30% on all three days",
+       "link": "Get a ticket",
+       "countdown": "09 : 14 : 52",
+       "variant": "countdown",
+       "linkHref": "/tickets/"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "center",
+       "padding": 0,
+       "titleSize": 16,
+       "hideOn": [],
+       "bg": "#1A1740"
+      }
+     },
+     {
+      "id": "s_0d12zwe",
+      "kind": "nav",
+      "name": "Header menu",
+      "hidden": false,
+      "content": {
+       "logo": "S",
+       "brand": "Summit Week",
+       "primary": "Get tickets",
+       "primaryHref": "/tickets/",
+       "menu": "primary",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 20,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      }
+     },
+     {
+      "id": "s_ndcmehb",
+      "kind": "slot",
+      "name": "Page content",
+      "hidden": false,
+      "content": {},
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_11bedqi",
+      "kind": "footer",
+      "name": "Footer",
+      "hidden": false,
+      "content": {
+       "logo": "S",
+       "brand": "Summit Week",
+       "note": "© Summit Week · Riverside Hall, 40 Dock Street · 12–14 May 2027 · hello@summit-week.test",
+       "menu": "footer",
+       "logoSource": "site"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 0,
+       "titleSize": 18,
+       "hideOn": [],
+       "bg": "#1A1740"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "front-page",
+   "type": "front-page",
+   "title": "Front page",
+   "conditions": [
+    "include/singular/front_page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_preoecn",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Tickets on sale now",
+       "title": "Summit Week",
+       "accent": "Riverside 2027",
+       "body": "Three days of talks, hands-on workshops and hallway conversations for the people who design, build and ship software.",
+       "primary": "Get your ticket",
+       "secondary": "See the schedule",
+       "visual": "",
+       "image": "{{media:hero}}",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "stat1": "64",
+       "stat1Label": "speakers",
+       "stat2": "18",
+       "stat2Label": "workshops",
+       "eventDate": "12–14 May 2027",
+       "venue": "Riverside Hall, Dock Street",
+       "variant": "event",
+       "primaryHref": "/tickets/",
+       "secondaryHref": "/schedule/"
+      },
+      "items": [
+       {
+        "id": "i_c2c7nwp",
+        "title": "Keynotes",
+        "text": "",
+        "icon": "mic"
+       },
+       {
+        "id": "i_dsajm5i",
+        "title": "Workshops",
+        "text": "",
+        "icon": "code"
+       },
+       {
+        "id": "i_8r36tf8",
+        "title": "Design track",
+        "text": "",
+        "icon": "palette"
+       },
+       {
+        "id": "i_a2pz5n1",
+        "title": "Meetups",
+        "text": "",
+        "icon": "users"
+       }
+      ],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 96,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#1A1740"
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_x2qoht9",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "The week in numbers",
+       "title": "Built for people who make things.",
+       "body": "Two stages for talks, six rooms for workshops, 1,400 designers and engineers, and plenty of time between sessions to meet each other.",
+       "variant": "metrics"
+      },
+      "items": [
+       {
+        "id": "i_us4r2e7",
+        "title": "3 days",
+        "text": "of talks, workshops and evening meetups",
+        "icon": "calendar"
+       },
+       {
+        "id": "i_ow7cwkz",
+        "title": "64",
+        "text": "speakers from product teams and studios",
+        "icon": "mic"
+       },
+       {
+        "id": "i_o2a93pp",
+        "title": "18",
+        "text": "hands-on workshops in small groups",
+        "icon": "code"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "grid": {
+       "gapX": 32,
+       "gapY": 56
+      }
+     },
+     {
+      "id": "s_yevsv2x",
+      "kind": "media",
+      "name": "Image and text",
+      "hidden": false,
+      "content": {
+       "eyebrow": "The venue",
+       "title": "A glass hall on the river.",
+       "body": "Riverside Hall is a former boat shed turned conference centre, ten minutes on foot from Central Station. Two stages, six workshop rooms, a terrace for lunch and fast Wi-Fi everywhere.",
+       "primary": "Plan your trip",
+       "image": "{{media:about}}",
+       "imageSide": "right",
+       "stat": "10 min",
+       "statLabel": "walk from Central Station",
+       "variant": "stat-card",
+       "primaryHref": "/tickets/"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 48,
+       "hideOn": [],
+       "bg": "#F2EFFB"
+      }
+     },
+     {
+      "id": "s_dva257s",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "Came for the keynotes, stayed for the workshops. I shipped two ideas from Summit Week to production the month after. Already booked for next year.",
+       "author": "Maya Lindqvist",
+       "role": "Staff engineer, attendee 2026",
+       "handle": "@mayabuilds",
+       "variant": "social-post"
+      },
+      "items": [],
+      "style": {
+       "palette": "sand",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": []
+      }
+     },
+     {
+      "id": "s_9etyc9w",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Early-bird prices end on 31 January.",
+       "body": "Save 30% on the full three-day pass, workshops included. Team discounts from five people.",
+       "primary": "Get tickets",
+       "secondary": "Meet the speakers",
+       "primaryHref": "/tickets/",
+       "secondaryHref": "/speakers/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#B43226"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-post",
+   "type": "single-post",
+   "title": "Single post",
+   "conditions": [
+    "include/singular/post"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_ndcsi8b",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_zdblv5b",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       },
+       {
+        "id": "c_icoi7tr",
+        "title": "post-meta",
+        "text": "",
+        "dyn": {
+         "fields": [
+          "date",
+          "author",
+          "comments"
+         ],
+         "sep": "·"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_zgo10a6",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_jou1v0w",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_07xwbpj",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_m9e7gkn",
+        "title": "post-terms",
+        "text": "",
+        "dyn": {
+         "tax": "category",
+         "sep": ", ",
+         "prefix": "Filed under"
+        }
+       },
+       {
+        "id": "c_xmthvsl",
+        "title": "author-box",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_tv940y9",
+        "title": "post-nav",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_vbbog31",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 6,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "single-page",
+   "type": "single-page",
+   "title": "Single page",
+   "conditions": [
+    "include/singular/page"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_f3imkgw",
+      "kind": "layout",
+      "name": "Post header",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_5czccsx",
+        "title": "post-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "link": false
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 32,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_83zyf41",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_2fa9tci",
+        "title": "post-image",
+        "text": "",
+        "dyn": {
+         "size": "large",
+         "ratio": 1.78,
+         "link": false
+        }
+       },
+       {
+        "id": "c_wtippml",
+        "title": "post-content",
+        "text": "",
+        "dyn": {}
+       },
+       {
+        "id": "c_sx88us3",
+        "title": "post-comments",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 760,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 32,
+       "gridCols": 1,
+       "gridRows": 3,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 0,
+        "r": 40,
+        "b": 64,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "archive",
+   "type": "archive",
+   "title": "Archive",
+   "conditions": [
+    "include/archive"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_kmiby21",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_3tjkepo",
+        "title": "archive-title",
+        "text": "",
+        "dyn": {
+         "tag": "h1"
+        }
+       },
+       {
+        "id": "c_5j3kswr",
+        "title": "archive-desc",
+        "text": "",
+        "dyn": {}
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 12,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_rv883aa",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "No posts yet."
+      },
+      "items": [
+       {
+        "id": "c_68zrmen",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_yfipbde",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_619vpfi",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_icbrha7",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_a536z7n",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_yp36gsm",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "search-results",
+   "type": "search-results",
+   "title": "Search results",
+   "conditions": [
+    "include/archive/search"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_rdcabof",
+      "kind": "layout",
+      "name": "Content",
+      "hidden": false,
+      "content": {
+       "type": "grid",
+       "structure": "g3r"
+      },
+      "items": [
+       {
+        "id": "c_hr2updf",
+        "title": "search-query",
+        "text": "",
+        "dyn": {
+         "tag": "h1",
+         "prefix": "Search results for:"
+        }
+       },
+       {
+        "id": "c_e03pevy",
+        "title": "search-form",
+        "text": "",
+        "dyn": {
+         "placeholder": "Search…",
+         "button": "Search"
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 36,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "boxed",
+       "width": 1160,
+       "widthUnit": "px",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 16,
+       "gapY": 16,
+       "gridCols": 1,
+       "gridRows": 2,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 64,
+        "r": 40,
+        "b": 24,
+        "l": 40
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     },
+     {
+      "id": "s_5m8aqt7",
+      "kind": "loop",
+      "name": "Post loop",
+      "hidden": false,
+      "content": {
+       "source": "main",
+       "postType": "post",
+       "perPage": "6",
+       "orderBy": "date",
+       "order": "desc",
+       "terms": "",
+       "author": "",
+       "exclude": "",
+       "offset": "0",
+       "pagination": "numbers",
+       "empty": "Nothing matched your search. Try different words."
+      },
+      "items": [
+       {
+        "id": "c_upa9r0y",
+        "title": "layout",
+        "text": "",
+        "sub": {
+         "id": "s_lk3clvx",
+         "kind": "layout",
+         "name": "Post card",
+         "hidden": false,
+         "content": {
+          "type": "grid",
+          "structure": "g3r"
+         },
+         "items": [
+          {
+           "id": "c_rvalhx3",
+           "title": "post-image",
+           "text": "",
+           "dyn": {
+            "size": "medium",
+            "ratio": 1.5,
+            "link": true
+           }
+          },
+          {
+           "id": "c_iup2er7",
+           "title": "post-meta",
+           "text": "",
+           "dyn": {
+            "fields": [
+             "date"
+            ],
+            "sep": "·"
+           }
+          },
+          {
+           "id": "c_iuenwrk",
+           "title": "post-title",
+           "text": "",
+           "dyn": {
+            "tag": "h3",
+            "link": true
+           }
+          },
+          {
+           "id": "c_8i1f8z9",
+           "title": "post-excerpt",
+           "text": "",
+           "dyn": {
+            "words": 20
+           }
+          }
+         ],
+         "style": {
+          "palette": "light",
+          "align": "left",
+          "padding": 72,
+          "titleSize": 22,
+          "hideOn": []
+         },
+         "box": {
+          "contentWidth": "full",
+          "width": 100,
+          "widthUnit": "%",
+          "minHeight": 0,
+          "minHeightUnit": "px",
+          "direction": "row",
+          "justify": "start",
+          "align": "stretch",
+          "wrap": true,
+          "stackMobile": true,
+          "gapX": 12,
+          "gapY": 12,
+          "gridCols": 1,
+          "gridRows": 4,
+          "margin": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "padding": {
+           "t": 0,
+           "r": 0,
+           "b": 0,
+           "l": 0
+          },
+          "borderStyle": "none",
+          "borderWidth": 1,
+          "borderColor": "#d0d4db",
+          "radius": 0,
+          "shadow": "none",
+          "zIndex": 0
+         }
+        }
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 72,
+       "titleSize": 22,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "contentWidth": "full",
+       "width": 100,
+       "widthUnit": "%",
+       "minHeight": 0,
+       "minHeightUnit": "px",
+       "direction": "row",
+       "justify": "start",
+       "align": "stretch",
+       "wrap": true,
+       "stackMobile": true,
+       "gapX": 32,
+       "gapY": 32,
+       "gridCols": 2,
+       "gridRows": 1,
+       "margin": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+       },
+       "padding": {
+        "t": 16,
+        "r": 0,
+        "b": 96,
+        "l": 0
+       },
+       "borderStyle": "none",
+       "borderWidth": 1,
+       "borderColor": "#d0d4db",
+       "radius": 0,
+       "shadow": "none",
+       "zIndex": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "error-404",
+   "type": "error-404",
+   "title": "404 page",
+   "conditions": [
+    "include/404"
+   ],
+   "priority": 0,
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_y9934hh",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "This session is not on the schedule",
+       "accent": "",
+       "body": "The page you were looking for has moved or never existed.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_nnzjm78",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Find your way back.",
+       "body": "The schedule and the tickets are one click away.",
+       "primary": "See the schedule",
+       "secondary": "Back to the home page",
+       "primaryHref": "/schedule/",
+       "secondaryHref": "/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#B43226"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "pages": [
+  {
+   "key": "schedule",
+   "slug": "schedule",
+   "title": "Schedule",
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_130eyuk",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Schedule",
+       "accent": "",
+       "body": "Summit Week runs from 12 to 14 May 2027 at Riverside Hall. Doors open at 8:30 every day; talks start at 9:30 and the last session ends at 18:00.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_yeb2nj9",
+      "kind": "steps",
+      "name": "Steps",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Schedule",
+       "title": "Three days, three themes.",
+       "variant": "timeline"
+      },
+      "items": [
+       {
+        "id": "i_7gw1mf8",
+        "title": "Day 1 · Tuesday 12 May · Build",
+        "text": "Opening keynote at 9:30, then talks on architecture, performance and developer tools. Welcome drinks on the terrace from 18:30."
+       },
+       {
+        "id": "i_z48s0x9",
+        "title": "Day 2 · Wednesday 13 May · Design",
+        "text": "Design systems, accessibility and product research on the main stage; hands-on workshops in the side rooms all day."
+       },
+       {
+        "id": "i_sqpff2j",
+        "title": "Day 3 · Thursday 14 May · Ship",
+        "text": "Talks on launching, measuring and running products, a live demo session and the closing keynote at 17:00."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F2EFFB"
+      },
+      "grid": {
+       "gapY": 20
+      }
+     },
+     {
+      "id": "s_stcuowc",
+      "kind": "cta",
+      "name": "Call to action",
+      "hidden": false,
+      "content": {
+       "title": "Pick your sessions.",
+       "body": "A full pass covers all talks and two workshops of your choice.",
+       "primary": "Get tickets",
+       "secondary": "Meet the speakers",
+       "primaryHref": "/tickets/",
+       "secondaryHref": "/speakers/"
+      },
+      "items": [],
+      "style": {
+       "palette": "brand",
+       "align": "center",
+       "padding": 120,
+       "titleSize": 64,
+       "hideOn": [],
+       "bg": "#B43226"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "speakers",
+   "slug": "speakers",
+   "title": "Speakers",
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_pfhhfcb",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Speakers",
+       "accent": "",
+       "body": "Sixty-four speakers from product teams, design studios and open-source projects. Here are a few of the people opening each day.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_ry2ux58",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Speakers",
+       "title": "Learn from people who ship.",
+       "body": "Keynotes and workshop leads from teams that build the tools you use every day.",
+       "variant": "bento"
+      },
+      "items": [
+       {
+        "id": "i_zu9rdrt",
+        "title": "Dana Okafor · Opening keynote",
+        "text": "Principal engineer at Lumen Cloud, on building platforms that stay small as teams grow.",
+        "icon": "mic"
+       },
+       {
+        "id": "i_a59x1h4",
+        "title": "Tomás Reyes",
+        "text": "Design systems lead at Fieldnote, on tokens, themes and one source of truth.",
+        "icon": "palette"
+       },
+       {
+        "id": "i_s3ujxrg",
+        "title": "Priya Natarajan",
+        "text": "Accessibility researcher, on testing with real assistive technology.",
+        "icon": "eye"
+       },
+       {
+        "id": "i_2h91ti3",
+        "title": "Jonas Weber",
+        "text": "Maintainer of an open-source build tool, on fast feedback loops.",
+        "icon": "terminal"
+       },
+       {
+        "id": "i_nid7ygw",
+        "title": "Aiko Tanaka · Closing keynote",
+        "text": "Head of product at Harbor Apps, on what to measure after launch day.",
+        "icon": "chart"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      }
+     },
+     {
+      "id": "s_ro4euh5",
+      "kind": "quote",
+      "name": "Testimonial",
+      "hidden": false,
+      "content": {
+       "quote": "The best crowd I have spoken to: sharp questions, and the hallway conversations went on long after my talk.",
+       "author": "Dana Okafor",
+       "role": "Opening keynote, 2026 and 2027",
+       "handle": "@danaokafor",
+       "variant": "social-post"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 40,
+       "hideOn": [],
+       "bg": "#F2EFFB"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  },
+  {
+   "key": "tickets",
+   "slug": "tickets",
+   "title": "Tickets",
+   "doc": {
+    "site": {
+     "brand": "#B43226",
+     "fontPair": "modern",
+     "corners": "soft",
+     "headingFont": "Archivo",
+     "headingWeight": 700,
+     "bodyFont": "Inter",
+     "bodyWeight": 400
+    },
+    "sections": [
+     {
+      "id": "s_3qok4t7",
+      "kind": "hero",
+      "name": "Hero",
+      "hidden": false,
+      "content": {
+       "eyebrow": "",
+       "title": "Tickets",
+       "accent": "",
+       "body": "Choose a one-day pass, the full three days or the full pass with workshops. Student and team discounts are available; write to hello@summit-week.test.",
+       "primary": "",
+       "secondary": "",
+       "visual": "",
+       "image": "",
+       "termTitle": "",
+       "terminal": "",
+       "card1Label": "",
+       "card1Value": "",
+       "card2Label": "",
+       "card2Value": "",
+       "card2Sub": "",
+       "html": "",
+       "variant": "minimal"
+      },
+      "items": [],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 120,
+       "titleSize": 92,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      },
+      "box": {
+       "padding": {
+        "t": 168,
+        "r": 0,
+        "b": 168,
+        "l": 0
+       }
+      },
+      "bg": {
+       "decor": "none"
+      }
+     },
+     {
+      "id": "s_9jtvpvq",
+      "kind": "features",
+      "name": "Features",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Tickets",
+       "title": "Choose your pass.",
+       "body": "All passes include lunch, coffee and the evening meetups. Prices include VAT.",
+       "planButton": "Buy this pass",
+       "highlight": "Most popular",
+       "variant": "pricing-tiers"
+      },
+      "items": [
+       {
+        "id": "i_gakk3sw",
+        "title": "Day pass",
+        "text": "$249\nOne day of your choice\nAll talks that day\nLunch and coffee",
+        "icon": "calendar"
+       },
+       {
+        "id": "i_193dumk",
+        "title": "Full pass",
+        "text": "$590\nAll three days\nTwo workshops of your choice\nWelcome drinks",
+        "icon": "star"
+       },
+       {
+        "id": "i_r9y66ey",
+        "title": "Team of five",
+        "text": "$2,450\nFive full passes\nReserved seats together\nOne invoice",
+        "icon": "users"
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "center",
+       "padding": 112,
+       "titleSize": 56,
+       "hideOn": [],
+       "bg": "#F2EFFB"
+      }
+     },
+     {
+      "id": "s_9wb3dsl",
+      "kind": "faq",
+      "name": "FAQ",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Questions",
+       "title": "Before you book",
+       "variant": "plus-cards"
+      },
+      "items": [
+       {
+        "id": "i_hgm9woh",
+        "title": "Can I change the name on my ticket?",
+        "text": "Yes, free of charge until 1 May. Write to us with the order number and the new name."
+       },
+       {
+        "id": "i_oatehyw",
+        "title": "Are the talks recorded?",
+        "text": "All main-stage talks are recorded and sent to ticket holders within two weeks. Workshops are not recorded."
+       },
+       {
+        "id": "i_d43jnzs",
+        "title": "Where should I stay?",
+        "text": "We hold room blocks at two hotels near Central Station; the booking code comes with your ticket."
+       },
+       {
+        "id": "i_m0ozrq2",
+        "title": "Is the venue accessible?",
+        "text": "Riverside Hall is step-free with lifts to every floor, live captions on both stages and a quiet room."
+       }
+      ],
+      "style": {
+       "palette": "light",
+       "align": "left",
+       "padding": 112,
+       "titleSize": 52,
+       "hideOn": [],
+       "bg": "#FFFFFF"
+      }
+     },
+     {
+      "id": "s_98b60kq",
+      "kind": "form",
+      "name": "Contact form",
+      "hidden": false,
+      "content": {
+       "eyebrow": "Stay in the loop",
+       "title": "Hear first about new speakers.",
+       "body": "One email a month with speaker news, the workshop list and the day the next tickets go on sale.",
+       "primary": "Subscribe",
+       "note": "No spam. Unsubscribe with one click.",
+       "variant": "newsletter"
+      },
+      "items": [],
+      "style": {
+       "palette": "dark",
+       "align": "left",
+       "padding": 104,
+       "titleSize": 44,
+       "hideOn": [],
+       "bg": "#1A1740"
+      }
+     }
+    ]
+   },
+   "page": {
+    "layout": "site"
+   }
+  }
+ ]
+}

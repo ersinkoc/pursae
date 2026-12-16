@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Morning Crumb",
+  "blogdescription": "Sourdough, pastries and good coffee"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/morning-crumb-hero.jpg",
+   "alt": "A round sourdough loaf, croissants and a cup of coffee on a wooden board"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/morning-crumb-about.jpg",
+   "alt": "The bakery at dawn with the oven glowing and loaves cooling on racks"
+  },
+  {
+   "id": "counter",
+   "file": "demo/images/morning-crumb-counter.jpg",
+   "alt": "The pastry counter with cinnamon buns, tarts and a layered cake under a glass dome"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Neighbourhood bakery &amp; café</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Bread worth getting up for and coffee to go with it.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Slow-fermented sourdough, flaky pastries and cakes made by hand every morning on Linden Street. Stay for a cup or take a warm loaf home.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"A round sourdough loaf, croissants and a cup of coffee on a wooden board\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Baked this morning.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Country sourdough</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A 36-hour rise, a dark crackling crust and an open, tangy crumb.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Butter croissants</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Laminated over two days with cultured butter. Plain, almond or chocolate.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Cardamom buns</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Our Saturday favourite, knotted by hand and brushed with syrup.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Coffee from the corner roaster</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Espresso, filter and oat flat whites from beans roasted two streets away.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "menu",
+   "title": "Menu",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Baked daily</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Menu</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Bread, pastries and cakes baked every morning, with coffee from a roaster down the street. The counter changes a little each day.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"The bakery at dawn with the oven glowing and loaves cooling on racks\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">From the oven this morning.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Country sourdough · 7</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Our everyday loaf, wheat and a little rye, 36 hours from mixing to oven.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Seeded rye · 8</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Dense, dark and full of sunflower, flax and pumpkin seeds.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Butter croissant · 3.5</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Also almond (4.5) and pain au chocolat (4).</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Cardamom bun · 4</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Knotted by hand, brushed with syrup and pearl sugar.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Seasonal fruit tart · 5</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Vanilla custard and whatever the market has: berries, plums or apples.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Flat white · 4</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Espresso, filter coffee, chai and hot chocolate too; oat milk at no extra cost.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "our-bakery",
+   "title": "Our bakery",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Our story</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Our bakery</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Morning Crumb opened in an old corner shop on Linden Street with one oven and a jar of sourdough starter. We still bake everything in the room behind the counter.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">From dough to counter.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">4 am · Shaping</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Yesterday’s dough comes out of the cold room and is shaped by hand.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">6 am · Baking</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Loaves first, then croissants and buns while the oven is hottest.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">7 am · Doors open</h3><!-- /wp:heading --><!-- wp:paragraph --><p>The first bread is still warm when the first neighbours come in.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">2 pm · Tomorrow’s dough</h3><!-- /wp:heading --><!-- wp:paragraph --><p>We mix and fold for the next morning and feed the starter.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "visit",
+   "title": "Visit & cake orders",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Visit &amp; cake orders</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Visit &amp; cake orders</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Find us at 27 Linden Street, Tuesday to Sunday. Cakes and pastry boxes can be ordered with three days’ notice.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Morning Crumb menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Menu",
+     "page": "menu"
+    },
+    {
+     "title": "Our bakery",
+     "page": "our-bakery"
+    },
+    {
+     "title": "Visit",
+     "page": "visit"
+    }
+   ]
+  },
+  {
+   "name": "Morning Crumb footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Menu",
+     "page": "menu"
+    },
+    {
+     "title": "Our bakery",
+     "page": "our-bakery"
+    },
+    {
+     "title": "Visit & cake orders",
+     "page": "visit"
+    }
+   ]
+  }
+ ]
+}

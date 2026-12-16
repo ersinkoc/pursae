@@ -157,6 +157,20 @@
 		document.querySelectorAll( '#web-builder-add-template-button, .web-builder-add-template-link' ).forEach( function( a ) {
 			a.addEventListener( 'click', openAdd );
 		} );
+		// The site map: another header, footer or popup asks where it should show first.
+		document.querySelectorAll( '.web-builder-map-another' ).forEach( function( a ) {
+			a.addEventListener( 'click', function( e ) {
+				var type = a.getAttribute( 'data-type' );
+				var card = addForm.querySelector( 'input[name="type"][value="' + type + '"]' );
+				if ( card ) {
+					card.checked = true;
+					typeSel.value = '';
+				} else {
+					typeSel.value = type;
+				}
+				openAdd( e );
+			} );
+		} );
 		if ( location.hash === '#web-builder-add-template' ) {
 			openAdd();
 		}
@@ -651,7 +665,7 @@
 
 	document.querySelectorAll( '.web-builder-edit-conditions' ).forEach( function( b ) {
 		b.addEventListener( 'click', function() {
-			openConditions( b.closest( 'tr' ) );
+			openConditions( b.closest( '[data-conditions]' ) );
 		} );
 	} );
 
@@ -767,6 +781,66 @@
 			} );
 		} );
 	}
+
+	/* ---------- site map ---------- */
+
+	// A card's frame draws the page 1280 px wide, scaled to the card; a footer's frame shows the end of the page.
+	var fitThumb = function( box ) {
+		box.style.setProperty( '--wbm-k', box.clientWidth / 1280 );
+	};
+	var thumbs = document.querySelectorAll( '.wbm-thumb' );
+	var sizes = window.ResizeObserver ? new ResizeObserver( function( list ) {
+		list.forEach( function( e ) {
+			fitThumb( e.target );
+		} );
+	} ) : null;
+	thumbs.forEach( function( box ) {
+		fitThumb( box );
+		if ( sizes ) {
+			sizes.observe( box );
+		}
+		var frame = box.querySelector( 'iframe' );
+		if ( ! frame ) {
+			return;
+		}
+		var ready = function() {
+			try {
+				var doc = frame.contentDocument;
+				if ( ! doc || ! doc.body || doc.URL === 'about:blank' ) {
+					return;
+				}
+				if ( box.classList.contains( 'is-bottom' ) ) {
+					doc.documentElement.style.scrollBehavior = 'auto';
+					frame.contentWindow.scrollTo( 0, doc.documentElement.scrollHeight );
+				}
+			} catch ( err ) {
+				return;
+			}
+			box.classList.add( 'is-ready' );
+		};
+		frame.addEventListener( 'load', ready );
+		ready();
+	} );
+	// One open menu at a time; a click elsewhere or Escape closes it.
+	var menus = document.querySelectorAll( '.wbm-more' );
+	document.addEventListener( 'click', function( e ) {
+		menus.forEach( function( m ) {
+			if ( m.open && ! m.contains( e.target ) ) {
+				m.open = false;
+			}
+		} );
+	} );
+	document.addEventListener( 'keydown', function( e ) {
+		if ( e.key !== 'Escape' ) {
+			return;
+		}
+		menus.forEach( function( m ) {
+			if ( m.open ) {
+				m.open = false;
+				m.querySelector( 'summary' ).focus();
+			}
+		} );
+	} );
 
 	/* ---------- confirm links ---------- */
 

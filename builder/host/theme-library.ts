@@ -12,7 +12,6 @@ import type { DocState, PageSettings } from '@/builder/types'
 import type { DocumentResponse, PublishRequest, PublishResponse, RenderOptions } from './contract'
 import { routes } from './contract'
 import { t } from './i18n'
-import { tl } from './theme-library-tr'
 import { buildPublishRequest, loadLiveRenderer, type RendererLoader } from './publish'
 import type { RestClient } from './rest'
 import { isRestError } from './rest'
@@ -40,8 +39,6 @@ export interface ThemeCard {
   store: boolean
   imported: boolean
   error?: string
-  /** The theme ships its pages as a site: it is imported 1:1 through the HTML site import (POST site → {url}). */
-  site?: boolean
 }
 
 export interface ThemesResponse {
@@ -81,7 +78,6 @@ export const themeRoutes = {
   list: () => 'web-builder/v2/themes',
   import: (slug: string) => `web-builder/v2/themes/${encodeURIComponent(slug)}/import`,
   finish: (slug: string) => `web-builder/v2/themes/${encodeURIComponent(slug)}/finish`,
-  site: (slug: string) => `web-builder/v2/themes/${encodeURIComponent(slug)}/site`,
 }
 
 /* ---------- Controller ---------- */
@@ -203,16 +199,28 @@ export class ThemeLibraryController {
   setMode = (mode: ImportMode) => this.set({ mode })
   setPages = (pages: boolean) => this.set({ pages })
 
-  /** Types the theme provides that the site already has published templates for. */
+  /**
+   * Types the theme provides that the site already has published templates for. A theme's site
+   * layout draws the header and the footer, so the site's Header and Footer templates count too
+   * (the server disables them on replace).
+   */
   conflicts(card: ThemeCard | null = this.state.selected): { type: string; label: string; count: number }[] {
     if (!card || !this.state.data) return []
     const seen = new Set<string>()
     const out: { type: string; label: string; count: number }[] = []
+    const add = (type: string, label: string) => {
+      const n = this.state.data?.existing[type] ?? 0
+      if (n > 0 && !seen.has(type)) {
+        seen.add(type)
+        out.push({ type, label, count: n })
+      }
+    }
     for (const p of card.templates) {
-      const n = this.state.data.existing[p.type ?? ''] ?? 0
-      if (p.type && n > 0 && !seen.has(p.type)) {
-        seen.add(p.type)
-        out.push({ type: p.type, label: p.label, count: n })
+      if (!p.type) continue
+      add(p.type, p.label)
+      if (p.type === 'layout') {
+        add('header', 'Header')
+        add('footer', 'Footer')
       }
     }
     return out
@@ -224,18 +232,6 @@ export class ThemeLibraryController {
     if (!card || this.busy) return
     const { mode, pages } = this.state
     const rest = this.d.rest
-    if (card.site) {
-      // A site theme: the server stages its pages for the HTML site import, whose analysis step
-      // shows what is created and imports it on the user's confirmation.
-      this.set({ phase: 'working', step: tl('Preparing the theme…'), done: 0, total: 1, message: '', result: null })
-      try {
-        const r = (await rest.request<{ url: string }>('POST', themeRoutes.site(card.slug))).data
-        ;(window.top ?? window).location.assign(r.url)
-      } catch (e) {
-        this.set({ phase: 'error', message: errorText(e, t('The theme could not be imported.')) })
-      }
-      return
-    }
     const publishNow = mode === 'replace'
     this.set({ phase: 'working', step: t('Creating the templates…'), done: 0, total: 1, message: '', result: null })
     let imported: ImportResponse

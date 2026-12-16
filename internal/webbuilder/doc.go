@@ -402,7 +402,7 @@ func (n *normalizer) section(s map[string]any) bool {
 	if s["kind"] == KindCode { // the design's own markup and local styles: kept as written (privileged)
 		return true
 	}
-	delete(s, "local") // local styles belong to code sections only
+	// local (builder sections, patch 0043) is kept: the validator checks every key and declaration.
 	if content, ok := s["content"].(map[string]any); ok {
 		for k, v := range content {
 			str, ok := v.(string)
@@ -642,6 +642,7 @@ type validator struct {
 	ids       map[string]bool
 	loopDepth int             // loop sections enclosing the one being validated
 	codePaths map[string]bool // JSON pointers of code sections (longer content limits)
+	slots     int             // slot sections seen (at most one)
 }
 
 func newValidator(opts DocOptions) *validator {
@@ -796,6 +797,31 @@ func (v *validator) section(s *Section, path string, depth int) {
 		v.loop(s, path)
 	case KindNav, KindFooter:
 		v.binding(s, path)
+	case KindSlot:
+		if depth > 0 {
+			v.add(ptr(path, "kind"), VErrKind, "a slot can only be a top-level section")
+		}
+		if v.slots++; v.slots > 1 {
+			v.add(ptr(path, "kind"), VErrKind, "a layout has only one slot")
+		}
+	}
+	// Local styles of a builder section (patch 0043): element keys, raw CSS that LocalDeclOK keeps,
+	// for every author (the values go through the same CSS sanitizer as the published stylesheet).
+	if s.Kind != KindCode && s.Local != nil {
+		raw, _ := json.Marshal(s.Local)
+		for _, p := range checkLocalIDs(s.Local, len(raw), NativeLocalKeyRE) {
+			v.add(ptr(path, append([]any{"local"}, p.path...)...), VErrCSS, p.msg)
+		}
+	}
+	// Global classes of the section's elements (classes.go): element keys and class ids.
+	if s.Cls != nil {
+		if s.Kind == KindCode || s.Kind == KindSlot {
+			v.add(ptr(path, "cls"), VErrEnum, "this section kind takes no classes")
+		} else {
+			for _, p := range checkCls(s.Cls) {
+				v.add(ptr(path, append([]any{"cls"}, p.path...)...), VErrEnum, p.msg)
+			}
+		}
 	}
 	if len(s.Items) > MaxItems {
 		v.add(ptr(path, "items"), VErrTooMany, fmt.Sprintf("more than %d items", MaxItems))

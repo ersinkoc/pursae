@@ -1,7 +1,7 @@
 {
   "slug": "atlas-academy",
   "name": "Atlas Academy",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A bold, modern theme for independent online course creators: an announcement bar, an Enroll button in the header, a split hero with a highlighted headline and floating stat stickers, course catalogue cards with level pills and prices, numbered curriculum modules, student story cards, a free-lessons blog and an enroll call to action. Thick ink borders, chunky offset shadows and violet, coral and mint colours.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -27,7 +27,6 @@
   "category": "education",
   "style": "Bold neo-brutalist course site in violet, coral and mint with chunky shadows",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

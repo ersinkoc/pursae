@@ -1,0 +1,91 @@
+{
+  "slug": "still-frame",
+  "name": "Still Frame",
+  "version": "1.0.0",
+  "description": "A photographer’s portfolio for weddings, portraits and travel: a quiet text-only menu, a full-width photo hero, selected stories as a project grid, a wedding feature, how a shoot works and an underlined contact form. Instrument Serif and Work Sans, self-hosted.",
+  "author": "Pursae",
+  "author_url": "https://github.com/pursae",
+  "theme_url": "https://github.com/pursae/pursae/tree/main/library/themes/still-frame",
+  "tags": [
+    "Photography",
+    "Portfolio",
+    "Custom Colors",
+    "Custom Menu",
+    "Translation Ready",
+    "Full Width Template"
+  ],
+  "requires_core": "0.1.0",
+  "screenshot": "assets/screenshot.png",
+  "category": "photography",
+  "style": "Calm photography portfolio, warm paper and a rust accent",
+  "demo": "demo/demo.json",
+  "web_builder": "web-builder/parts.json",
+  "menu_locations": [
+    {
+      "id": "primary",
+      "name": "Primary Menu"
+    },
+    {
+      "id": "footer",
+      "name": "Footer Menu"
+    }
+  ],
+  "styles": [
+    {
+      "handle": "still-frame-style",
+      "src": "assets/style.css",
+      "deps": [],
+      "media": "all"
+    }
+  ],
+  "preload_fonts": [
+    "assets/fonts/instrument-serif.woff2"
+  ],
+  "palette": [
+    {
+      "name": "Ink",
+      "slug": "primary",
+      "color": "#1F1E1C"
+    },
+    {
+      "name": "Accent",
+      "slug": "accent",
+      "color": "#9A4E2B"
+    },
+    {
+      "name": "Text",
+      "slug": "text",
+      "color": "#3A3834"
+    },
+    {
+      "name": "Paper",
+      "slug": "paper",
+      "color": "#F8F5EF"
+    },
+    {
+      "name": "Band",
+      "slug": "cream",
+      "color": "#ECEAE6"
+    },
+    {
+      "name": "Deep",
+      "slug": "deep",
+      "color": "#1D1C1A"
+    }
+  ],
+  "supports": {
+    "post-thumbnails": true,
+    "title-tag": true,
+    "align-wide": true,
+    "responsive-embeds": true,
+    "html5": [
+      "search-form",
+      "comment-form",
+      "comment-list",
+      "gallery",
+      "caption",
+      "script",
+      "style"
+    ]
+  }
+}

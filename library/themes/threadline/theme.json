@@ -1,7 +1,7 @@
 {
   "slug": "threadline",
   "name": "Threadline",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A calm, minimal apparel boutique for Pursae Commerce. A slim announcement bar, a centred logo between the menu and the account / cart icons, an editorial hero, category tiles and generous product grids, quiet product pages and a focused checkout. Instrument Serif and Hanken Grotesk, self-hosted. Ships a complete store demo: products with sizes and colours, reviews, coupons and shipping.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -23,7 +23,6 @@
   "category": "shop",
   "style": "Minimal apparel boutique, serif and sand",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

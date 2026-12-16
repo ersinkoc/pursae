@@ -14,191 +14,23 @@
 import type { Section } from '@/builder/types'
 import { tree } from './ops'
 
-export type Device = '' | 'tablet' | 'mobile'
-export type State = '' | 'hover' | 'focus' | 'focus-visible' | 'active'
+// The generator and its types are shared with builder sections (upstream src/builder/localStyles.ts,
+// patch 0043); this module keeps the code-section selectors and the editing helpers.
+export { DEFAULT_BREAKPOINTS, DEVICES, STATES, bpsOf, declOK, localCSS, trimCss } from '@/builder/localStyles'
+export type { Breakpoints, CssOptions, Device, LocalEntry, LocalStyles, LocalVariant, State } from '@/builder/localStyles'
+import { DEVICES, STATES, bpsOf, declOK, localCSS, trimCss, type Breakpoints, type CssOptions, type Device, type LocalEntry, type LocalStyles, type State } from '@/builder/localStyles'
 
-export interface LocalVariant {
-  bp: Device
-  st: State
-  p: Record<string, string>
-}
-
-export interface LocalEntry {
-  label?: string
-  v: LocalVariant[]
-}
-
-export type LocalStyles = Record<string, LocalEntry>
-
-export interface Breakpoints {
-  tablet: number
-  mobile: number
-}
-
-/** A code section with its local styles (the field is not in upstream's Section type). */
+/** A code section with its local styles. */
 export type LocalSection = Section & { local?: LocalStyles }
-
-export const DEFAULT_BREAKPOINTS: Breakpoints = { tablet: 1023, mobile: 639 }
-export const DEVICES: Device[] = ['', 'tablet', 'mobile']
-export const STATES: State[] = ['', 'hover', 'focus', 'focus-visible', 'active']
-
-const ID_RE = /^[A-Za-z0-9_-]{1,64}$/
-const PROP_RE = /^(?:--[A-Za-z0-9_-]{1,80}|-?[a-z][a-z0-9-]{0,62})$/
-/** Go's CSSForbiddenTokens (matched after lower-casing and removing whitespace). */
-const FORBIDDEN = ['expression(', 'behavior', '-moz-binding', 'javascript:', 'vbscript:', '-o-link', '@import']
-const MAX_VALUE = 4096
-
-/** ASCII whitespace trim (Go's localTrim). */
-export const trimCss = (s: string) => s.replace(/^[ \t\n\r\f]+|[ \t\n\r\f]+$/g, '')
-
-/** Strings closed, () [] balanced (Go's cssBalanced, without unescaping). */
-function balanced(s: string): boolean {
-  const stack: string[] = []
-  for (let i = 0; i < s.length; i++) {
-    const ch = s[i]
-    if (ch === '\\') {
-      if (i + 1 >= s.length) return false
-      i++
-    } else if (ch === '"' || ch === "'") {
-      let j = i + 1
-      while (j < s.length && s[j] !== ch) {
-        if (s[j] === '\n') return false
-        if (s[j] === '\\') j++
-        j++
-      }
-      if (j >= s.length) return false
-      i = j
-    } else if (ch === '(' || ch === '[') stack.push(ch)
-    else if (ch === ')' || ch === ']') {
-      if (stack.pop() !== (ch === ')' ? '(' : '[')) return false
-    }
-  }
-  return stack.length === 0
-}
-
-/**
- * Whether name: value is a declaration local styles may hold. The structural rules match Go's
- * LocalDeclOK exactly (name pattern, no ; { } <, no comment, no control characters, balanced);
- * the content rules (forbidden tokens, javascript: URLs) are a subset of Go's sanitizer, which
- * refuses the save when they disagree.
- */
-export function declOK(name: string, value: string): boolean {
-  if (!PROP_RE.test(name)) return false
-  const v = trimCss(value)
-  if (!v || v.length > MAX_VALUE || /[<;{}]/.test(v) || v.includes('/*') || v.includes('*/') || v.endsWith('\\')) return false
-  for (let i = 0; i < v.length; i++) {
-    const c = v.charCodeAt(i)
-    if ((c < 0x20 && c !== 9) || c === 0x7f) return false
-  }
-  if (!balanced(`${name}:${v}`)) return false
-  const n = `${name}:${v}`.toLowerCase().replace(/\s+/g, '')
-  return !FORBIDDEN.some((f) => n.includes(f))
-}
-
-function bpsOf(b: Breakpoints | null | undefined): Breakpoints {
-  const out = { ...DEFAULT_BREAKPOINTS, ...(b ?? {}) }
-  if (!(out.tablet >= 768 && out.tablet <= 1439)) out.tablet = DEFAULT_BREAKPOINTS.tablet
-  if (!(out.mobile >= 390 && out.mobile <= 767) || out.mobile >= out.tablet) out.mobile = DEFAULT_BREAKPOINTS.mobile
-  return out
-}
-
-/** Byte order of Go's sort.Strings (UTF-16 code units equal bytes for the ASCII ids and names). */
-const byBytes = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
-
-export interface CssOptions {
-  /**
-   * Editor only: show element `id`'s state `st` without the pointer (the panel edits that state):
-   * its :st rules apply always (`:not(._wbf)` has the same specificity as the pseudo-class).
-   */
-  force?: { id: string; st: State } | null
-}
-
-/** The stylesheet of local styles (Go: LocalCSS). */
-export function localCSS(local: LocalStyles | undefined, bps: Breakpoints | null | undefined, sel: (id: string) => string, opts: CssOptions = {}): string {
-  if (!local) return ''
-  const ids = Object.keys(local).filter((id) => ID_RE.test(id)).sort(byBytes)
-  if (!ids.length) return ''
-  const b = bpsOf(bps)
-  let out = ''
-  for (const bp of DEVICES) {
-    const lines: string[] = []
-    for (const id of ids) {
-      for (const st of STATES) {
-        const p: Record<string, string> = {}
-        for (const v of local[id]?.v ?? []) if (v.bp === bp && v.st === st) Object.assign(p, v.p)
-        const keys = Object.keys(p).filter((k) => declOK(k, p[k])).sort(byBytes)
-        if (!keys.length) continue
-        let s = sel(id) + ':not(#_):not(#_)'
-        if (st) s += opts.force && opts.force.id === id && opts.force.st === st ? ':not(._wbf)' : ':' + st
-        lines.push(s + '{' + keys.map((k) => k + ':' + trimCss(p[k])).join(';') + '}')
-      }
-    }
-    if (!lines.length) continue
-    if (!bp) out += lines.join('\n') + '\n'
-    else out += `@media (max-width:${bp === 'mobile' ? b.mobile : b.tablet}px){\n${lines.join('\n')}\n}\n`
-  }
-  return out
-}
 
 /** Published selector (Go: LocalSelector). */
 export const classSel = (post: string) => (id: string) => `.e${post}-${id}`
 /** Frame selector: the element's data-wbc (an attribute selector weighs what a class does). */
 export const attrSel = (prefix = '') => (id: string) => `[data-wbc="${(prefix + id).replace(/["\\]/g, '\\$&')}"]`
 
-/* ---------- Reading and writing ---------- */
+/* ---------- Reading and writing (shared: upstream localStyles.ts) ---------- */
 
-/** Declarations of one variant (merged when the list repeats it). */
-export function variantOf(local: LocalStyles | undefined, id: string, bp: Device, st: State): Record<string, string> {
-  const p: Record<string, string> = {}
-  for (const v of local?.[id]?.v ?? []) if (v.bp === bp && v.st === st) Object.assign(p, v.p)
-  return p
-}
-
-/** The devices a device inherits from, nearest first (desktop first: mobile ← tablet ← desktop). */
-export const deviceChain = (bp: Device): Device[] => (bp === 'mobile' ? ['mobile', 'tablet', ''] : bp === 'tablet' ? ['tablet', ''] : [''])
-
-/**
- * The local value that applies to prop at device bp and state st, and where it is set: the
- * state's own variants (nearest device first), then the normal state's.
- */
-export function localValue(local: LocalStyles | undefined, id: string, bp: Device, st: State, prop: string): { value: string; bp: Device; st: State } | null {
-  const states: State[] = st ? [st, ''] : ['']
-  for (const s of states) {
-    for (const d of deviceChain(bp)) {
-      const v = variantOf(local, id, d, s)[prop]
-      if (v !== undefined && trimCss(v) !== '') return { value: v, bp: d, st: s }
-    }
-  }
-  return null
-}
-
-/** Sets (value) or removes (null / '') declarations of one variant; returns the new styles (pruned). */
-export function setDecls(local: LocalStyles | undefined, id: string, bp: Device, st: State, decls: Record<string, string | null>): LocalStyles {
-  const next: LocalStyles = { ...(local ?? {}) }
-  const entry: LocalEntry = next[id] ? { ...next[id], v: [...next[id].v] } : { v: [] }
-  const merged = variantOf(local, id, bp, st)
-  for (const [k, v] of Object.entries(decls)) {
-    if (v === null || trimCss(v) === '') delete merged[k]
-    else merged[k] = v
-  }
-  const others = entry.v.filter((v) => !(v.bp === bp && v.st === st))
-  entry.v = Object.keys(merged).length ? [...others, { bp, st, p: merged }] : others
-  // Canonical order: device, then state (stable JSON, the same edits give the same doc).
-  entry.v.sort((a, b) => DEVICES.indexOf(a.bp) - DEVICES.indexOf(b.bp) || STATES.indexOf(a.st) - STATES.indexOf(b.st))
-  if (entry.v.length) next[id] = entry
-  else delete next[id]
-  return next
-}
-
-/** Which device × state variants of the element hold declarations ("device|state"). */
-export function overrides(local: LocalStyles | undefined, id: string): Set<string> {
-  const out = new Set<string>()
-  for (const v of local?.[id]?.v ?? []) if (Object.keys(v.p).length) out.add(`${v.bp}|${v.st}`)
-  return out
-}
-
-/** The element's whole local style (copy style), or null. */
-export const entryOf = (local: LocalStyles | undefined, id: string): LocalEntry | null => (local?.[id]?.v.length ? JSON.parse(JSON.stringify(local[id])) : null)
+export { deviceChain, entryOf, localValue, overrides, setDecls, variantOf } from '@/builder/localStyles'
 
 /* ---------- Inline style attributes ---------- */
 

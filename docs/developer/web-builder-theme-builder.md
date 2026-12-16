@@ -32,7 +32,22 @@ features to the Theme Builder.
 
 ## Managing templates
 
-**Web Builder › Theme Builder** lists every template with its type, its display conditions in
+**Web Builder › Theme Builder** opens on a **site map**: the front page on top, the other pages
+(pages, blog list, blog posts, search results, page not found, and the store's while Pursae Commerce
+is on) below it, then what every page shares (site layout, header, footer, popups). Each place shows
+its designs side by side with a small live preview: the one on the site first, its alternatives
+after it.
+
+- **Design it** (a place without a design) and **Add an alternative** create a draft and open it in
+  the editor; another header, footer or popup asks first where it should show.
+- **Use this one** publishes an alternative and disables the published templates of the same type
+  with exactly the same display conditions (and language); nothing is deleted. Templates with other
+  conditions are not touched.
+- "Another design is shown instead" marks a published template that never shows: another one with the
+  same conditions wins, or a site layout for the entire site takes the place of the header and footer.
+
+**List** (`&view=list`; also every search, filter and the Trash) is the table: every template with its
+type, its display conditions in
 words ("Entire Site", "Category: News", "Excluded: Page 'About'"), its priority, author and date.
 The tabs filter by type; row actions are **Edit with Pursae Web Builder**, **Edit Conditions**,
 **Preview**, **Duplicate**, **Disable** / **Enable** and **Trash**. When Hello Pursae is not the
@@ -170,6 +185,10 @@ page is the whole document, for landing pages with their own navigation). While 
 active a new page starts without its own navigation and footer, set to Site templates. Pages built
 before the Theme Builder that have their own navigation or footer section stay canvas, so no page
 shows two headers.
+
+The same holds for a main template (Front Page, Single Page, …) that has its own navigation or footer
+section: the theme's minimal header and footer are left out around it. Published Header and Footer
+templates still show.
 
 A static front page built in the builder shows its own design; a Front Page template is used when
 the front page has none (or when the front page is the blog).

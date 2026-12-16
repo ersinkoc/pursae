@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E0FA"/><stop offset="1" stop-color="#FBE3DA"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8FA0E8"/><stop offset="1" stop-color="#4C3FB0"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6D6BC4"/><stop offset="1" stop-color="#2C2770"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <circle cx="1280" cy="260" r="110" fill="#F5A08E" opacity=".8"/>
+  <!-- hall: boat-shed roof -->
+  <path d="M260 820 V420 L800 220 L1340 420 V820 Z" fill="url(#glass)"/>
+  <path d="M260 420 L800 220 L1340 420" fill="none" stroke="#1E1A4D" stroke-width="22" stroke-linejoin="round"/>
+  <g stroke="#E6E0FA" stroke-opacity=".6" stroke-width="6">
+    <path d="M395 370 V820 M530 320 V820 M665 270 V820 M800 220 V820 M935 270 V820 M1070 320 V820 M1205 370 V820"/>
+    <path d="M260 560 H1340 M260 690 H1340"/>
+  </g>
+  <!-- banners -->
+  <rect x="440" y="440" width="60" height="200" fill="#CF3A2C"/><rect x="1100" y="440" width="60" height="200" fill="#CF3A2C"/>
+  <!-- terrace -->
+  <rect x="200" y="820" width="1200" height="40" fill="#1E1A4D"/>
+  <g fill="#FFFFFF"><circle cx="380" cy="800" r="18"/><circle cx="560" cy="800" r="18"/><circle cx="1040" cy="800" r="18"/><circle cx="1220" cy="800" r="18"/></g>
+  <g fill="#CF3A2C"><path d="M340 760 h80 l-40 -50 Z"/><path d="M1180 760 h80 l-40 -50 Z"/></g>
+  <!-- trees -->
+  <g fill="#3F3A8A"><circle cx="150" cy="720" r="90"/><circle cx="1470" cy="700" r="100"/></g>
+  <rect x="140" y="760" width="20" height="100" fill="#1E1A4D"/><rect x="1460" y="760" width="20" height="100" fill="#1E1A4D"/>
+  <!-- river -->
+  <rect y="860" width="1600" height="340" fill="url(#water)"/>
+  <g stroke="#B7B3F0" stroke-opacity=".5" stroke-width="8" stroke-linecap="round">
+    <path d="M200 940 h220 M700 980 h300 M1150 930 h200 M400 1060 h260 M1000 1100 h280"/>
+  </g>
+  <path d="M260 860 H1340 L1180 1040 H420 Z" fill="#4C3FB0" opacity=".35"/>
+  <rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

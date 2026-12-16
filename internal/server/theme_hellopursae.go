@@ -46,6 +46,13 @@ type wbThemePartsView struct {
 	// Canvas is a builder page with layout canvas: the theme prints neither a header nor a footer
 	// (no part, no wrapper, no default markup), only Main between its head and footer hooks.
 	Canvas bool
+	// NoHeader / NoFooter: the page chose no header / footer (PageSettings.Header / Footer
+	// "none"), or the main template has its own menu or footer section and no such template is
+	// published: the theme prints neither that part nor its default.
+	NoHeader, NoFooter bool
+	// HeaderClass: classes added to div.wb-part-header by the site layout's region settings
+	// (wb-part-sticky, wb-part-overlay; webbuilder.LayoutSettings).
+	HeaderClass string
 	// HeaderCode, MainCode and FooterCode: the part is made of code sections only (a design's own
 	// markup, internal/webbuilder/code.go); the theme prints it without its wrapper element, and a
 	// code main gets no default header or footer (the design brings its own, or a template does).

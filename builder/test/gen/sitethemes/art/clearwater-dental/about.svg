@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF8F5"/><stop offset="1" stop-color="#D8EDE8"/></linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17938B"/><stop offset="1" stop-color="#0D6F6A"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9DCC6"/><stop offset="1" stop-color="#D9C8AC"/></linearGradient>
+    <linearGradient id="tank" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B7E4F0"/><stop offset="1" stop-color="#6FC2D6"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#wall)"/>
+  <rect y="880" width="1600" height="320" fill="url(#floor)"/>
+  <rect y="870" width="1600" height="16" fill="#C3DAD4"/>
+  <!-- wall art: round mirror and arch shelf -->
+  <circle cx="560" cy="330" r="120" fill="#FFFFFF" stroke="#BFD8D2" stroke-width="10"/>
+  <circle cx="560" cy="330" r="86" fill="#E3F2EF"/>
+  <path d="M1120 520 L1120 300 Q1120 180 1240 180 Q1360 180 1360 300 L1360 520 Z" fill="#F7E3D7"/>
+  <!-- sofa -->
+  <rect x="260" y="560" width="620" height="200" rx="60" fill="url(#sofa)"/>
+  <rect x="220" y="680" width="700" height="150" rx="50" fill="url(#sofa)"/>
+  <rect x="300" y="700" width="260" height="70" rx="30" fill="#1FA79E"/><rect x="580" y="700" width="260" height="70" rx="30" fill="#1FA79E"/>
+  <rect x="270" y="830" width="20" height="60" rx="8" fill="#0F3B3A"/><rect x="850" y="830" width="20" height="60" rx="8" fill="#0F3B3A"/>
+  <circle cx="370" cy="640" r="44" fill="#F07D62"/>
+  <!-- side table + fish tank -->
+  <rect x="1000" y="640" width="300" height="250" rx="20" fill="#FFFFFF" stroke="#C6DCD8" stroke-width="6"/>
+  <rect x="1020" y="520" width="260" height="140" rx="18" fill="url(#tank)" stroke="#FFFFFF" stroke-width="8"/>
+  <g fill="#F07D62"><ellipse cx="1100" cy="580" rx="24" ry="13"/><path d="M1076 580 L1056 566 L1056 594 Z"/></g>
+  <g fill="#F6B44A"><ellipse cx="1200" cy="610" rx="18" ry="10"/><path d="M1218 610 L1234 600 L1234 620 Z"/></g>
+  <path d="M1050 660 Q1060 610 1050 580 M1250 660 Q1240 620 1256 590" stroke="#3E9585" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- kids corner -->
+  <rect x="1360" y="780" width="140" height="110" rx="16" fill="#F7E3D7"/>
+  <rect x="1380" y="740" width="50" height="50" rx="8" fill="#F6B44A"/><rect x="1440" y="750" width="44" height="40" rx="8" fill="#0B7A75"/><rect x="1405" y="700" width="46" height="46" rx="8" fill="#F07D62"/>
+  <!-- plant -->
+  <path d="M90 890 L70 720 L210 720 L190 890 Z" fill="#FFFFFF" stroke="#C6DCD8" stroke-width="6"/>
+  <g fill="#3E9585"><ellipse cx="110" cy="610" rx="30" ry="110" transform="rotate(-20 110 610)"/><ellipse cx="170" cy="590" rx="30" ry="120" transform="rotate(18 170 590)"/><ellipse cx="140" cy="640" rx="26" ry="80"/></g>
+  <!-- rug -->
+  <ellipse cx="640" cy="1010" rx="460" ry="70" fill="#CDE8E2"/>
+  <rect width="1600" height="1200" filter="url(#grain)"/>
+</svg>

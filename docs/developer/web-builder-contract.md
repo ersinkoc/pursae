@@ -778,11 +778,12 @@ built from them.
 | Request body | ≤ 4 MiB |
 | Top-level sections | ≤ 200 |
 | Items per section | ≤ 500 |
-| `Item.sub` nesting | ≤ 4 |
+| `Item.sub` nesting | ≤ 8 (≤ 4 before patch 0045) |
 | Ids (section, item, saved component) | `^[A-Za-z0-9_-]{1,64}$`, unique per doc |
 | `kind` | `nav hero banner features media steps quote faq cta footer text image form layout html custom`, and `loop` (§11.4) once its validation lands |
 | `Item.dyn` | DynSettings (§11.4): enums, lengths and ranges of that table; only on a layout cell whose `title` is a dynamic widget |
 | `PageSettings.layout` | `site`, `canvas` or absent |
+| `PageSettings.header`, `footer` | absent, `none` or a template id (`^[1-9][0-9]{0,17}$`) |
 | Strings | ≤ 64 KiB; `content.html` of a `html` section ≤ 256 KiB |
 | Rich text in content strings | upstream rich.ts subset: `b i u s code a(href) br ul ol li`, and `span` whose only style is a color (`style="color: rgb(…)"`, patch 0017) |
 | `href` | `http`, `https`, `mailto`, `tel`, `#…`, relative |
@@ -790,6 +791,19 @@ built from them.
 | `bg.decorSvg` | sanitized to the SVG subset below |
 | CSS strings (`style.css`, `els.*.bgImage`, `border`, `shadow`) | no `</style`, CSS rules of §8.3 |
 | Privileged (`unfiltered_html` only; with an Application Password also the `themes` scope or full access) | `html` sections, `style.css` |
+
+**Sections in container cells** (patch 0045). A layout cell's `sub` is usually a `layout` section
+(an inner container), but any builder kind validates there except `code` (top level only). The editor
+offers the ready-made kinds as widgets (`WIDGET_KINDS`: hero, features, steps, media, quote, faq, cta,
+text, image, form — not nav / footer / code / html / loop / custom / banner). A nested ready-made
+section renders exactly the markup it renders at the top level, wrapped in
+`<div id="{cssId or id}" class="nf @container" data-section>` with its own palette, background, side
+padding and motion data (the `@container` makes its responsive classes follow the cell's width); a
+nested form posts to its own section id. `DocFonts` reads local font families at every depth.
+Patch 0046: a nested ready-made section switches designs like a top-level one (inspector, context
+menu, design library); MCP `web_builder_edit_page` op `nest` (`section_id` a container, `item_id` an
+empty cell, `section` a spec) puts one in a cell, and `update` / `remove` reach sections at any depth
+(`remove` empties the cell); `move` and `duplicate` stay top-level.
 
 Enum fields with unknown values are a 422 `bad_value`. Fields the Go types do not know are kept
 as sent (the stored doc is the client JSON with privileged fields removed at the JSON level).
@@ -826,7 +840,7 @@ section id:
   `[A-Za-z0-9_-]{1,64}`; property names `--custom` or `-?[a-z][a-z0-9-]*`; values pass the CSS
   sanitizer's declaration rules (forbidden tokens, URL schemes, balanced) and hold no `;`, `{`, `}`,
   `<`, comment or control character, at most 4096 bytes; at most 2000 elements, 15 variants, 120
-  properties per variant, 512 KB in all. `local` on any other section kind is dropped.
+  properties per variant, 512 KB in all. Other section kinds take `local` too (below).
 - Privileged like `content.html`: the code section is kept whole for users without `unfiltered_html`
   (above), so their edits of `local` are ignored and reported in `stripped`.
 - Publish: `FillCode` adds the class `e{post}-{id}` to every element with a printed declaration
@@ -838,6 +852,66 @@ section id:
   (`wb_design_kits[slug].breakpoints`, suggested from the kit's stylesheets on commit; default
   1023 / 639). A doc without local styles publishes exactly what it published before. The editor's
   TypeScript generator prints the same bytes (shared fixtures `internal/webbuilder/testdata/local`).
+
+**Local styles of builder sections** (`local` on every kind but `code`; patch 0043, upstream
+`src/builder/localStyles.ts`, Go `NativeLocalCSS`). The same shape, keyed by the element key the
+section's `els` uses (`title`, `items.{item id}.text`, `^[A-Za-z0-9_][A-Za-z0-9_.-]{0,95}$`):
+
+- Validation for every author (no `unfiltered_html` needed: the values pass the same declaration rules
+  as code sections and the published stylesheet goes through the CSS sanitizer); 422 `bad_css` at
+  `/sections/i/local/{key}/…`; the same limits. Nested containers (`items[].sub`) carry their own.
+- Publish: `renderStatic` keeps `data-wb-el="{section id}:{key}"` on every element with a printed
+  declaration and appends, after the page's other generated CSS, one rule per device × element × state
+  `[data-wb-el="{section id}:{key}"]:not(#_):not(#_)[:state]{…}`; the devices are
+  `@container (max-width:1023px)` and `@container (max-width:639px)` (the page root `.wb-page` and the
+  editor canvas are the query containers). The editor canvas prints the same rules against `data-el`.
+  A doc without local styles renders exactly what it rendered before.
+- Every printed declaration is `!important` (patch 0044; a value already ending in `!important` is
+  kept as written): the renderers set some properties in the element's `style` attribute (a hero
+  highlight's colour, a heading's size), which no rule beats otherwise. Among local rules the cascade
+  is unchanged (all important: specificity, then order — device, then state).
+- Editor (patch 0044): Studio mode, an element's or a layout cell's Advanced tab, panel "Device and
+  state styles". The device is the editor's own (top bar), the state a tab (normal, hover, focus,
+  pressed); the state being edited is shown on the canvas without the pointer. Values are raw CSS, saved
+  when valid; inherited values (wider device, normal state) are listed. Duplicating a section, a
+  container, an item, a node or a cell copies its keys onto the new item ids (els and local); deleting a
+  free-form node drops them.
+- MCP: `web_builder_build_page` section specs and `web_builder_edit_page` `update` take `local`
+  (merged per key; `null` removes one); `duplicate` renames item keys; `web_builder_get_page` shows it.
+
+**Global classes** (patch 0049; `internal/webbuilder/classes.go`, `internal/server/webbuilder_classes.go`,
+upstream `localStyles.ts` `classesCSS`). Named style sets of the site, applied to builder-section
+elements by id; a class edit shows on every page at once, without publishing them again.
+
+- Storage: option `web_builder_classes`, JSON in the shape of local styles keyed by class id
+  (`^c_[a-z0-9]{4,24}$`): `{"c_btn01": {"label": "Button", "v": [{bp, st, p}]}}`. `label` is the
+  class's name (required, 1…80 bytes, no `<>"`). At most 500 classes, 512 KB; variants and values
+  follow the local-style rules above.
+- A section names its elements' classes in **`cls`** (element key → class ids, at most 8 per element,
+  every kind but `code` and `slot`; 422 at `/sections/i/cls/…`). Copies and deletions carry `cls`
+  like `local`. `renderStatic` prints `data-wb-cls="<id> <id>"` (valid ids, unique, byte order) on
+  the element; the snapshot holds no class CSS.
+- The server prints `<style id="wb-classes">` (`ClassesCSS`, through the CSS sanitizer, cached per
+  option value) on a page whose markup (the page, its theme parts or its popups) has a `data-wb-cls`
+  attribute, before the page's own CSS: one rule per device × class × state
+  `[data-wb-cls~="<id>"]:not(#_):not(#_)[:state]{…}`, every declaration `!important`, devices
+  `@container` 1023 / 639. An element's own local styles have the same specificity and come later, so
+  they win over its classes; between classes the later id wins.
+- REST `GET web-builder/v2/classes` (`edit_posts`) → `{classes}`; `PUT` `{classes}` replaces them all
+  (`edit_theme_options`; 422 `wb_bad_classes` with `problems`, or when the sanitizer would change the
+  stylesheet), purges the page cache.
+- Boot: `site.classes` for every editor user, `site.classesEditable` with `edit_theme_options`.
+- Editor (Studio mode, the element's "Device and state styles" panel): chips of the element's
+  classes (click edits the class, × removes it), a picker of the site's other classes, *New class* /
+  *Class from these styles* (moves the element's own local styles into the new class). While a class
+  is edited the rows write the class; its name and *Delete* are above them. The editor keeps its edits
+  in `doc.wbClasses`, a working copy the host never saves with the page; publishing the page sends it
+  with `PUT classes` when it differs from the stored classes. Without `edit_theme_options` classes can
+  only be applied and removed.
+- MCP: `web_builder_catalog` lists the classes (`classes: [{id, name}]`); build specs and the
+  `update` op take `cls` (merged per key, `null` removes one); `duplicate` renames item keys;
+  `web_builder_get_page` shows it.
+- Not yet: a class's font-family loads no web font.
 
 **Content bindings** (`content.binds`, code sections only; `internal/webbuilder/codebind.go`,
 `builder/host/elements/bind.ts`; [Binding to content](web-builder-code-sections.md#binding-to-content)).
@@ -1069,12 +1143,14 @@ a template is an ordinary builder document of another post type. Migration
 
 ### 11.2 Template types
 
-Header and footer fill their own location; every other type fills **main**. A main template is
+Header and footer fill their own location; a site layout (`layout`, §11.13) fills both; every
+other type fills **main**. A main template is
 considered only on the views of its type (the *view gate*), before conditions are scored: a
 single template never renders an archive, even with `include/general`.
 
 | Type | Label | Location | Views | Default conditions | Starter | Default preview |
 |------|-------|----------|-------|--------------------|---------|-----------------|
+| `layout` | Site Layout | header and footer (§11.13) | all | `include/general` | `layout` | `front` |
 | `header` | Header | header | all | `include/general` | `header` | `front` |
 | `footer` | Footer | footer | all | `include/general` | `footer` | `front` |
 | `single-post` | Single Post | main | singular | `include/singular/post` | `single` | `latest` |
@@ -1095,7 +1171,7 @@ Views: **singular** = a single post, page or custom post type entry (a static fr
 with `include/archive` or `include/general` it never renders a term, date, author or post type
 archive.
 
-Starters (`blank header footer single archive search product product-archive`, upstream
+Starters (`blank layout header footer single archive search product product-archive`, upstream
 `dynamic/starters.ts`) are loaded by the editor when a template's doc is empty; `blank` is an
 empty doc.
 
@@ -1245,8 +1321,19 @@ or `canvas` (the page is the whole document). Absent = `canvas` when the doc has
 `nav` or `footer` section (pages built before the Theme Builder, so no page shows two headers),
 else `site` (`DefaultPageLayout`). It only matters while Hello Pursae renders the front; templates
 ignore it. The server keeps unknown PageSettings keys when it merges post fields
-(`wbPageMerge`). While Hello Pursae is active, a new page starts without nav and footer and with
-`layout: 'site'`.
+(`wbPageMerge`) but drops a `layout`, `header` or `footer` it does not know (`wbPage`). While
+Hello Pursae is active, a new page starts without nav and footer and with `layout: 'site'`.
+
+**`PageSettings.header` / `footer`** (patch 0047): the page's own choice while its layout is
+`site`. Absent follows the display conditions (§11.3); `none` shows no header / footer at all
+(Hello Pursae prints no default either: `wbThemePartsView.NoHeader` / `NoFooter`); a template id
+(decimal string, `ValidPagePart`) shows that published template of the same location, in its
+translation for the request language; a site layout's id shows that layout's region (§11.13). A
+gone, unpublished or wrong-location id falls back to the conditions' winner; `?wb_template_preview`
+of that location (or of a site layout) still wins. The editor lists the choices from
+`Boot.site.partChoices` (published header, footer and site layout templates, id, title and type,
+for every editor user: they only name public site parts); the locked code parts of the editor
+(`Boot.codeParts`) follow the same choice.
 
 ### 11.5 Snapshot placeholders
 
@@ -1568,3 +1655,39 @@ store's strings).
   priceHtml, onSale, inStock, stockHtml, rating, ratingCount, shortHtml, contentHtml, image,
   gallery, categories: number[], addToCartText}`; `shortHtml`, `contentHtml` and `gallery` only
   for the preview product.
+
+### 11.13 Site layout
+
+Patch `0048-site-layout.patch`. A `layout` template is one doc for the top and the bottom of every
+page it covers: the sections above its **slot** section are the header region, those below it the
+footer region, and the page goes in between.
+
+- **Slot** (`SectionKind 'slot'`, Go `KindSlot`): top level only, at most one per doc (the
+  validator rejects a second or a nested one), no content or settings. `renderStatic` prints it as
+  `LayoutSlotMarkup` (`<div data-wb-layout-slot=""></div>`), a direct child of the snapshot root,
+  even when hidden; the fallback HTML skips it. The editor draws a placeholder and never deletes,
+  duplicates, hides, copies, saves, moves or nests it (`isSlot`, reducer guards); it is not in any
+  add menu, the AI tools or the MCP catalog. The `layout` starter is the header starter, the slot,
+  the footer starter.
+- **Front** (`wbThemeParts`, `wbRegion`): per region, in order: a previewed template of that
+  location; the page's own `PageSettings.header` / `footer` (`none` hides, an id picks a header,
+  footer or another layout's region); the site layout that wins by its display conditions
+  (§11.3; location `layout`); else the header / footer template that wins. A site layout so beats
+  header and footer templates everywhere it applies. The published snapshot is filled once and
+  cut at the slot (`webbuilder.SplitLayout`: each region keeps the root element); without a slot
+  the whole layout is the header region. An empty region prints nothing, not Hello Pursae's
+  default either. Its CSS is printed once; the admin bar shows one *Edit Layout*.
+- **Region settings** (the slot's panel; slot `content` keys, `"1"` on): `sticky` (the header
+  region stays on top while the page scrolls), `overlay` (it lies over the page's first section,
+  its top-level sections transparent), `stretch` (the footer region sits at the bottom of a page
+  shorter than the window). The server reads them from the stored doc (`webbuilder.LayoutSettings`,
+  cached per revision): Hello Pursae's header wrapper gets `wb-part-sticky` / `wb-part-overlay`
+  (`wbThemePartsView.HeaderClass`), the body `wb-foot-bottom`, and `<style id="wb-regions">` is
+  printed on such a page only. The header's settings come from the layout that fills the header,
+  the footer's from the one that fills the footer.
+- **Make a site layout** (Theme Builder list, `action=make-layout`, `wbMakeLayout`): offered while
+  a published header and footer with `include/general` exist and no site layout is published.
+  It joins the header's and the footer's sections around a new slot (the header's site settings,
+  conditions and priority), publishes it with the server renderer, then disables (drafts) the
+  header and footer; nothing is deleted. It refuses a header or footer with translations, and keeps
+  everything as it was when the publish would strip a privileged (code or html) section.

@@ -60,6 +60,8 @@ export const routes = {
   templateImport: () => 'web-builder/v2/templates/import',
   navigator: () => 'web-builder/v2/navigator',
   siteSettings: () => 'web-builder/v2/site-settings',
+  /** The site's global classes (GET; PUT {classes} with edit_theme_options): contract §8.1. */
+  classes: () => 'web-builder/v2/classes',
   /** Page tools (page-tools.ts): which plugin tabs the page has, Pursae Multi Language, Pursae SEO. */
   documentPlugins: (id: number) => `web-builder/v2/documents/${id}/plugins`,
   documentLanguages: (id: number) => `web-builder/v2/documents/${id}/languages`,
@@ -88,7 +90,7 @@ export const LIMITS = {
   inlineCssMax: 24 << 10,
   maxSections: 200,
   maxItems: 500,
-  maxDepth: 4,
+  maxDepth: 8,
   maxStringBytes: 64 << 10,
   maxHtmlSectionLen: 256 << 10,
   maxDataUriBytes: 32 << 10,
@@ -599,10 +601,11 @@ export const THEME_BUILDER_PAGE = 'web-builder-templates'
 export const MENU_LOCATION_PRIMARY = 'primary'
 export const MENU_LOCATION_FOOTER = 'footer'
 
-export const TEMPLATE_TYPES = ['header', 'footer', 'single-post', 'single-page', 'single', 'single-product', 'front-page', 'archive', 'product-archive', 'search-results', 'error-404', 'popup'] as const
+export const TEMPLATE_TYPES = ['layout', 'header', 'footer', 'single-post', 'single-page', 'single', 'single-product', 'front-page', 'archive', 'product-archive', 'search-results', 'error-404', 'popup'] as const
 export type TemplateType = (typeof TEMPLATE_TYPES)[number]
 
 export const TEMPLATE_TYPE_LABELS: Record<TemplateType, string> = {
+  layout: 'Site Layout',
   header: 'Header',
   footer: 'Footer',
   'single-post': 'Single Post',
@@ -625,11 +628,13 @@ export const STORE_TEMPLATE_KINDS: Partial<Record<TemplateType, readonly string[
 }
 export const isStoreTemplate = (t: TemplateType) => t in STORE_TEMPLATE_KINDS
 
-export type TemplateLocation = 'header' | 'main' | 'footer' | 'popup'
-export const templateLocation = (t: TemplateType): TemplateLocation => (t === 'header' ? 'header' : t === 'footer' ? 'footer' : t === 'popup' ? 'popup' : 'main')
+export type TemplateLocation = 'header' | 'main' | 'footer' | 'popup' | 'layout'
+export const templateLocation = (t: TemplateType): TemplateLocation =>
+  t === 'header' ? 'header' : t === 'footer' ? 'footer' : t === 'popup' ? 'popup' : t === 'layout' ? 'layout' : 'main'
 
 /** Default rules written at create; 'single' gets include/singular/<postType> from the request. */
 export const DEFAULT_CONDITIONS: Partial<Record<TemplateType, readonly string[]>> = {
+  layout: ['include/general'],
   header: ['include/general'],
   footer: ['include/general'],
   'single-post': ['include/singular/post'],
@@ -643,10 +648,11 @@ export const DEFAULT_CONDITIONS: Partial<Record<TemplateType, readonly string[]>
   'product-archive': ['include/archive/type/product', 'include/archive/product_cat', 'include/archive/product_tag'],
 }
 
-export const STARTER_IDS = ['blank', 'header', 'footer', 'single', 'archive', 'search', 'product', 'product-archive'] as const
+export const STARTER_IDS = ['blank', 'layout', 'header', 'footer', 'single', 'archive', 'search', 'product', 'product-archive'] as const
 export type StarterId = (typeof STARTER_IDS)[number]
 
 export const DEFAULT_STARTERS: Record<TemplateType, StarterId> = {
+  layout: 'layout',
   header: 'header',
   footer: 'footer',
   'single-post': 'single',
@@ -671,6 +677,7 @@ export const RESERVED_ARCHIVE_WORDS = ['home', 'date', 'search', 'author', 'type
 /** Preview object: post:<id> | term:<tax>:<id> | author:<id> | type:<ptype> | search:<q> | front | home | 404 | latest. */
 export type PreviewObject = string
 export const DEFAULT_PREVIEWS: Record<TemplateType, PreviewObject> = {
+  layout: 'front',
   header: 'front',
   footer: 'front',
   'single-post': 'latest',
@@ -1102,6 +1109,12 @@ export interface SiteBoot {
   menus: Record<string, DynMenuItem[]>
   /** Hello Pursae is active: pages may use layout 'site'. */
   themeParts: boolean
+  /** The published header and footer templates a page may pick (PageSettings.header / footer); only with themeParts. */
+  partChoices?: { id: number; title: string; type: 'header' | 'footer' | 'layout' }[]
+  /** The site's global classes (class id → {label, v}: local-style shape), for every editor user. */
+  classes?: Record<string, { label?: string; v: { bp: string; st: string; p: Record<string, string> }[] }>
+  /** The user may change the global classes (edit_theme_options). */
+  classesEditable?: boolean
   postTypes: PostTypeInfo[]
   taxonomies: TaxonomyInfo[]
   /** The site's roles, for the audience rules (user/role/<slug>). */

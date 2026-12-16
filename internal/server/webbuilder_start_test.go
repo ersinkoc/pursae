@@ -6,6 +6,7 @@ import (
 	"net/http"
 	"net/url"
 	"regexp"
+	"slices"
 	"strings"
 	"testing"
 
@@ -215,6 +216,21 @@ func TestWBSiteParts(t *testing.T) {
 	u, _ := url.Parse(p.Create)
 	if code, _, loc := get(t, admin.c, base+u.RequestURI()); code != http.StatusFound || !strings.Contains(loc, "action="+wbEditAction) {
 		t.Errorf("create link: %d %q", code, loc)
+	}
+
+	// A live site-wide site layout stands for the header and the footer: one ready entry instead.
+	lay := wbtaDesigned(t, srv, webbuilder.TemplateLayout, "Site layout", []string{"include/general"}, "publish")
+	gc, _ := wbtCtx(srv, nil, "/")
+	got := srv.wbSiteParts(gc)
+	var types []webbuilder.TemplateType
+	for _, p := range got {
+		types = append(types, p.Type)
+		if p.Type == webbuilder.TemplateLayout && (p.Status != webbuilder.SitePartReady || p.ID != lay.ID || !strings.HasSuffix(p.Edit, wbEditURL(lay.ID))) {
+			t.Errorf("layout %+v", p)
+		}
+	}
+	if !slices.Contains(types, webbuilder.TemplateLayout) || slices.Contains(types, webbuilder.TemplateHeader) || slices.Contains(types, webbuilder.TemplateFooter) {
+		t.Errorf("parts with a site layout: %v", types)
 	}
 }
 

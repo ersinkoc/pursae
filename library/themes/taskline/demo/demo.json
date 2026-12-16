@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "options": {
+  "blogname": "Taskline",
+  "blogdescription": "The planner for small teams that ship"
+ },
+ "media": [
+  {
+   "id": "hero",
+   "file": "demo/images/taskline-hero.jpg",
+   "alt": "The Taskline workspace: a board of task cards, a timeline and a progress chart"
+  },
+  {
+   "id": "about",
+   "file": "demo/images/taskline-about.jpg",
+   "alt": "A small team planning together around a shared board"
+  }
+ ],
+ "pages": [
+  {
+   "slug": "home",
+   "title": "Home",
+   "front_page": true,
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Task and project planning</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Plan the week, ship the work, keep the whole team in sync.</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Taskline puts boards, timelines and recurring tasks in one calm workspace, so a team of five can run like a team of fifty without the meetings.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:hero}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:hero}}\" alt=\"The Taskline workspace: a board of task cards, a timeline and a progress chart\" class=\"wp-image-{{media_id:hero}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Everything your team plans, in one place.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Boards that move</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Drag cards from To do to Done, set owners and due dates, and see who is overloaded at a glance.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Timelines</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Plan launches week by week and shift a whole project with one drag when dates change.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Recurring tasks</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Weekly reports and monthly invoices create themselves, assigned to the right person.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Progress reports</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Burn-down charts and workload views, ready for Monday without a spreadsheet.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Integrations</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Connect Slack, Google Calendar, GitHub and email in a few clicks.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "features",
+   "title": "Features",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Features</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Features</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Boards, timelines, recurring tasks, reports and integrations: everything a small team needs to plan and ship, in one workspace.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:image {\"id\":{{media_id:about}},\"sizeSlug\":\"large\"} --><figure class=\"wp-block-image size-large\"><img src=\"{{media:about}}\" alt=\"A small team planning together around a shared board\" class=\"wp-image-{{media_id:about}}\"/></figure><!-- /wp:image --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Built for teams of three to thirty.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Boards</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Kanban columns you shape to your own process, with swimlanes per person, labels and WIP limits.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Timeline</h3><!-- /wp:heading --><!-- wp:paragraph --><p>A Gantt view with dependencies: move one task and everything after it moves with it.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Recurring tasks</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Daily stand-up notes, weekly reviews, quarterly audits. Set the rule once and forget it.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Reports</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Burn-down, cycle time and workload charts that update as the team works.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Integrations</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Two-way sync with Google Calendar, task updates in Slack, and GitHub pull requests linked to cards.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "pricing",
+   "title": "Pricing",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Pricing</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Pricing</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Free for up to three people. Team and Business plans start with a 14-day free trial, no card needed, and you can cancel at any time.</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-section gs-bg-cream\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section gs-bg-cream\"><!-- wp:heading --><h2 class=\"wp-block-heading\">Simple plans that grow with you.</h2><!-- /wp:heading --><!-- wp:group {\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group\"><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Free</h3><!-- /wp:heading --><!-- wp:paragraph --><p>$0\nUp to 3 people\nUnlimited boards\nBasic timeline</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Team</h3><!-- /wp:heading --><!-- wp:paragraph --><p>$8 / month\nUp to 30 people\nRecurring tasks\nAll integrations</p><!-- /wp:paragraph --></div><!-- /wp:group --><!-- wp:group {\"className\":\"gs-feature\",\"layout\":{\"type\":\"default\"}} --><div class=\"wp-block-group gs-feature\"><!-- wp:heading {\"level\":3} --><h3 class=\"wp-block-heading\">Business</h3><!-- /wp:heading --><!-- wp:paragraph --><p>$15 / month\nUnlimited people\nAdvanced reports\nPriority support</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:group --></div><!-- /wp:group -->"
+  },
+  {
+   "slug": "contact",
+   "title": "Contact",
+   "content": "<!-- wp:group {\"className\":\"gs-section\",\"layout\":{\"type\":\"constrained\"}} --><div class=\"wp-block-group gs-section\"><!-- wp:paragraph {\"className\":\"gs-eyebrow\"} --><p class=\"gs-eyebrow\">Contact</p><!-- /wp:paragraph --><!-- wp:heading {\"level\":1} --><h1 class=\"wp-block-heading\">Contact</h1><!-- /wp:heading --><!-- wp:paragraph --><p>Questions about plans, a demo for your team or help with an import? Write to hello@taskline.test and we reply within one working day.</p><!-- /wp:paragraph --></div><!-- /wp:group -->"
+  }
+ ],
+ "menus": [
+  {
+   "name": "Taskline menu",
+   "location": "primary",
+   "items": [
+    {
+     "title": "Features",
+     "page": "features"
+    },
+    {
+     "title": "Pricing",
+     "page": "pricing"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  },
+  {
+   "name": "Taskline footer",
+   "location": "footer",
+   "items": [
+    {
+     "title": "Features",
+     "page": "features"
+    },
+    {
+     "title": "Pricing",
+     "page": "pricing"
+    },
+    {
+     "title": "Contact",
+     "page": "contact"
+    }
+   ]
+  }
+ ]
+}

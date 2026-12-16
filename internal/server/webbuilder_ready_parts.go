@@ -19,7 +19,8 @@ import (
 //
 //   - The "Main menu" is created when the primary location holds no menu: "auto add" on (every new
 //     top-level page joins it) and the published top-level pages already there, a few of them.
-//   - A header and a footer template are created from the editor's own starters (bundle __wbStarter,
+//   - Unless a site-wide site layout is live (it draws both regions), a header and a footer
+//     template are created from the editor's own starters (bundle __wbStarter,
 //     builder dynamic/starters.ts) and published with the server renderer, exactly as Pursae MCP
 //     publishes a page (mcpSaveDoc: REST documents/{id}/publish with serverRender), when no published
 //     template of that type exists.
@@ -39,6 +40,9 @@ func (s *Server) wbReadyParts(c *gin.Context) {
 		return
 	}
 	s.wbReadyMenu(c)
+	if s.wbSiteWideLayout(c) { // a site layout draws the header and footer of every page
+		return
+	}
 	r, err := webbuilder.SharedServerRenderer(s.web)
 	if err != nil {
 		log.Printf("web builder: ready parts: %v", err)
@@ -55,6 +59,21 @@ func (s *Server) wbReadyParts(c *gin.Context) {
 			log.Printf("web builder: ready %s: %v", p.typ, err)
 		}
 	}
+}
+
+// wbSiteWideLayout reports whether a published site layout applies to the whole site
+// (include/general); true on a read error, so nothing is added twice.
+func (s *Server) wbSiteWideLayout(c *gin.Context) bool {
+	list, err := s.store.WebBuilder().Templates(c, store.WBTemplateFilter{Type: webbuilder.TemplateLayout, Statuses: []string{"publish"}})
+	if err != nil {
+		return true
+	}
+	for _, t := range list {
+		if slices.Contains(t.Conditions, "include/general") {
+			return true
+		}
+	}
+	return false
 }
 
 // wbHasLiveTemplate reports whether a published template of typ exists.

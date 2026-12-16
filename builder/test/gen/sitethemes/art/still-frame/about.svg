@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9E4DB"/><stop offset="1" stop-color="#CFC7BA"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF8EA" stop-opacity=".9"/><stop offset="1" stop-color="#FFF8EA" stop-opacity="0"/></linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3530"/><stop offset="1" stop-color="#26221F"/></linearGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#wall)"/>
+  <path d="M0 0 H420 L1000 1500 H0Z" fill="url(#light)" opacity=".6"/>
+  <g fill="none" stroke="#BFB5A5" stroke-width="6"><rect x="760" y="220" width="300" height="220"/><rect x="820" y="490" width="180" height="240"/></g>
+  <rect x="772" y="232" width="276" height="196" fill="#C98A63" opacity=".55"/>
+  <path d="M772 428 L860 340 L930 390 L990 330 L1048 380 V428Z" fill="#6E5560" opacity=".6"/>
+  <rect x="832" y="502" width="156" height="216" fill="#8E9C9A" opacity=".5"/>
+  <!-- figure, side profile -->
+  <path d="M170 1500 C180 1240 250 1080 380 1020 L560 1000 C660 1040 720 1180 740 1500Z" fill="url(#coat)"/>
+  <path d="M440 960 L440 1040 L520 1040 L520 950Z" fill="#B98B6E"/>
+  <path d="M470 560 C380 560 330 640 340 740 C346 800 370 860 410 900 C440 960 500 980 540 960 C570 945 575 910 572 880 L600 872 C612 868 612 852 604 842 L592 828 L612 812 C620 804 616 792 606 786 L592 776 C600 740 604 700 596 670 C580 600 540 560 470 560Z" fill="#C49A7C"/>
+  <path d="M470 545 C360 540 300 620 310 730 C316 800 340 860 380 900 C400 860 400 800 420 770 C460 760 480 720 470 690 C520 680 560 650 590 640 C580 590 540 548 470 545Z" fill="#2E2925"/>
+  <!-- camera held up -->
+  <g>
+    <rect x="560" y="1040" width="240" height="150" rx="10" fill="#1F1C1A"/>
+    <rect x="600" y="1018" width="70" height="30" rx="4" fill="#1F1C1A"/>
+    <circle cx="700" cy="1115" r="56" fill="#3B3633"/><circle cx="700" cy="1115" r="36" fill="#14120F"/><circle cx="688" cy="1103" r="10" fill="#8E9C9A" opacity=".7"/>
+    <rect x="758" y="1056" width="22" height="10" fill="#A4532E"/>
+    <path d="M520 1200 C540 1150 570 1130 600 1140 L610 1190 C580 1210 550 1220 520 1200Z" fill="#B98B6E"/>
+  </g>
+  <rect width="1200" height="1500" fill="url(#vig)"/>
+  <rect width="1200" height="1500" filter="url(#grain)"/>
+</svg>

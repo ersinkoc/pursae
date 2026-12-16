@@ -1,7 +1,7 @@
 {
   "slug": "lumen-folio",
   "name": "Lumen Folio",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A dark, full-bleed showcase for photographers. The front page is a masonry wall of your stories, every image opens on a quiet, lightbox-like stage, and the chrome stays out of the way. Light Jost type with Cormorant italics, adjustable gallery columns, gaps and captions, all previewed live in the Customizer.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -25,7 +25,6 @@
   "category": "photography",
   "style": "Dark full-bleed masonry gallery",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",
