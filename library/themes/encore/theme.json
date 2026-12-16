@@ -1,7 +1,7 @@
 {
   "slug": "encore",
   "name": "Encore",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A loud, dark theme for bands and musicians. A full-screen hero with a ticker, tour dates and releases designed as page content, news cards with big date stamps and a gallery, all in condensed display type with a neon accent. Glow, grain, colours and the ticket button are set in the Customizer.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -25,7 +25,6 @@
   "category": "music",
   "style": "Dark stage with neon accent",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

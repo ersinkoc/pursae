@@ -1,7 +1,7 @@
 {
   "slug": "trattoria",
   "name": "Trattoria",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A warm Italian restaurant theme: terracotta and olive on cream paper, Playfair Display and Lora, a full-bleed hero with a reservation button, a menu page laid out in columns with dotted price leaders, opening hours in the footer and a news blog from the kitchen.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -27,7 +27,6 @@
   "category": "restaurant",
   "style": "Warm terracotta trattoria, classic serif, menu with price leaders",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

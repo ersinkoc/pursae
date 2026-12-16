@@ -1,7 +1,7 @@
 {
   "slug": "pulse-fit",
   "name": "Pulse Fit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A high-energy gym and fitness studio theme: electric lime on black, Bebas Neue headlines, a full-bleed hero with a scrolling class ticker, a weekly class schedule table, trainer profiles, membership plans and a workout journal with grid or magazine layouts.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -27,7 +27,6 @@
   "category": "fitness",
   "style": "High-energy dark gym, electric lime, bold condensed type",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

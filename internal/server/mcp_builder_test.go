@@ -284,16 +284,7 @@ func TestMCPImportThemeKit(t *testing.T) {
 	if len(kits) == 0 {
 		t.Skip("no theme kits in library/themes")
 	}
-	slug := ""
-	for _, k := range kits {
-		if k["site"] != true {
-			slug = strAny(k["slug"])
-			break
-		}
-	}
-	if slug == "" {
-		t.Skip("no theme kit with parts in library/themes")
-	}
+	slug := strAny(kits[0]["slug"])
 	out := mcpStructured(t, "web_builder_import_theme_kit", call("web_builder_import_theme_kit", map[string]any{"slug": slug}))
 	if out["problems"] != nil {
 		t.Fatalf("problems: %v", out["problems"])

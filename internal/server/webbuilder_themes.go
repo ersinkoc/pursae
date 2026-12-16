@@ -157,7 +157,7 @@ func (s *Server) wbThemeLibrary(ctx context.Context) ([]libraryTheme, error) {
 	var out []libraryTheme
 	have := map[string]bool{}
 	for _, lt := range all {
-		if lt.Manifest.WebBuilder != "" || lt.Manifest.WebBuilderSite != "" {
+		if lt.Manifest.WebBuilder != "" {
 			out = append(out, lt)
 			have[lt.Manifest.Slug] = true
 		}
@@ -179,7 +179,6 @@ func (s *Server) wbRegisterThemeREST(reg func(pattern string, methods map[string
 	reg(`/web-builder/v2/themes`, map[string]restHandler{http.MethodGet: s.wbRESTThemes}, true)
 	reg(th+`/import`, map[string]restHandler{http.MethodPost: s.wbRESTThemeImport}, true)
 	reg(th+`/finish`, map[string]restHandler{http.MethodPost: s.wbRESTThemeFinish}, true)
-	reg(th+`/site`, map[string]restHandler{http.MethodPost: s.wbRESTThemeSite}, true) // webbuilder_themesite.go
 }
 
 // wbThemeUser is the user of a theme library route: edit_theme_options (templates), and for the
@@ -212,9 +211,6 @@ type wbThemeCard struct {
 	Store       bool              `json:"store"`
 	Imported    bool              `json:"imported"`
 	Error       string            `json:"error,omitempty"`
-	// Site: the theme ships its pages as a site (web_builder_site); POST themes/{slug}/site imports
-	// it 1:1 through the HTML site import instead of import/finish.
-	Site bool `json:"site,omitempty"`
 }
 
 type wbThemeCardPart struct {
@@ -254,14 +250,7 @@ func (s *Server) wbRESTThemes(c *gin.Context, r *restRequest) {
 		if card.Screenshot != "" {
 			card.Screenshot = s.links(c).HomeURL(card.Screenshot)
 		}
-		if m.WebBuilderSite != "" {
-			// The package is not read for the card (from Pursae Manager that is a download per
-			// theme): the site import lists the pages when it is chosen.
-			card.Site = true
-			for _, t := range []webbuilder.TemplateType{"header", "footer"} {
-				card.Templates = append(card.Templates, wbThemeCardPart{Key: string(t), Type: string(t), Label: webbuilder.TemplateTypeLabels[t]})
-			}
-		} else if pack, fsys, perr := s.wbThemePackOf(c, &lt); perr != nil {
+		if pack, fsys, perr := s.wbThemePackOf(c, &lt); perr != nil {
 			card.Error = perr.Error()
 		} else if pack != nil {
 			for _, t := range pack.Templates {
@@ -275,7 +264,7 @@ func (s *Server) wbRESTThemes(c *gin.Context, r *restRequest) {
 			}
 		}
 		n, _ := s.wbThemeOwned(c, m.Slug)
-		card.Imported = n > 0 || card.Site && s.wbKitList()[m.Slug] != nil
+		card.Imported = n > 0
 		resp.Themes = append(resp.Themes, card)
 	}
 	all, terr := s.store.WebBuilder().Templates(c, store.WBTemplateFilter{Statuses: []string{webbuilder.StatusPublish}})

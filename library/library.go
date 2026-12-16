@@ -4,8 +4,7 @@
 // does not list them (yet), is unreachable or is switched off (internal/server/theme_library.go,
 // builtinWBThemes).
 //
-// Only the five original builder themes are embedded (embed.go): the classic themes' Web Builder
-// sites (theme.json "web_builder_site", tools/themesite) come with their packages from the library.
+// The classic themes carry no builder parts and are not embedded (embed.go).
 package library
 
 import "io/fs"

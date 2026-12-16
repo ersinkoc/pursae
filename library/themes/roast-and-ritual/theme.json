@@ -1,7 +1,7 @@
 {
   "slug": "roast-and-ritual",
   "name": "Roast & Ritual",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A warm, characterful specialty coffee roaster for Pursae Commerce. A scrolling ticker, an espresso-dark header with a cup seal and a Cart pill, a full-bleed hero with a wavy edge, category tiles framed like coffee-bag labels, oat product cards with mono prices and a hard offset shadow on hover, stamp-style sale badges, tasting-note product pages and a counter-style checkout. Fraunces, Albert Sans and IBM Plex Mono, self-hosted. Ships a complete roastery demo: single origins with weight and grind options, brewing gear, a gift subscription and a gift box.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -23,7 +23,6 @@
   "category": "shop",
   "style": "Warm coffee roaster, bag-label cards and stamps",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",

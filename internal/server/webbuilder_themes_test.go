@@ -87,13 +87,7 @@ func TestWBThemeImportEndToEnd(t *testing.T) {
 	if wbrObj(v)["storeOn"] != srv.gooOn() {
 		t.Errorf("storeOn %v, Commerce on: %v", wbrObj(v)["storeOn"], srv.gooOn())
 	}
-	var card map[string]any
-	for _, x := range themes {
-		if wbrObj(x)["site"] != true {
-			card = wbrObj(x)
-			break
-		}
-	}
+	card := wbrObj(themes[0])
 	if len(card["templates"].([]any)) < 7 || card["imported"] != false {
 		t.Errorf("card %v", card)
 	}

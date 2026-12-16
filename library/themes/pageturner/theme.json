@@ -1,7 +1,7 @@
 {
   "slug": "pageturner",
   "name": "Pageturner",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A literary theme for authors and book bloggers: a large Caslon author name over small-caps navigation between double rules, a new-book announcement, a front page with a three-dimensional book cover, a wooden bookshelf of covers, numbered reading-note entries with italic initials, bookmark ribbons, drop caps, signing tables, a newsletter letter in the footer and a night-reading mode.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -29,7 +29,6 @@
   "category": "books",
   "style": "Literary author site with Caslon type, oxblood ink and a shelf of book covers",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "sidebar-1",

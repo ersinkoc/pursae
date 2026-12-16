@@ -1,7 +1,7 @@
 {
   "slug": "quiet-hours",
   "name": "Quiet Hours",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "An ultra-minimal, text-first blog: a single calm column, a monospaced voice, posts listed by year and a light/dark switch that remembers the reader's choice. No clutter, no chrome, just writing and whitespace.",
   "author": "Pursae",
   "author_url": "https://github.com/pursae",
@@ -23,7 +23,6 @@
   "category": "minimal",
   "style": "Monospaced, text-only, light and dark",
   "demo": "demo/demo.json",
-  "web_builder_site": "web-builder/site",
   "widget_areas": [
     {
       "id": "footer-1",
