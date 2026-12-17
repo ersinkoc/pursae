@@ -990,8 +990,14 @@ func TestHeadlessGoWebhooks(t *testing.T) {
 	if strings.Count(joined, "entry.create") != 2 || !strings.Contains(joined, "entry.publish") || !strings.Contains(joined, "entry.delete") {
 		t.Fatalf("events: %v", events)
 	}
+	// Deliveries run in parallel, so the create event is not always the first to arrive.
 	var payload map[string]any
-	_ = json.Unmarshal(hits[0].body, &payload)
+	for _, h := range hits {
+		if h.event == "entry.create" {
+			_ = json.Unmarshal(h.body, &payload)
+			break
+		}
+	}
 	if payload["event"] != "entry.create" || payload["uid"] != "article" || payload["entry"].(map[string]any)["title"] != "Hooked" {
 		t.Fatalf("payload: %v", payload)
 	}
